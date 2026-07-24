@@ -1,18 +1,30 @@
 import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'firebase_options.dart';
 
-void main() {
-  runApp(const mem_lingua());
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+  runApp(const MyApp());
 }
-class mem_lingua extends StatefulWidget {
-  const mem_lingua({super.key});
 
-  @override
-  State<mem_lingua> createState() => _mem_linguaState();
-}
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
-class _mem_linguaState extends State<mem_lingua> {
   @override
   Widget build(BuildContext context) {
-    return Container();
+    return MaterialApp(
+      title: 'MemLingua',
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+      ),
+      home: const Scaffold(
+        body: Center(
+          child: Text('MemLingua Başarıyla Başlatıldı!'),
+        ),
+      ),
+    );
   }
 }
