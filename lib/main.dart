@@ -1,18 +1,32 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'features/auth/presentation/screens/login_screen.dart';
+import 'l10n/app_localizations.dart';
 
 void main() {
-  runApp(const mem_lingua());
-}
-class mem_lingua extends StatefulWidget {
-  const mem_lingua({super.key});
-
-  @override
-  State<mem_lingua> createState() => _mem_linguaState();
+  runApp(const MemLingua());
 }
 
-class _mem_linguaState extends State<mem_lingua> {
+class MemLingua extends StatelessWidget {
+  const MemLingua({super.key});
+
   @override
   Widget build(BuildContext context) {
-    return Container();
+    return MaterialApp(
+      title: 'MemLingua',
+      debugShowCheckedModeBanner: false,
+      localizationsDelegates: const [
+        AppLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      supportedLocales: const [
+        Locale('en'),
+        Locale('tr'),
+      ],
+      locale: const Locale('tr'),
+      home: const LoginScreen(),
+    );
   }
 }
