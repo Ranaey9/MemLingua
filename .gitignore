@@ -43,3 +43,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+# İşletim Sistemi ve Editör Artıkları
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+.env
+*.key
