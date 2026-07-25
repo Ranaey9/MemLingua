@@ -67,4 +67,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get l10nContinueWithGoogle => '使用Google继续';
+
+  @override
+  String get l10nSelectLanguage => 'Select Language';
+
+  @override
+  String get l10nNext => 'Next';
 }

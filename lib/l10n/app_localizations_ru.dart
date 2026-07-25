@@ -70,4 +70,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get l10nContinueWithGoogle => 'Продолжить с Google';
+
+  @override
+  String get l10nSelectLanguage => 'Select Language';
+
+  @override
+  String get l10nNext => 'Next';
 }

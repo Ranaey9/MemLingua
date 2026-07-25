@@ -67,4 +67,10 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get l10nContinueWithGoogle => 'Google দিয়ে চালিয়ে যান';
+
+  @override
+  String get l10nSelectLanguage => 'Select Language';
+
+  @override
+  String get l10nNext => 'Next';
 }

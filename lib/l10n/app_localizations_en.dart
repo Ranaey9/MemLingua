@@ -67,4 +67,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get l10nContinueWithGoogle => 'Continue with Google';
+
+  @override
+  String get l10nSelectLanguage => 'Select Language';
+
+  @override
+  String get l10nNext => 'Next';
 }

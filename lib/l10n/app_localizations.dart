@@ -233,6 +233,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Continue with Google'**
   String get l10nContinueWithGoogle;
+
+  /// No description provided for @l10nSelectLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Select Language'**
+  String get l10nSelectLanguage;
+
+  /// No description provided for @l10nNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get l10nNext;
 }
 
 class _AppLocalizationsDelegate

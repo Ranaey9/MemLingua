@@ -68,4 +68,10 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get l10nContinueWithGoogle => 'Google के साथ जारी रखें';
+
+  @override
+  String get l10nSelectLanguage => 'Select Language';
+
+  @override
+  String get l10nNext => 'Next';
 }
