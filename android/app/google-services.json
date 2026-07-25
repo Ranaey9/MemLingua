@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1037512841667",
+    "project_id": "mem-lingua",
+    "storage_bucket": "mem-lingua.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1037512841667:android:82ef0e1c790742af4cc576",
+        "android_client_info": {
+          "package_name": "com.example.mem_lingua"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbhvCPZoQOlrs9coR3Z45wL0M62_mxZyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
