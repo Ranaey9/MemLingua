@@ -1,0 +1,23 @@
+{
+    "@@locale": "ru",
+    "l10nSmartestWayToLearn": "Самый умный способ учить слова",
+    "l10nEmail": "Эл. почта",
+    "l10nEmailRequired": "Эл. почта обязательна",
+    "l10nEnterValidEmail": "Пожалуйста, введите действительный адрес эл. почты",
+    "l10nPassword": "Пароль",
+    "l10nPasswordRequired": "Пароль обязателен",
+    "l10nPasswordMinLength": "Пароль должен состоять не менее чем из 6 символов",
+    "l10nLogin": "Войти",
+    "l10nOr": "или",
+    "l10nDontHaveAccount": "Нет аккаунта? ",
+    "l10nSignUp": "Зарегистрироваться",
+    "l10nCreateAccount": "Создать аккаунт",
+    "l10nSignUpToStartLearning": "Зарегистрируйтесь, чтобы начать учиться",
+    "l10nFullName": "Полное имя",
+    "l10nNameRequired": "Имя обязательно",
+    "l10nConfirmPassword": "Подтвердите пароль",
+    "l10nConfirmPasswordRequired": "Необходимо подтвердить пароль",
+    "l10nPasswordsDoNotMatch": "Пароли не совпадают",
+    "l10nAlreadyHaveAccount": "Уже есть аккаунт? ",
+    "l10nContinueWithGoogle": "Продолжить с Google"
+}

@@ -1,0 +1,81 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for French (`fr`).
+class AppLocalizationsFr extends AppLocalizations {
+  AppLocalizationsFr([String locale = 'fr']) : super(locale);
+
+  @override
+  String get l10nSmartestWayToLearn =>
+      'La façon la plus intelligente d\'apprendre des mots';
+
+  @override
+  String get l10nEmail => 'E-mail';
+
+  @override
+  String get l10nEmailRequired => 'L\'e-mail est requis';
+
+  @override
+  String get l10nEnterValidEmail => 'Veuillez entrer un e-mail valide';
+
+  @override
+  String get l10nPassword => 'Mot de passe';
+
+  @override
+  String get l10nPasswordRequired => 'Le mot de passe est requis';
+
+  @override
+  String get l10nPasswordMinLength =>
+      'Le mot de passe doit comporter au moins 6 caractères';
+
+  @override
+  String get l10nLogin => 'Connexion';
+
+  @override
+  String get l10nOr => 'ou';
+
+  @override
+  String get l10nDontHaveAccount => 'Vous n\'avez pas de compte ? ';
+
+  @override
+  String get l10nSignUp => 'S\'inscrire';
+
+  @override
+  String get l10nCreateAccount => 'Créer un compte';
+
+  @override
+  String get l10nSignUpToStartLearning =>
+      'Inscrivez-vous pour commencer à apprendre';
+
+  @override
+  String get l10nFullName => 'Nom complet';
+
+  @override
+  String get l10nNameRequired => 'Le nom est requis';
+
+  @override
+  String get l10nConfirmPassword => 'Confirmer le mot de passe';
+
+  @override
+  String get l10nConfirmPasswordRequired =>
+      'La confirmation du mot de passe est requise';
+
+  @override
+  String get l10nPasswordsDoNotMatch =>
+      'Les mots de passe ne correspondent pas';
+
+  @override
+  String get l10nAlreadyHaveAccount => 'Vous avez déjà un compte ? ';
+
+  @override
+  String get l10nContinueWithGoogle => 'Continuer avec Google';
+
+  @override
+  String get l10nSelectLanguage => 'Select Language';
+
+  @override
+  String get l10nNext => 'Next';
+}

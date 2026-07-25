@@ -1,0 +1,28 @@
+{
+    "@@locale": "en",
+    "l10nSmartestWayToLearn": "The smartest way to learn words",
+    "@l10nSmartestWayToLearn": {
+        "description": "Subtitle on the login screen"
+    },
+    "l10nEmail": "Email",
+    "l10nEmailRequired": "Email is required",
+    "l10nEnterValidEmail": "Please enter a valid email",
+    "l10nPassword": "Password",
+    "l10nPasswordRequired": "Password is required",
+    "l10nPasswordMinLength": "Password must be at least 6 characters",
+    "l10nLogin": "Login",
+    "l10nOr": "or",
+    "l10nDontHaveAccount": "Don't have an account? ",
+    "l10nSignUp": "Sign Up",
+    "l10nCreateAccount": "Create Account",
+    "l10nSignUpToStartLearning": "Sign up to start learning",
+    "l10nFullName": "Full Name",
+    "l10nNameRequired": "Name is required",
+    "l10nConfirmPassword": "Confirm Password",
+    "l10nConfirmPasswordRequired": "Confirm password is required",
+    "l10nPasswordsDoNotMatch": "Passwords do not match",
+    "l10nAlreadyHaveAccount": "Already have an account? ",
+    "l10nContinueWithGoogle": "Continue with Google",
+    "l10nSelectLanguage": "Select Language",
+    "l10nNext": "Next"
+}
