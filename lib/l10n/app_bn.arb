@@ -1,0 +1,23 @@
+{
+    "@@locale": "bn",
+    "l10nSmartestWayToLearn": "শব্দ শেখার সবচেয়ে স্মার্ট উপায়",
+    "l10nEmail": "ইমেইল",
+    "l10nEmailRequired": "ইমেইল আবশ্যক",
+    "l10nEnterValidEmail": "অনুগ্রহ করে একটি বৈধ ইমেইল লিখুন",
+    "l10nPassword": "পাসওয়ার্ড",
+    "l10nPasswordRequired": "পাসওয়ার্ড আবশ্যক",
+    "l10nPasswordMinLength": "পাসওয়ার্ড কমপক্ষে 6 অক্ষরের হতে হবে",
+    "l10nLogin": "লগইন",
+    "l10nOr": "বা",
+    "l10nDontHaveAccount": "কোনো অ্যাকাউন্ট নেই? ",
+    "l10nSignUp": "নিবন্ধন করুন",
+    "l10nCreateAccount": "অ্যাকাউন্ট তৈরি করুন",
+    "l10nSignUpToStartLearning": "শেখা শুরু করতে নিবন্ধন করুন",
+    "l10nFullName": "পুরো নাম",
+    "l10nNameRequired": "নাম আবশ্যক",
+    "l10nConfirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+    "l10nConfirmPasswordRequired": "পাসওয়ার্ড নিশ্চিত করা আবশ্যক",
+    "l10nPasswordsDoNotMatch": "পাসওয়ার্ড মিলছে না",
+    "l10nAlreadyHaveAccount": "ইতিমধ্যেই একটি অ্যাকাউন্ট আছে? ",
+    "l10nContinueWithGoogle": "Google দিয়ে চালিয়ে যান"
+}

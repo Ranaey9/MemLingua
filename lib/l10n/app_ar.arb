@@ -1,0 +1,23 @@
+{
+    "@@locale": "ar",
+    "l10nSmartestWayToLearn": "أذكى طريقة لتعلم الكلمات",
+    "l10nEmail": "البريد الإلكتروني",
+    "l10nEmailRequired": "البريد الإلكتروني مطلوب",
+    "l10nEnterValidEmail": "يرجى إدخال بريد إلكتروني صحيح",
+    "l10nPassword": "كلمة المرور",
+    "l10nPasswordRequired": "كلمة المرور مطلوبة",
+    "l10nPasswordMinLength": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل",
+    "l10nLogin": "تسجيل الدخول",
+    "l10nOr": "أو",
+    "l10nDontHaveAccount": "ليس لديك حساب؟ ",
+    "l10nSignUp": "إنشاء حساب",
+    "l10nCreateAccount": "إنشاء حساب",
+    "l10nSignUpToStartLearning": "سجل لتبدأ التعلم",
+    "l10nFullName": "الاسم الكامل",
+    "l10nNameRequired": "الاسم مطلوب",
+    "l10nConfirmPassword": "تأكيد كلمة المرور",
+    "l10nConfirmPasswordRequired": "تأكيد كلمة المرور مطلوب",
+    "l10nPasswordsDoNotMatch": "كلمات المرور غير متطابقة",
+    "l10nAlreadyHaveAccount": "لديك حساب بالفعل؟ ",
+    "l10nContinueWithGoogle": "المتابعة باستخدام Google"
+}

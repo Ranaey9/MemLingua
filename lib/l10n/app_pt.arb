@@ -1,0 +1,23 @@
+{
+    "@@locale": "pt",
+    "l10nSmartestWayToLearn": "A maneira mais inteligente de aprender palavras",
+    "l10nEmail": "E-mail",
+    "l10nEmailRequired": "O e-mail é obrigatório",
+    "l10nEnterValidEmail": "Por favor, insira um e-mail válido",
+    "l10nPassword": "Senha",
+    "l10nPasswordRequired": "A senha é obrigatória",
+    "l10nPasswordMinLength": "A senha deve ter pelo menos 6 caracteres",
+    "l10nLogin": "Entrar",
+    "l10nOr": "ou",
+    "l10nDontHaveAccount": "Não tem uma conta? ",
+    "l10nSignUp": "Inscrever-se",
+    "l10nCreateAccount": "Criar conta",
+    "l10nSignUpToStartLearning": "Inscreva-se para começar a aprender",
+    "l10nFullName": "Nome completo",
+    "l10nNameRequired": "O nome é obrigatório",
+    "l10nConfirmPassword": "Confirmar senha",
+    "l10nConfirmPasswordRequired": "Confirmar a senha é obrigatório",
+    "l10nPasswordsDoNotMatch": "As senhas não coincidem",
+    "l10nAlreadyHaveAccount": "Já tem uma conta? ",
+    "l10nContinueWithGoogle": "Continuar com o Google"
+}

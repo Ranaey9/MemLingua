@@ -1,0 +1,23 @@
+{
+    "@@locale": "tr",
+    "l10nSmartestWayToLearn": "Kelime öğrenmenin en akıllı yolu",
+    "l10nEmail": "E-posta",
+    "l10nEmailRequired": "E-posta gerekli",
+    "l10nEnterValidEmail": "Geçerli bir e-posta girin",
+    "l10nPassword": "Şifre",
+    "l10nPasswordRequired": "Şifre gerekli",
+    "l10nPasswordMinLength": "Şifre en az 6 karakter olmalı",
+    "l10nLogin": "Giriş Yap",
+    "l10nOr": "veya",
+    "l10nDontHaveAccount": "Hesabın yok mu? ",
+    "l10nSignUp": "Kayıt Ol",
+    "l10nCreateAccount": "Hesap Oluştur",
+    "l10nSignUpToStartLearning": "Öğrenmeye başlamak için kaydol",
+    "l10nFullName": "Ad Soyad",
+    "l10nNameRequired": "İsim gerekli",
+    "l10nConfirmPassword": "Şifre Tekrar",
+    "l10nConfirmPasswordRequired": "Şifre tekrarı gerekli",
+    "l10nPasswordsDoNotMatch": "Şifreler eşleşmiyor",
+    "l10nAlreadyHaveAccount": "Zaten hesabın var mı? ",
+    "l10nContinueWithGoogle": "Google ile devam et"
+}
