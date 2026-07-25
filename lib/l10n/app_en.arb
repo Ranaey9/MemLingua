@@ -22,5 +22,7 @@
     "l10nConfirmPasswordRequired": "Confirm password is required",
     "l10nPasswordsDoNotMatch": "Passwords do not match",
     "l10nAlreadyHaveAccount": "Already have an account? ",
-    "l10nContinueWithGoogle": "Continue with Google"
+    "l10nContinueWithGoogle": "Continue with Google",
+    "l10nSelectLanguage": "Select Language",
+    "l10nNext": "Next"
 }
