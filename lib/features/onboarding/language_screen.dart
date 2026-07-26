@@ -15,16 +15,16 @@ class _LanguageScreenState extends State<LanguageScreen> {
   String _selectedLanguageCode = 'en';
 
   final List<Map<String, String>> _languages = [
-    {'code': 'en', 'name': 'English (en) - Default'},
-    {'code': 'tr', 'name': 'Türkçe (tr)'},
-    {'code': 'es', 'name': 'Español (es)'},
-    {'code': 'fr', 'name': 'Français (fr)'},
-    {'code': 'zh', 'name': '中文 (zh)'},
-    {'code': 'hi', 'name': 'हिन्दी (hi)'},
-    {'code': 'ar', 'name': 'العربية (ar)'},
-    {'code': 'ru', 'name': 'Русский (ru)'},
-    {'code': 'pt', 'name': 'Português (pt)'},
-    {'code': 'bn', 'name': 'বাংলা (bn)'},
+    {'code': 'en', 'name': 'English '},
+    {'code': 'tr', 'name': 'Türkçe '},
+    {'code': 'es', 'name': 'Español '},
+    {'code': 'fr', 'name': 'Français '},
+    {'code': 'zh', 'name': '中文 '},
+    {'code': 'hi', 'name': 'हिन्दी '},
+    {'code': 'ar', 'name': 'العربية '},
+    {'code': 'ru', 'name': 'Русский '},
+    {'code': 'pt', 'name': 'Português '},
+    {'code': 'bn', 'name': 'বাংলা '},
   ];
 
   @override
@@ -35,13 +35,10 @@ class _LanguageScreenState extends State<LanguageScreen> {
 
   // Cihazın sistem dilini algılayıp uygun dili seçen fonksiyon
   void _detectDeviceLanguage() {
-    // Telefonun kendi ana dil kodunu çek (Örn: 'tr', 'es', 'de')
     final String deviceLangCode = ui.PlatformDispatcher.instance.locale.languageCode;
 
-    // Sistem dili bizim eklediğimiz diller listesinde var mı?
     final bool isSupported = _languages.any((lang) => lang['code'] == deviceLangCode);
 
-    // Eğer varsa onu seç, desteklemiyorsak 'en' (İngilizce) kalsın
     setState(() {
       _selectedLanguageCode = isSupported ? deviceLangCode : 'en';
     });
@@ -63,20 +60,7 @@ class _LanguageScreenState extends State<LanguageScreen> {
               
               // ÜST: UYGULAMA İKONU
               Center(
-                child: Container(
-                  width: 120,
-                  height: 120,
-                  decoration: BoxDecoration(
-                    color: const Color(0xFF6C5CE7),
-                    borderRadius: BorderRadius.circular(30),
-                    boxShadow: [
-                      BoxShadow(
-                        color: const Color(0xFF6C5CE7).withValues(alpha: 0.3),
-                        blurRadius: 20,
-                        offset: const Offset(0, 10),
-                      ),
-                    ],
-                  ),
+                
                   child: Center(
                     child: SizedBox(
                       width: 80,
@@ -88,12 +72,12 @@ class _LanguageScreenState extends State<LanguageScreen> {
                     ),
                   ),
                 ),
-              ),
+            
               const SizedBox(height: 60),
 
               // ORTA: OTOMATİK DİLE GÖRE AYARLANAN KUTU
               Text(
-                l10n?.l10nSelectLanguage ?? 'Select Language',
+                l10n?.l10nSelectLanguage ?? 'Select Main Language',
                 style: const TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.w600,

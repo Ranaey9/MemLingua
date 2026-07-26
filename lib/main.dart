@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:firebase_core/firebase_core.dart';
-import 'package:mem_lingua/features/onboarding/language_screen.dart';
+import 'package:mem_lingua/features/auth/presentation/screens/signup_screen.dart';
 import 'firebase_options.dart';
 
 void main() async {
@@ -30,7 +30,7 @@ class MemLingua extends StatelessWidget {
         Locale('tr'),
       ],
       locale: const Locale('tr'),
-      home: const LanguageScreen(),
+      home: const SignupScreen(),
     );
   }
 }
