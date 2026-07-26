@@ -14,7 +14,9 @@ class GoogleLoginButton extends StatelessWidget {
       height: 50,
       child: OutlinedButton.icon(
         onPressed: onPressed ?? () {
-          // TODO: Google Sign-In implementasyonu
+          ScaffoldMessenger.of(context).showSnackBar(
+            const SnackBar(content: Text('Google ile giriş yakında eklenecek')),
+          );
         },
         icon: Image.network(
           'https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg',
