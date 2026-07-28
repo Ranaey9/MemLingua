@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'dart:ui' as ui;
 
-import 'package:mem_lingua/l10n/app_localizations.dart'; // Cihazın ana dilini algılamak için gerekli
+import 'package:mem_lingua/l10n/app_localizations.dart'; 
 
 class LanguageScreen extends StatefulWidget {
   const LanguageScreen({super.key});
@@ -11,7 +11,6 @@ class LanguageScreen extends StatefulWidget {
 }
 
 class _LanguageScreenState extends State<LanguageScreen> {
-  // Başlangıçta boş veya en bırakıyoruz, initState içinde sistem diline göre dolacak
   String _selectedLanguageCode = 'en';
 
   final List<Map<String, String>> _languages = [
@@ -33,7 +32,6 @@ class _LanguageScreenState extends State<LanguageScreen> {
     _detectDeviceLanguage();
   }
 
-  // Cihazın sistem dilini algılayıp uygun dili seçen fonksiyon
   void _detectDeviceLanguage() {
     final String deviceLangCode = ui.PlatformDispatcher.instance.locale.languageCode;
 
