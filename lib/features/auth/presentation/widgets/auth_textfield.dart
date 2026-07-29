@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-/// Auth ekranlarında kullanılabilecek genel amaçlı bir text field.
-/// Basit bir sarmalayıcıdır, özel stil gerektirmeyen durumlar için uygundur.
 class AuthTextfield extends StatelessWidget {
   final TextEditingController controller;
   final String hintText;

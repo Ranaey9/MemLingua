@@ -56,7 +56,7 @@ class _LanguageScreenState extends State<LanguageScreen> {
             children: [
               const SizedBox(height: 60),
               
-              // ÜST: UYGULAMA İKONU
+              
               Center(
                 
                   child: Center(
@@ -73,7 +73,6 @@ class _LanguageScreenState extends State<LanguageScreen> {
             
               const SizedBox(height: 60),
 
-              // ORTA: OTOMATİK DİLE GÖRE AYARLANAN KUTU
               Text(
                 l10n?.l10nSelectLanguage ?? 'Select Main Language',
                 style: const TextStyle(
@@ -128,11 +127,8 @@ class _LanguageScreenState extends State<LanguageScreen> {
 
               const Spacer(),
 
-              // ALT: İLERİ BUTONU
               ElevatedButton(
                 onPressed: () {
-                  // Seçilen dil kodu _selectedLanguageCode değişkeninde tutuluyor.
-                  // Burada uygulamaya dili uygulamak için Provider/Riverpod tetiklenecek.
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF6C5CE7),

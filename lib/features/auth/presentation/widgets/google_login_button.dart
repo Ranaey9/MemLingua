@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-/// Google ile giriş butonu widget'ı.
 class GoogleLoginButton extends StatelessWidget {
   final VoidCallback? onPressed;
 
