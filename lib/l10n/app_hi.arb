@@ -19,5 +19,11 @@
     "l10nConfirmPasswordRequired": "पासवर्ड की पुष्टि करना आवश्यक है",
     "l10nPasswordsDoNotMatch": "पासवर्ड मेल नहीं खाते",
     "l10nAlreadyHaveAccount": "क्या आपके पास पहले से एक खाता है? ",
-    "l10nContinueWithGoogle": "Google के साथ जारी रखें"
+    "l10nContinueWithGoogle": "Google के साथ जारी रखें",
+    "l10nSelectLanguage": "भाषा चुनें",
+    "l10nNext": "अगला",
+    "l10nContinueWithApple": "Apple के साथ जारी रखें",
+    "l10nLoginFailed": "लॉगिन विफल",
+    "l10nSignUpFailed": "पंजीकरण विफल",
+    "l10nError": "त्रुटि"
 }

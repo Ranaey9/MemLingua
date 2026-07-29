@@ -245,6 +245,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Next'**
   String get l10nNext;
+
+  /// No description provided for @l10nContinueWithApple.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue with Apple'**
+  String get l10nContinueWithApple;
+
+  /// No description provided for @l10nLoginFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Login failed'**
+  String get l10nLoginFailed;
+
+  /// No description provided for @l10nSignUpFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign up failed'**
+  String get l10nSignUpFailed;
+
+  /// No description provided for @l10nError.
+  ///
+  /// In en, this message translates to:
+  /// **'Error'**
+  String get l10nError;
 }
 
 class _AppLocalizationsDelegate

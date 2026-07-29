@@ -5,6 +5,8 @@ import '../../data/auth_service.dart';
 import '../widgets/custom_text_field.dart';
 import '../widgets/social_login_buttons.dart';
 import 'login_screen.dart';
+import '../../../onboarding/language_screen.dart';
+import '../../../../l10n/app_localizations.dart';
 
 class SignupScreen extends StatefulWidget {
   const SignupScreen({super.key});
@@ -40,11 +42,29 @@ class _SignupScreenState extends State<SignupScreen> {
         _passwordController.text.trim(),
         _nameController.text.trim(),
       );
+      if (mounted) {
+        Navigator.pushAndRemoveUntil(
+          context,
+          MaterialPageRoute(builder: (context) => const LanguageScreen()),
+          (route) => false,
+        );
+        return;
+      }
     } on FirebaseAuthException catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text(e.message ?? 'Kayıt başarısız'),
+            content: Text(e.message ?? (AppLocalizations.of(context)?.l10nSignUpFailed ?? 'Sign up failed')),
+            behavior: SnackBarBehavior.floating,
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+          ),
+        );
+      }
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text('${AppLocalizations.of(context)?.l10nError ?? 'Error'}: $e'),
             behavior: SnackBarBehavior.floating,
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           ),
@@ -57,6 +77,7 @@ class _SignupScreenState extends State<SignupScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
       backgroundColor: Colors.white,
       body: SafeArea(
@@ -80,10 +101,10 @@ class _SignupScreenState extends State<SignupScreen> {
 
                   CustomTextField(
                     controller: _nameController,
-                    hintText: 'Ad Soyad',
+                    hintText: l10n?.l10nFullName ?? 'Full Name',
                     prefixIcon: Icons.person_outline,
                     validator: (value) {
-                      if (value == null || value.isEmpty) return 'İsim gerekli';
+                      if (value == null || value.isEmpty) return l10n?.l10nNameRequired ?? 'Name is required';
                       return null;
                     },
                   ),
@@ -91,12 +112,12 @@ class _SignupScreenState extends State<SignupScreen> {
 
                   CustomTextField(
                     controller: _emailController,
-                    hintText: 'E-posta',
+                    hintText: l10n?.l10nEmail ?? 'Email',
                     prefixIcon: Icons.email_outlined,
                     keyboardType: TextInputType.emailAddress,
                     validator: (value) {
-                      if (value == null || value.isEmpty) return 'E-posta gerekli';
-                      if (!value.contains('@')) return 'Geçerli bir e-posta girin';
+                      if (value == null || value.isEmpty) return l10n?.l10nEmailRequired ?? 'Email is required';
+                      if (!value.contains('@')) return l10n?.l10nEnterValidEmail ?? 'Enter a valid email';
                       return null;
                     },
                   ),
@@ -104,12 +125,12 @@ class _SignupScreenState extends State<SignupScreen> {
 
                   CustomTextField(
                     controller: _passwordController,
-                    hintText: 'Şifre',
+                    hintText: l10n?.l10nPassword ?? 'Password',
                     prefixIcon: Icons.lock_outline,
                     isPassword: true,
                     validator: (value) {
-                      if (value == null || value.isEmpty) return 'Şifre gerekli';
-                      if (value.length < 6) return 'Şifre en az 6 karakter olmalı';
+                      if (value == null || value.isEmpty) return l10n?.l10nPasswordRequired ?? 'Password is required';
+                      if (value.length < 6) return l10n?.l10nPasswordMinLength ?? 'Password must be at least 6 characters';
                       return null;
                     },
                   ),
@@ -117,12 +138,12 @@ class _SignupScreenState extends State<SignupScreen> {
 
                   CustomTextField(
                     controller: _confirmPasswordController,
-                    hintText: 'Şifre Tekrar',
+                    hintText: l10n?.l10nConfirmPassword ?? 'Confirm Password',
                     prefixIcon: Icons.lock_outline,
                     isPassword: true,
                     validator: (value) {
-                      if (value == null || value.isEmpty) return 'Şifre tekrarı gerekli';
-                      if (value != _passwordController.text) return 'Şifreler eşleşmiyor';
+                      if (value == null || value.isEmpty) return l10n?.l10nConfirmPasswordRequired ?? 'Confirm password is required';
+                      if (value != _passwordController.text) return l10n?.l10nPasswordsDoNotMatch ?? 'Passwords do not match';
                       return null;
                     },
                   ),
@@ -151,7 +172,7 @@ class _SignupScreenState extends State<SignupScreen> {
                               ),
                             )
                           : Text(
-                              'Kayıt Ol',
+                              l10n?.l10nSignUp ?? 'Sign Up',
                               style: GoogleFonts.poppins(
                                 fontSize: 16,
                                 fontWeight: FontWeight.w600,
@@ -167,7 +188,7 @@ class _SignupScreenState extends State<SignupScreen> {
                       Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 16),
                         child: Text(
-                          'veya',
+                          l10n?.l10nOr ?? 'or',
                           style: GoogleFonts.poppins(
                             fontSize: 13,
                             color: Colors.grey[400],
@@ -186,7 +207,7 @@ class _SignupScreenState extends State<SignupScreen> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Text(
-                        'Zaten hesabın var mı? ',
+                        l10n?.l10nAlreadyHaveAccount ?? 'Already have an account? ',
                         style: GoogleFonts.poppins(
                           fontSize: 14,
                           color: Colors.grey[500],
@@ -202,7 +223,7 @@ class _SignupScreenState extends State<SignupScreen> {
                           );
                         },
                         child: Text(
-                          'Giriş Yap',
+                          l10n?.l10nLogin ?? 'Login',
                           style: GoogleFonts.poppins(
                             fontSize: 14,
                             color: const Color(0xFF6C5CE7),

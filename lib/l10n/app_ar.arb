@@ -19,5 +19,11 @@
     "l10nConfirmPasswordRequired": "تأكيد كلمة المرور مطلوب",
     "l10nPasswordsDoNotMatch": "كلمات المرور غير متطابقة",
     "l10nAlreadyHaveAccount": "لديك حساب بالفعل؟ ",
-    "l10nContinueWithGoogle": "المتابعة باستخدام Google"
+    "l10nContinueWithGoogle": "المتابعة باستخدام Google",
+    "l10nSelectLanguage": "اختر اللغة",
+    "l10nNext": "التالي",
+    "l10nContinueWithApple": "المتابعة باستخدام Apple",
+    "l10nLoginFailed": "فشل تسجيل الدخول",
+    "l10nSignUpFailed": "فشل إنشاء الحساب",
+    "l10nError": "خطأ"
 }

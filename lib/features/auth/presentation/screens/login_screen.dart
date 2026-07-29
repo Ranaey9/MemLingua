@@ -5,6 +5,8 @@ import '../../data/auth_service.dart';
 import '../widgets/custom_text_field.dart';
 import '../widgets/social_login_buttons.dart';
 import 'signup_screen.dart';
+import '../../../onboarding/language_screen.dart';
+import '../../../../l10n/app_localizations.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -35,11 +37,29 @@ class _LoginScreenState extends State<LoginScreen> {
         _emailController.text.trim(),
         _passwordController.text.trim(),
       );
+      if (mounted) {
+        Navigator.pushAndRemoveUntil(
+          context,
+          MaterialPageRoute(builder: (context) => const LanguageScreen()),
+          (route) => false,
+        );
+        return;
+      }
     } on FirebaseAuthException catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text(e.message ?? 'Giriş başarısız'),
+            content: Text(e.message ?? (AppLocalizations.of(context)?.l10nLoginFailed ?? 'Login failed')),
+            behavior: SnackBarBehavior.floating,
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+          ),
+        );
+      }
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text('${AppLocalizations.of(context)?.l10nError ?? 'Error'}: $e'),
             behavior: SnackBarBehavior.floating,
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           ),
@@ -52,6 +72,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
       backgroundColor: Colors.white,
       body: SafeArea(
@@ -82,7 +103,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    'Kelime öğrenmenin en akıllı yolu',
+                    l10n?.l10nSmartestWayToLearn ?? 'The smartest way to learn words',
                     style: GoogleFonts.poppins(
                       fontSize: 14,
                       color: Colors.grey[500],
@@ -92,12 +113,12 @@ class _LoginScreenState extends State<LoginScreen> {
 
                   CustomTextField(
                     controller: _emailController,
-                    hintText: 'E-posta',
+                    hintText: l10n?.l10nEmail ?? 'Email',
                     prefixIcon: Icons.email_outlined,
                     keyboardType: TextInputType.emailAddress,
                     validator: (value) {
-                      if (value == null || value.isEmpty) return 'E-posta gerekli';
-                      if (!value.contains('@')) return 'Geçerli bir e-posta girin';
+                      if (value == null || value.isEmpty) return l10n?.l10nEmailRequired ?? 'Email is required';
+                      if (!value.contains('@')) return l10n?.l10nEnterValidEmail ?? 'Enter a valid email';
                       return null;
                     },
                   ),
@@ -105,12 +126,12 @@ class _LoginScreenState extends State<LoginScreen> {
 
                   CustomTextField(
                     controller: _passwordController,
-                    hintText: 'Şifre',
+                    hintText: l10n?.l10nPassword ?? 'Password',
                     prefixIcon: Icons.lock_outline,
                     isPassword: true,
                     validator: (value) {
-                      if (value == null || value.isEmpty) return 'Şifre gerekli';
-                      if (value.length < 6) return 'Şifre en az 6 karakter olmalı';
+                      if (value == null || value.isEmpty) return l10n?.l10nPasswordRequired ?? 'Password is required';
+                      if (value.length < 6) return l10n?.l10nPasswordMinLength ?? 'Password must be at least 6 characters';
                       return null;
                     },
                   ),
@@ -139,7 +160,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               ),
                             )
                           : Text(
-                              'Giriş Yap',
+                              l10n?.l10nLogin ?? 'Login',
                               style: GoogleFonts.poppins(
                                 fontSize: 16,
                                 fontWeight: FontWeight.w600,
@@ -155,7 +176,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 16),
                         child: Text(
-                          'veya',
+                          l10n?.l10nOr ?? 'or',
                           style: GoogleFonts.poppins(
                             fontSize: 13,
                             color: Colors.grey[400],
@@ -174,7 +195,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Text(
-                        'Hesabın yok mu? ',
+                        l10n?.l10nDontHaveAccount ?? "Don't have an account? ",
                         style: GoogleFonts.poppins(
                           fontSize: 14,
                           color: Colors.grey[500],
@@ -190,7 +211,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           );
                         },
                         child: Text(
-                          'Kayıt Ol',
+                          l10n?.l10nSignUp ?? 'Sign Up',
                           style: GoogleFonts.poppins(
                             fontSize: 14,
                             color: const Color(0xFF6C5CE7),

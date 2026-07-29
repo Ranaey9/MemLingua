@@ -3,6 +3,8 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../../data/auth_service.dart';
+import '../../../onboarding/language_screen.dart';
+import '../../../../l10n/app_localizations.dart';
 
 class SocialLoginButtons extends StatefulWidget {
   const SocialLoginButtons({super.key});
@@ -21,13 +23,18 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
     try {
       final result = await _authService.signInWithGoogle();
       if (result != null && mounted) {
-        // TODO: Ana sayfaya yönlendir
+        Navigator.pushAndRemoveUntil(
+          context,
+          MaterialPageRoute(builder: (context) => const LanguageScreen()),
+          (route) => false,
+        );
+        return;
       }
     } on FirebaseAuthException catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text(e.message ?? 'Google ile giriş başarısız'),
+            content: Text(e.message ?? (AppLocalizations.of(context)?.l10nLoginFailed ?? 'Login failed')),
             behavior: SnackBarBehavior.floating,
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           ),
@@ -37,7 +44,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text('Hata: $e'),
+            content: Text('${AppLocalizations.of(context)?.l10nError ?? 'Error'}: $e'),
             behavior: SnackBarBehavior.floating,
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           ),
@@ -53,13 +60,18 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
     try {
       await _authService.signInWithApple();
       if (mounted) {
-        // TODO: Ana sayfaya yönlendir
+        Navigator.pushAndRemoveUntil(
+          context,
+          MaterialPageRoute(builder: (context) => const LanguageScreen()),
+          (route) => false,
+        );
+        return;
       }
     } on FirebaseAuthException catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text(e.message ?? 'Apple ile giriş başarısız'),
+            content: Text(e.message ?? (AppLocalizations.of(context)?.l10nLoginFailed ?? 'Login failed')),
             behavior: SnackBarBehavior.floating,
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           ),
@@ -69,7 +81,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text('Hata: $e'),
+            content: Text('${AppLocalizations.of(context)?.l10nError ?? 'Error'}: $e'),
             behavior: SnackBarBehavior.floating,
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           ),
@@ -82,6 +94,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Column(
       children: [
         SizedBox(
@@ -116,7 +129,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
                       ),
                       const SizedBox(width: 12),
                       Text(
-                        'Google ile devam et',
+                        l10n?.l10nContinueWithGoogle ?? 'Continue with Google',
                         style: GoogleFonts.poppins(
                           fontSize: 15,
                           fontWeight: FontWeight.w500,
@@ -157,7 +170,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
                         const Icon(Icons.apple, size: 22, color: Colors.white),
                         const SizedBox(width: 12),
                         Text(
-                          'Apple ile devam et',
+                          l10n?.l10nContinueWithApple ?? 'Continue with Apple',
                           style: GoogleFonts.poppins(
                             fontSize: 15,
                             fontWeight: FontWeight.w500,

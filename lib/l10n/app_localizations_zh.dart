@@ -69,8 +69,20 @@ class AppLocalizationsZh extends AppLocalizations {
   String get l10nContinueWithGoogle => '使用Google继续';
 
   @override
-  String get l10nSelectLanguage => 'Select Language';
+  String get l10nSelectLanguage => '选择语言';
 
   @override
-  String get l10nNext => 'Next';
+  String get l10nNext => '下一步';
+
+  @override
+  String get l10nContinueWithApple => '使用Apple继续';
+
+  @override
+  String get l10nLoginFailed => '登录失败';
+
+  @override
+  String get l10nSignUpFailed => '注册失败';
+
+  @override
+  String get l10nError => '错误';
 }

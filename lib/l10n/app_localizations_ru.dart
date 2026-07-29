@@ -72,8 +72,20 @@ class AppLocalizationsRu extends AppLocalizations {
   String get l10nContinueWithGoogle => 'Продолжить с Google';
 
   @override
-  String get l10nSelectLanguage => 'Select Language';
+  String get l10nSelectLanguage => 'Выберите язык';
 
   @override
-  String get l10nNext => 'Next';
+  String get l10nNext => 'Далее';
+
+  @override
+  String get l10nContinueWithApple => 'Продолжить с Apple';
+
+  @override
+  String get l10nLoginFailed => 'Ошибка входа';
+
+  @override
+  String get l10nSignUpFailed => 'Ошибка регистрации';
+
+  @override
+  String get l10nError => 'Ошибка';
 }

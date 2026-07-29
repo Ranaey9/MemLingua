@@ -70,8 +70,20 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nContinueWithGoogle => 'Google के साथ जारी रखें';
 
   @override
-  String get l10nSelectLanguage => 'Select Language';
+  String get l10nSelectLanguage => 'भाषा चुनें';
 
   @override
-  String get l10nNext => 'Next';
+  String get l10nNext => 'अगला';
+
+  @override
+  String get l10nContinueWithApple => 'Apple के साथ जारी रखें';
+
+  @override
+  String get l10nLoginFailed => 'लॉगिन विफल';
+
+  @override
+  String get l10nSignUpFailed => 'पंजीकरण विफल';
+
+  @override
+  String get l10nError => 'त्रुटि';
 }

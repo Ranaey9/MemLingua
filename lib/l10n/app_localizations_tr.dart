@@ -73,4 +73,16 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get l10nNext => 'İleri';
+
+  @override
+  String get l10nContinueWithApple => 'Apple ile Devam Et';
+
+  @override
+  String get l10nLoginFailed => 'Giriş başarısız';
+
+  @override
+  String get l10nSignUpFailed => 'Kayıt başarısız';
+
+  @override
+  String get l10nError => 'Hata';
 }

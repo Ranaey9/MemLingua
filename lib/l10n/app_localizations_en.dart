@@ -73,4 +73,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get l10nNext => 'Next';
+
+  @override
+  String get l10nContinueWithApple => 'Continue with Apple';
+
+  @override
+  String get l10nLoginFailed => 'Login failed';
+
+  @override
+  String get l10nSignUpFailed => 'Sign up failed';
+
+  @override
+  String get l10nError => 'Error';
 }

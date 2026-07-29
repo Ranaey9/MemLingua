@@ -24,5 +24,9 @@
     "l10nAlreadyHaveAccount": "Already have an account? ",
     "l10nContinueWithGoogle": "Continue with Google",
     "l10nSelectLanguage": "Select Language",
-    "l10nNext": "Next"
+    "l10nNext": "Next",
+    "l10nContinueWithApple": "Continue with Apple",
+    "l10nLoginFailed": "Login failed",
+    "l10nSignUpFailed": "Sign up failed",
+    "l10nError": "Error"
 }
