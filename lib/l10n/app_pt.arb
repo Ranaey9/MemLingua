@@ -19,5 +19,11 @@
     "l10nConfirmPasswordRequired": "Confirmar a senha é obrigatório",
     "l10nPasswordsDoNotMatch": "As senhas não coincidem",
     "l10nAlreadyHaveAccount": "Já tem uma conta? ",
-    "l10nContinueWithGoogle": "Continuar com o Google"
+    "l10nContinueWithGoogle": "Continuar com o Google",
+    "l10nSelectLanguage": "Selecionar idioma",
+    "l10nNext": "Próximo",
+    "l10nContinueWithApple": "Continuar com a Apple",
+    "l10nLoginFailed": "Falha no login",
+    "l10nSignUpFailed": "Falha no cadastro",
+    "l10nError": "Erro"
 }

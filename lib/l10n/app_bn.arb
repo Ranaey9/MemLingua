@@ -19,5 +19,11 @@
     "l10nConfirmPasswordRequired": "পাসওয়ার্ড নিশ্চিত করা আবশ্যক",
     "l10nPasswordsDoNotMatch": "পাসওয়ার্ড মিলছে না",
     "l10nAlreadyHaveAccount": "ইতিমধ্যেই একটি অ্যাকাউন্ট আছে? ",
-    "l10nContinueWithGoogle": "Google দিয়ে চালিয়ে যান"
+    "l10nContinueWithGoogle": "Google দিয়ে চালিয়ে যান",
+    "l10nSelectLanguage": "ভাষা নির্বাচন করুন",
+    "l10nNext": "পরবর্তী",
+    "l10nContinueWithApple": "Apple দিয়ে চালিয়ে যান",
+    "l10nLoginFailed": "লগইন ব্যর্থ",
+    "l10nSignUpFailed": "নিবন্ধন ব্যর্থ",
+    "l10nError": "ত্রুটি"
 }

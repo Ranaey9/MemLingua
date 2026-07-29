@@ -74,8 +74,20 @@ class AppLocalizationsFr extends AppLocalizations {
   String get l10nContinueWithGoogle => 'Continuer avec Google';
 
   @override
-  String get l10nSelectLanguage => 'Select Language';
+  String get l10nSelectLanguage => 'Sélectionner la langue';
 
   @override
-  String get l10nNext => 'Next';
+  String get l10nNext => 'Suivant';
+
+  @override
+  String get l10nContinueWithApple => 'Continuer avec Apple';
+
+  @override
+  String get l10nLoginFailed => 'Échec de la connexion';
+
+  @override
+  String get l10nSignUpFailed => 'Échec de l\'inscription';
+
+  @override
+  String get l10nError => 'Erreur';
 }

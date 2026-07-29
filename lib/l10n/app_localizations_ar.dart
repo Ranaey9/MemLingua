@@ -70,8 +70,20 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nContinueWithGoogle => 'المتابعة باستخدام Google';
 
   @override
-  String get l10nSelectLanguage => 'Select Language';
+  String get l10nSelectLanguage => 'اختر اللغة';
 
   @override
-  String get l10nNext => 'Next';
+  String get l10nNext => 'التالي';
+
+  @override
+  String get l10nContinueWithApple => 'المتابعة باستخدام Apple';
+
+  @override
+  String get l10nLoginFailed => 'فشل تسجيل الدخول';
+
+  @override
+  String get l10nSignUpFailed => 'فشل إنشاء الحساب';
+
+  @override
+  String get l10nError => 'خطأ';
 }

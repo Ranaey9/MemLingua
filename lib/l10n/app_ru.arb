@@ -19,5 +19,11 @@
     "l10nConfirmPasswordRequired": "Необходимо подтвердить пароль",
     "l10nPasswordsDoNotMatch": "Пароли не совпадают",
     "l10nAlreadyHaveAccount": "Уже есть аккаунт? ",
-    "l10nContinueWithGoogle": "Продолжить с Google"
+    "l10nContinueWithGoogle": "Продолжить с Google",
+    "l10nSelectLanguage": "Выберите язык",
+    "l10nNext": "Далее",
+    "l10nContinueWithApple": "Продолжить с Apple",
+    "l10nLoginFailed": "Ошибка входа",
+    "l10nSignUpFailed": "Ошибка регистрации",
+    "l10nError": "Ошибка"
 }

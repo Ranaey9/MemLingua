@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-/// Şifre göz ikonu ve prefix ikonu destekleyen gelişmiş text field widget'ı.
 class CustomTextField extends StatefulWidget {
   final TextEditingController controller;
   final String hintText;

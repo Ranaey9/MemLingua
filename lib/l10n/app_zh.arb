@@ -19,5 +19,11 @@
     "l10nConfirmPasswordRequired": "需要确认密码",
     "l10nPasswordsDoNotMatch": "密码不匹配",
     "l10nAlreadyHaveAccount": "已有账户？ ",
-    "l10nContinueWithGoogle": "使用Google继续"
+    "l10nContinueWithGoogle": "使用Google继续",
+    "l10nSelectLanguage": "选择语言",
+    "l10nNext": "下一步",
+    "l10nContinueWithApple": "使用Apple继续",
+    "l10nLoginFailed": "登录失败",
+    "l10nSignUpFailed": "注册失败",
+    "l10nError": "错误"
 }
