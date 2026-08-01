@@ -90,4 +90,13 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get l10nError => 'Erreur';
+
+  @override
+  String get appName => 'MemLingua';
+
+  @override
+  String get selectLanguageHint => 'Select';
+
+  @override
+  String get skipButton => 'Skip';
 }

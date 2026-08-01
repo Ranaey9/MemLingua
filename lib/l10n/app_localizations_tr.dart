@@ -85,4 +85,13 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get l10nError => 'Hata';
+
+  @override
+  String get appName => 'MemLingua';
+
+  @override
+  String get selectLanguageHint => 'Seç';
+
+  @override
+  String get skipButton => 'Geç';
 }

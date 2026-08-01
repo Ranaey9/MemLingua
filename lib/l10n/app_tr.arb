@@ -25,5 +25,9 @@
     "l10nContinueWithApple": "Apple ile Devam Et",
     "l10nLoginFailed": "Giriş başarısız",
     "l10nSignUpFailed": "Kayıt başarısız",
-    "l10nError": "Hata"
+    "l10nError": "Hata",
+    "appName": "MemLingua",
+    "selectLanguageHint": "Seç",
+     "skipButton": "Geç"
+
 }

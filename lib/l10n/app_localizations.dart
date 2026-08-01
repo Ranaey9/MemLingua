@@ -269,6 +269,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Error'**
   String get l10nError;
+
+  /// No description provided for @appName.
+  ///
+  /// In en, this message translates to:
+  /// **'MemLingua'**
+  String get appName;
+
+  /// No description provided for @selectLanguageHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select'**
+  String get selectLanguageHint;
+
+  /// No description provided for @skipButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get skipButton;
 }
 
 class _AppLocalizationsDelegate

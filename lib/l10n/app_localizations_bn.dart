@@ -85,4 +85,13 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get l10nError => 'ত্রুটি';
+
+  @override
+  String get appName => 'MemLingua';
+
+  @override
+  String get selectLanguageHint => 'Select';
+
+  @override
+  String get skipButton => 'Skip';
 }
