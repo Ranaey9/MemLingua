@@ -25,7 +25,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
       if (result != null && mounted) {
         Navigator.pushAndRemoveUntil(
           context,
-          MaterialPageRoute(builder: (context) => const LanguageScreen()),
+          MaterialPageRoute(builder: (context) => const WelcomeLanguageScreen()),
           (route) => false,
         );
         return;
@@ -62,7 +62,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
       if (mounted) {
         Navigator.pushAndRemoveUntil(
           context,
-          MaterialPageRoute(builder: (context) => const LanguageScreen()),
+          MaterialPageRoute(builder: (context) => const WelcomeLanguageScreen()),
           (route) => false,
         );
         return;

@@ -88,4 +88,13 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get l10nError => 'Ошибка';
+
+  @override
+  String get appName => 'MemLingua';
+
+  @override
+  String get selectLanguageHint => 'Select';
+
+  @override
+  String get skipButton => 'Skip';
 }

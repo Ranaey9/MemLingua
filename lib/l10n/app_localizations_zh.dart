@@ -85,4 +85,13 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get l10nError => '错误';
+
+  @override
+  String get appName => 'MemLingua';
+
+  @override
+  String get selectLanguageHint => 'Select';
+
+  @override
+  String get skipButton => 'Skip';
 }

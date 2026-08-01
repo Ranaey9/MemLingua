@@ -86,4 +86,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get l10nError => 'خطأ';
+
+  @override
+  String get appName => 'MemLingua';
+
+  @override
+  String get selectLanguageHint => 'Select';
+
+  @override
+  String get skipButton => 'Skip';
 }

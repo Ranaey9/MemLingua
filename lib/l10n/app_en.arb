@@ -28,5 +28,8 @@
     "l10nContinueWithApple": "Continue with Apple",
     "l10nLoginFailed": "Login failed",
     "l10nSignUpFailed": "Sign up failed",
-    "l10nError": "Error"
+    "l10nError": "Error",
+    "appName": "MemLingua",
+    "selectLanguageHint": "Select",
+  "skipButton": "Skip"
 }

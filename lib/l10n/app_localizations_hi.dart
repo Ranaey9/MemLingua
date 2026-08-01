@@ -86,4 +86,13 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get l10nError => 'त्रुटि';
+
+  @override
+  String get appName => 'MemLingua';
+
+  @override
+  String get selectLanguageHint => 'Select';
+
+  @override
+  String get skipButton => 'Skip';
 }
