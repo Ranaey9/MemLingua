@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:mem_lingua/l10n/app_localizations.dart';
+// Giriş yap ekranına yönlendirme yapabilmek için ilgili ekranı içe aktarıyoruz
+import 'package:mem_lingua/features/auth/presentation/screens/login_screen.dart';
 
 // Seçilen dil bilgisini uygulama genelinde saklayan ve takip eden Riverpod sağlayıcısı (Provider)
 final selectedLanguageProvider = StateProvider<Locale?>((ref) => null);
@@ -130,7 +132,15 @@ class WelcomeLanguageScreen extends ConsumerWidget {
                 child: ElevatedButton(
                   onPressed: selectedLang == null
                       ? null // Eğer dil seçilmediyse buton tıklanamaz (pasif) olur
-                      : () {}, // Dil seçildikten sonra çalışacak yönlendirme aksiyonu
+                      : () {
+                          // Kullanıcı dil seçip "Geç" butonuna bastığında LoginScreen sayfasına yönlendirir
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const LoginScreen(),
+                            ),
+                          );
+                        },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: primaryColor,
                     disabledBackgroundColor: Colors.grey.shade200,
