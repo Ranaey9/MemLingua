@@ -27,17 +27,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nPasswordRequired => 'पासवर्ड आवश्यक है';
 
   @override
-  String get l10nPasswordMinLength =>
-      'पासवर्ड कम से कम 6 अक्षरों का होना चाहिए';
+  String get l10nPasswordMinLength => 'पासवर्ड कम से कम 6 वर्ण का होना चाहिए';
 
   @override
-  String get l10nLogin => 'लॉग इन';
+  String get l10nLogin => 'लॉग इन करें';
 
   @override
   String get l10nOr => 'या';
 
   @override
-  String get l10nDontHaveAccount => 'क्या आपका खाता नहीं है? ';
+  String get l10nDontHaveAccount => 'खाता नहीं है? ';
 
   @override
   String get l10nSignUp => 'साइन अप करें';
@@ -52,19 +51,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nFullName => 'पूरा नाम';
 
   @override
-  String get l10nNameRequired => 'नाम आवश्यक है';
+  String get l10nNameRequired => 'पूरा नाम आवश्यक है';
 
   @override
   String get l10nConfirmPassword => 'पासवर्ड की पुष्टि करें';
 
   @override
-  String get l10nConfirmPasswordRequired => 'पासवर्ड की पुष्टि करना आवश्यक है';
+  String get l10nConfirmPasswordRequired => 'पासवर्ड की पुष्टि आवश्यक है';
 
   @override
   String get l10nPasswordsDoNotMatch => 'पासवर्ड मेल नहीं खाते';
 
   @override
-  String get l10nAlreadyHaveAccount => 'क्या आपके पास पहले से एक खाता है? ';
+  String get l10nAlreadyHaveAccount => 'क्या आपके पास पहले से खाता है? ';
 
   @override
   String get l10nContinueWithGoogle => 'Google के साथ जारी रखें';
@@ -73,7 +72,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nSelectLanguage => 'भाषा चुनें';
 
   @override
-  String get l10nNext => 'अगला';
+  String get l10nNext => 'आगे';
 
   @override
   String get l10nContinueWithApple => 'Apple के साथ जारी रखें';
@@ -82,7 +81,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nLoginFailed => 'लॉगिन विफल';
 
   @override
-  String get l10nSignUpFailed => 'पंजीकरण विफल';
+  String get l10nSignUpFailed => 'साइन अप विफल';
 
   @override
   String get l10nError => 'त्रुटि';
@@ -91,8 +90,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'चुनें';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'छोड़ें';
 }

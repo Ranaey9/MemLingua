@@ -16,23 +16,24 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nEmail => 'Correo electrónico';
 
   @override
-  String get l10nEmailRequired => 'El correo es requerido';
+  String get l10nEmailRequired => 'El correo electrónico es obligatorio';
 
   @override
-  String get l10nEnterValidEmail => 'Por favor ingrese un correo válido';
+  String get l10nEnterValidEmail =>
+      'Por favor, introduce un correo electrónico válido';
 
   @override
   String get l10nPassword => 'Contraseña';
 
   @override
-  String get l10nPasswordRequired => 'La contraseña es requerida';
+  String get l10nPasswordRequired => 'La contraseña es obligatoria';
 
   @override
   String get l10nPasswordMinLength =>
       'La contraseña debe tener al menos 6 caracteres';
 
   @override
-  String get l10nLogin => 'Iniciar sesión';
+  String get l10nLogin => 'Iniciar Sesión';
 
   @override
   String get l10nOr => 'o';
@@ -44,7 +45,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nSignUp => 'Regístrate';
 
   @override
-  String get l10nCreateAccount => 'Crear cuenta';
+  String get l10nCreateAccount => 'Crear Cuenta';
 
   @override
   String get l10nSignUpToStartLearning => 'Regístrate para empezar a aprender';
@@ -53,13 +54,14 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nFullName => 'Nombre completo';
 
   @override
-  String get l10nNameRequired => 'El nombre es requerido';
+  String get l10nNameRequired => 'El nombre completo es obligatorio';
 
   @override
   String get l10nConfirmPassword => 'Confirmar contraseña';
 
   @override
-  String get l10nConfirmPasswordRequired => 'Confirmar contraseña es requerido';
+  String get l10nConfirmPasswordRequired =>
+      'Se requiere confirmación de contraseña';
 
   @override
   String get l10nPasswordsDoNotMatch => 'Las contraseñas no coinciden';
@@ -71,7 +73,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nContinueWithGoogle => 'Continuar con Google';
 
   @override
-  String get l10nSelectLanguage => 'Seleccionar idioma';
+  String get l10nSelectLanguage => 'Seleccionar Idioma';
 
   @override
   String get l10nNext => 'Siguiente';
@@ -83,7 +85,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nLoginFailed => 'Error al iniciar sesión';
 
   @override
-  String get l10nSignUpFailed => 'Error al registrarse';
+  String get l10nSignUpFailed => 'Error en el registro';
 
   @override
   String get l10nError => 'Error';
@@ -92,8 +94,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'Seleccionar';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'Omitir';
 }

@@ -9,7 +9,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get l10nSmartestWayToLearn => 'أذكى طريقة لتعلم الكلمات';
+  String get l10nSmartestWayToLearn => 'أذكى طريقة لتعلّم الكلمات';
 
   @override
   String get l10nEmail => 'البريد الإلكتروني';
@@ -18,7 +18,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nEmailRequired => 'البريد الإلكتروني مطلوب';
 
   @override
-  String get l10nEnterValidEmail => 'يرجى إدخال بريد إلكتروني صحيح';
+  String get l10nEnterValidEmail => 'الرجاء إدخال بريد إلكتروني صالح';
 
   @override
   String get l10nPassword => 'كلمة المرور';
@@ -28,7 +28,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get l10nPasswordMinLength =>
-      'يجب أن تتكون كلمة المرور من 6 أحرف على الأقل';
+      'يجب أن تكون كلمة المرور 6 أحرف على الأقل';
 
   @override
   String get l10nLogin => 'تسجيل الدخول';
@@ -46,13 +46,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nCreateAccount => 'إنشاء حساب';
 
   @override
-  String get l10nSignUpToStartLearning => 'سجل لتبدأ التعلم';
+  String get l10nSignUpToStartLearning => 'سجل للبدء في التعلم';
 
   @override
   String get l10nFullName => 'الاسم الكامل';
 
   @override
-  String get l10nNameRequired => 'الاسم مطلوب';
+  String get l10nNameRequired => 'الاسم الكامل مطلوب';
 
   @override
   String get l10nConfirmPassword => 'تأكيد كلمة المرور';
@@ -64,10 +64,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nPasswordsDoNotMatch => 'كلمات المرور غير متطابقة';
 
   @override
-  String get l10nAlreadyHaveAccount => 'لديك حساب بالفعل؟ ';
+  String get l10nAlreadyHaveAccount => 'هل لديك حساب بالفعل؟ ';
 
   @override
-  String get l10nContinueWithGoogle => 'المتابعة باستخدام Google';
+  String get l10nContinueWithGoogle => 'المتابعة باستخدام جوجل';
 
   @override
   String get l10nSelectLanguage => 'اختر اللغة';
@@ -76,13 +76,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nNext => 'التالي';
 
   @override
-  String get l10nContinueWithApple => 'المتابعة باستخدام Apple';
+  String get l10nContinueWithApple => 'المتابعة باستخدام أبل';
 
   @override
   String get l10nLoginFailed => 'فشل تسجيل الدخول';
 
   @override
-  String get l10nSignUpFailed => 'فشل إنشاء الحساب';
+  String get l10nSignUpFailed => 'فشل التسجيل';
 
   @override
   String get l10nError => 'خطأ';
@@ -91,8 +91,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'اختر';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'تخطي';
 }

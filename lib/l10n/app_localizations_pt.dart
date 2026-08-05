@@ -41,25 +41,26 @@ class AppLocalizationsPt extends AppLocalizations {
   String get l10nDontHaveAccount => 'Não tem uma conta? ';
 
   @override
-  String get l10nSignUp => 'Inscrever-se';
+  String get l10nSignUp => 'Cadastre-se';
 
   @override
-  String get l10nCreateAccount => 'Criar conta';
+  String get l10nCreateAccount => 'Criar Conta';
 
   @override
-  String get l10nSignUpToStartLearning => 'Inscreva-se para começar a aprender';
+  String get l10nSignUpToStartLearning => 'Cadastre-se para começar a aprender';
 
   @override
-  String get l10nFullName => 'Nome completo';
+  String get l10nFullName => 'Nome Completo';
 
   @override
-  String get l10nNameRequired => 'O nome é obrigatório';
+  String get l10nNameRequired => 'O nome completo é obrigatório';
 
   @override
-  String get l10nConfirmPassword => 'Confirmar senha';
+  String get l10nConfirmPassword => 'Confirmar Senha';
 
   @override
-  String get l10nConfirmPasswordRequired => 'Confirmar a senha é obrigatório';
+  String get l10nConfirmPasswordRequired =>
+      'A confirmação de senha é obrigatória';
 
   @override
   String get l10nPasswordsDoNotMatch => 'As senhas não coincidem';
@@ -71,10 +72,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get l10nContinueWithGoogle => 'Continuar com o Google';
 
   @override
-  String get l10nSelectLanguage => 'Selecionar idioma';
+  String get l10nSelectLanguage => 'Selecionar Idioma';
 
   @override
-  String get l10nNext => 'Próximo';
+  String get l10nNext => 'Avançar';
 
   @override
   String get l10nContinueWithApple => 'Continuar com a Apple';
@@ -92,8 +93,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'Selecionar';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'Pular';
 }
