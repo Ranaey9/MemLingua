@@ -9,34 +9,34 @@ class AppLocalizationsBn extends AppLocalizations {
   AppLocalizationsBn([String locale = 'bn']) : super(locale);
 
   @override
-  String get l10nSmartestWayToLearn => 'শব্দ শেখার সবচেয়ে স্মার্ট উপায়';
+  String get l10nSmartestWayToLearn => 'শব্দ শেখার সবচেয়ে বুদ্ধিমান উপায়';
 
   @override
-  String get l10nEmail => 'ইমেইল';
+  String get l10nEmail => 'ইমেল';
 
   @override
-  String get l10nEmailRequired => 'ইমেইল আবশ্যক';
+  String get l10nEmailRequired => 'ইমেল প্রয়োজন';
 
   @override
-  String get l10nEnterValidEmail => 'অনুগ্রহ করে একটি বৈধ ইমেইল লিখুন';
+  String get l10nEnterValidEmail => 'দয়া করে একটি বৈধ ইমেল দিন';
 
   @override
   String get l10nPassword => 'পাসওয়ার্ড';
 
   @override
-  String get l10nPasswordRequired => 'পাসওয়ার্ড আবশ্যক';
+  String get l10nPasswordRequired => 'পাসওয়ার্ড প্রয়োজন';
 
   @override
-  String get l10nPasswordMinLength => 'পাসওয়ার্ড কমপক্ষে 6 অক্ষরের হতে হবে';
+  String get l10nPasswordMinLength => 'পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে';
 
   @override
-  String get l10nLogin => 'লগইন';
+  String get l10nLogin => 'লগইন করুন';
 
   @override
-  String get l10nOr => 'বা';
+  String get l10nOr => 'অথবা';
 
   @override
-  String get l10nDontHaveAccount => 'কোনো অ্যাকাউন্ট নেই? ';
+  String get l10nDontHaveAccount => 'অ্যাকাউন্ট নেই? ';
 
   @override
   String get l10nSignUp => 'নিবন্ধন করুন';
@@ -48,25 +48,25 @@ class AppLocalizationsBn extends AppLocalizations {
   String get l10nSignUpToStartLearning => 'শেখা শুরু করতে নিবন্ধন করুন';
 
   @override
-  String get l10nFullName => 'পুরো নাম';
+  String get l10nFullName => 'পূর্ণ নাম';
 
   @override
-  String get l10nNameRequired => 'নাম আবশ্যক';
+  String get l10nNameRequired => 'পূর্ণ নাম প্রয়োজন';
 
   @override
   String get l10nConfirmPassword => 'পাসওয়ার্ড নিশ্চিত করুন';
 
   @override
-  String get l10nConfirmPasswordRequired => 'পাসওয়ার্ড নিশ্চিত করা আবশ্যক';
+  String get l10nConfirmPasswordRequired => 'পাসওয়ার্ড নিশ্চিতকরণ প্রয়োজন';
 
   @override
   String get l10nPasswordsDoNotMatch => 'পাসওয়ার্ড মিলছে না';
 
   @override
-  String get l10nAlreadyHaveAccount => 'ইতিমধ্যেই একটি অ্যাকাউন্ট আছে? ';
+  String get l10nAlreadyHaveAccount => 'ইতিমধ্যেই অ্যাকাউন্ট আছে? ';
 
   @override
-  String get l10nContinueWithGoogle => 'Google দিয়ে চালিয়ে যান';
+  String get l10nContinueWithGoogle => 'গুগল দিয়ে চালিয়ে যান';
 
   @override
   String get l10nSelectLanguage => 'ভাষা নির্বাচন করুন';
@@ -75,13 +75,13 @@ class AppLocalizationsBn extends AppLocalizations {
   String get l10nNext => 'পরবর্তী';
 
   @override
-  String get l10nContinueWithApple => 'Apple দিয়ে চালিয়ে যান';
+  String get l10nContinueWithApple => 'অ্যাপল দিয়ে চালিয়ে যান';
 
   @override
-  String get l10nLoginFailed => 'লগইন ব্যর্থ';
+  String get l10nLoginFailed => 'লগইন ব্যর্থ হয়েছে';
 
   @override
-  String get l10nSignUpFailed => 'নিবন্ধন ব্যর্থ';
+  String get l10nSignUpFailed => 'নিবন্ধন ব্যর্থ হয়েছে';
 
   @override
   String get l10nError => 'ত্রুটি';
@@ -90,8 +90,8 @@ class AppLocalizationsBn extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'নির্বাচন করুন';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'এড়িয়ে যান';
 }

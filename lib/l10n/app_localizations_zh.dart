@@ -9,25 +9,25 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get l10nSmartestWayToLearn => '最聪明的学习词汇的方式';
+  String get l10nSmartestWayToLearn => '学习单词的最聪明的方​​法';
 
   @override
-  String get l10nEmail => '电子邮件';
+  String get l10nEmail => '电子邮箱';
 
   @override
-  String get l10nEmailRequired => '需要电子邮件';
+  String get l10nEmailRequired => '电子邮箱是必填项';
 
   @override
-  String get l10nEnterValidEmail => '请输入有效的电子邮件';
+  String get l10nEnterValidEmail => '请输入有效的电子邮箱';
 
   @override
   String get l10nPassword => '密码';
 
   @override
-  String get l10nPasswordRequired => '需要密码';
+  String get l10nPasswordRequired => '密码是必填项';
 
   @override
-  String get l10nPasswordMinLength => '密码必须至少为6个字符';
+  String get l10nPasswordMinLength => '密码长度不能少于6位';
 
   @override
   String get l10nLogin => '登录';
@@ -36,37 +36,37 @@ class AppLocalizationsZh extends AppLocalizations {
   String get l10nOr => '或';
 
   @override
-  String get l10nDontHaveAccount => '没有账户？ ';
+  String get l10nDontHaveAccount => '还没有账号？ ';
 
   @override
   String get l10nSignUp => '注册';
 
   @override
-  String get l10nCreateAccount => '创建账户';
+  String get l10nCreateAccount => '创建账号';
 
   @override
-  String get l10nSignUpToStartLearning => '注册开始学习';
+  String get l10nSignUpToStartLearning => '注册以开始学习';
 
   @override
   String get l10nFullName => '全名';
 
   @override
-  String get l10nNameRequired => '需要姓名';
+  String get l10nNameRequired => '全名是必填项';
 
   @override
   String get l10nConfirmPassword => '确认密码';
 
   @override
-  String get l10nConfirmPasswordRequired => '需要确认密码';
+  String get l10nConfirmPasswordRequired => '确认密码是必填项';
 
   @override
-  String get l10nPasswordsDoNotMatch => '密码不匹配';
+  String get l10nPasswordsDoNotMatch => '两次输入的密码不一致';
 
   @override
-  String get l10nAlreadyHaveAccount => '已有账户？ ';
+  String get l10nAlreadyHaveAccount => '已经有账号了？ ';
 
   @override
-  String get l10nContinueWithGoogle => '使用Google继续';
+  String get l10nContinueWithGoogle => '使用 Google 继续';
 
   @override
   String get l10nSelectLanguage => '选择语言';
@@ -75,7 +75,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get l10nNext => '下一步';
 
   @override
-  String get l10nContinueWithApple => '使用Apple继续';
+  String get l10nContinueWithApple => '使用 Apple 继续';
 
   @override
   String get l10nLoginFailed => '登录失败';
@@ -90,8 +90,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => '选择';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => '跳过';
 }
