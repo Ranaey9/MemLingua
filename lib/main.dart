@@ -1,31 +1,46 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
-import 'package:firebase_core/firebase_core.dart';
-import 'package:mem_lingua/features/onboarding/language_screen.dart';
-import 'package:mem_lingua/l10n/app_localizations.dart';
-import 'firebase_options.dart';
+import 'package:firebase_core/firebase_core.dart'; // 1. Firebase kütüphanesini içe aktar
+import 'l10n/app_localizations.dart';
+import 'features/onboarding/language_screen.dart';
 
-void main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+// Güvenli Dil Yönetim Sınıfı
+class LocaleNotifier extends Notifier<Locale> {
+  @override
+  Locale build() {
+    return const Locale('tr');
+  }
 
-  runApp(const ProviderScope(child: MemLinguaApp()));
+  void changeLocale(String languageCode) {
+    state = Locale(languageCode);
+  }
 }
 
-class MemLinguaApp extends StatelessWidget {
-  const MemLinguaApp({super.key});
+final localeProvider = NotifierProvider<LocaleNotifier, Locale>(() {
+  return LocaleNotifier();
+});
+
+void main() async {
+  // 2. Fonksiyonu async yapıyoruz
+  WidgetsFlutterBinding.ensureInitialized(); // 3. Flutter altyapısını bağlıyoruz
+  await Firebase.initializeApp(); // 4. Firebase'i başlatıyoruz
+
+  runApp(const ProviderScope(child: MyApp()));
+}
+
+class MyApp extends ConsumerWidget {
+  const MyApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final currentLocale = ref.watch(localeProvider);
+
     return MaterialApp(
       title: 'MemLingua',
       debugShowCheckedModeBanner: false,
-
+      locale: currentLocale,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-
-      locale: const Locale('tr'),
       home: const WelcomeLanguageScreen(),
     );
   }
