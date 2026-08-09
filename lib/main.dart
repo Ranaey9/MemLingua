@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:firebase_core/firebase_core.dart'; // 1. Firebase kütüphanesini içe aktar
+import 'package:firebase_core/firebase_core.dart';
+import 'firebase_options.dart'; // 1. Yeni oluşan dosyayı içe aktarıyoruz
 import 'l10n/app_localizations.dart';
 import 'features/onboarding/language_screen.dart';
 
-// Güvenli Dil Yönetim Sınıfı
 class LocaleNotifier extends Notifier<Locale> {
   @override
   Locale build() {
@@ -21,9 +21,10 @@ final localeProvider = NotifierProvider<LocaleNotifier, Locale>(() {
 });
 
 void main() async {
-  // 2. Fonksiyonu async yapıyoruz
-  WidgetsFlutterBinding.ensureInitialized(); // 3. Flutter altyapısını bağlıyoruz
-  await Firebase.initializeApp(); // 4. Firebase'i başlatıyoruz
+  WidgetsFlutterBinding.ensureInitialized();
+
+  // 2. Options parametresini buraya ekliyoruz
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
   runApp(const ProviderScope(child: MyApp()));
 }
