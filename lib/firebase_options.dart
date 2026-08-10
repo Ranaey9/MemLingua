@@ -56,7 +56,6 @@ class DefaultFirebaseOptions {
     projectId: 'mem-lingua',
     storageBucket: 'mem-lingua.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyB1H0bOC5u_CfZdZAlkzrDmMDWfG3UCJ6U',
     appId: '1:1037512841667:ios:1665c2660ed639bc4cc576',
