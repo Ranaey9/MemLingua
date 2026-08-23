@@ -6,7 +6,6 @@ import '../../data/auth_service.dart';
 import '../widgets/custom_text_field.dart';
 import '../widgets/social_login_buttons.dart';
 import 'login_screen.dart';
-import '../../../onboarding/language_screen.dart';
 import '../../../../l10n/app_localizations.dart';
 
 class SignupScreen extends StatefulWidget {
@@ -114,8 +113,9 @@ class _SignupScreenState extends State<SignupScreen> {
                     hintText: l10n?.l10nFullName ?? 'Full Name',
                     prefixIcon: Icons.person_outline,
                     validator: (value) {
-                      if (value == null || value.isEmpty)
+                      if (value == null || value.isEmpty) {
                         return l10n?.l10nNameRequired ?? 'Name is required';
+                      }
                       return null;
                     },
                   ),
@@ -127,11 +127,13 @@ class _SignupScreenState extends State<SignupScreen> {
                     prefixIcon: Icons.email_outlined,
                     keyboardType: TextInputType.emailAddress,
                     validator: (value) {
-                      if (value == null || value.isEmpty)
+                      if (value == null || value.isEmpty) {
                         return l10n?.l10nEmailRequired ?? 'Email is required';
-                      if (!value.contains('@'))
+                      }
+                      if (!value.contains('@')) {
                         return l10n?.l10nEnterValidEmail ??
                             'Enter a valid email';
+                      }
                       return null;
                     },
                   ),
@@ -143,12 +145,14 @@ class _SignupScreenState extends State<SignupScreen> {
                     prefixIcon: Icons.lock_outline,
                     isPassword: true,
                     validator: (value) {
-                      if (value == null || value.isEmpty)
+                      if (value == null || value.isEmpty) {
                         return l10n?.l10nPasswordRequired ??
                             'Password is required';
-                      if (value.length < 6)
+                      }
+                      if (value.length < 6) {
                         return l10n?.l10nPasswordMinLength ??
                             'Password must be at least 6 characters';
+                      }
                       return null;
                     },
                   ),
@@ -160,12 +164,14 @@ class _SignupScreenState extends State<SignupScreen> {
                     prefixIcon: Icons.lock_outline,
                     isPassword: true,
                     validator: (value) {
-                      if (value == null || value.isEmpty)
+                      if (value == null || value.isEmpty) {
                         return l10n?.l10nConfirmPasswordRequired ??
                             'Confirm password is required';
-                      if (value != _passwordController.text)
+                      }
+                      if (value != _passwordController.text) {
                         return l10n?.l10nPasswordsDoNotMatch ??
                             'Passwords do not match';
+                      }
                       return null;
                     },
                   ),
