@@ -287,6 +287,90 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Skip'**
   String get skipButton;
+
+  /// No description provided for @myDeckListTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My Word Decks'**
+  String get myDeckListTitle;
+
+  /// No description provided for @addDeckTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add New Folder'**
+  String get addDeckTitle;
+
+  /// No description provided for @folderNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Folder name (e.g., IELTS)'**
+  String get folderNameHint;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @create.
+  ///
+  /// In en, this message translates to:
+  /// **'Create'**
+  String get create;
+
+  /// No description provided for @emptyDecks.
+  ///
+  /// In en, this message translates to:
+  /// **'No folders added yet. Click the + button.'**
+  String get emptyDecks;
+
+  /// No description provided for @noWordsInDeck.
+  ///
+  /// In en, this message translates to:
+  /// **'No words in this deck yet.\nYou can add them using the button below.'**
+  String get noWordsInDeck;
+
+  /// No description provided for @addCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Card'**
+  String get addCard;
+
+  /// No description provided for @englishWord.
+  ///
+  /// In en, this message translates to:
+  /// **'English Word'**
+  String get englishWord;
+
+  /// No description provided for @turkishMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Turkish Meaning'**
+  String get turkishMeaning;
+
+  /// No description provided for @add.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get add;
+
+  /// No description provided for @newCardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add New Word Card'**
+  String get newCardTitle;
+
+  /// No description provided for @englishWordHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g., Apple'**
+  String get englishWordHint;
+
+  /// No description provided for @turkishMeaningHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g., Elma'**
+  String get turkishMeaningHint;
 }
 
 class _AppLocalizationsDelegate

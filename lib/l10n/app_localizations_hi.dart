@@ -27,23 +27,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nPasswordRequired => 'पासवर्ड आवश्यक है';
 
   @override
-  String get l10nPasswordMinLength =>
-      'पासवर्ड कम से कम 6 अक्षरों का होना चाहिए';
+  String get l10nPasswordMinLength => 'पासवर्ड कम से कम 6 वर्ण का होना चाहिए';
 
   @override
-  String get l10nLogin => 'लॉग इन';
+  String get l10nLogin => 'लॉग in';
 
   @override
   String get l10nOr => 'या';
 
   @override
-  String get l10nDontHaveAccount => 'क्या आपका खाता नहीं है? ';
+  String get l10nDontHaveAccount => 'खाता नहीं है? ';
 
   @override
   String get l10nSignUp => 'साइन अप करें';
 
   @override
-  String get l10nCreateAccount => 'खाता बनाएं';
+  String get l10nCreateAccount => 'खाता बनाएँ';
 
   @override
   String get l10nSignUpToStartLearning => 'सीखना शुरू करने के लिए साइन अप करें';
@@ -64,7 +63,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nPasswordsDoNotMatch => 'पासवर्ड मेल नहीं खाते';
 
   @override
-  String get l10nAlreadyHaveAccount => 'क्या आपके पास पहले से एक खाता है? ';
+  String get l10nAlreadyHaveAccount => 'पहले से खाता है? ';
 
   @override
   String get l10nContinueWithGoogle => 'Google के साथ जारी रखें';
@@ -79,10 +78,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nContinueWithApple => 'Apple के साथ जारी रखें';
 
   @override
-  String get l10nLoginFailed => 'लॉगिन विफल';
+  String get l10nLoginFailed => 'लॉगिन विफल रहा';
 
   @override
-  String get l10nSignUpFailed => 'पंजीकरण विफल';
+  String get l10nSignUpFailed => 'साइन अप विफल रहा';
 
   @override
   String get l10nError => 'त्रुटि';
@@ -91,8 +90,52 @@ class AppLocalizationsHi extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'चुनें';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'छोड़ें';
+
+  @override
+  String get myDeckListTitle => 'मेरे शब्द डेक';
+
+  @override
+  String get addDeckTitle => 'नया फ़ोल्डर जोड़ें';
+
+  @override
+  String get folderNameHint => 'फ़ोल्डर का नाम (जैसे IELTS)';
+
+  @override
+  String get cancel => 'रद्द करें';
+
+  @override
+  String get create => 'बनाएँ';
+
+  @override
+  String get emptyDecks =>
+      'अभी तक कोई फ़ोल्डर नहीं जोड़ा गया। + बटन पर क्लिक करें।';
+
+  @override
+  String get noWordsInDeck =>
+      'इस डेक में अभी तक कोई शब्द नहीं है।\nआप नीचे दिए गए बटन का उपयोग करके जोड़ सकते हैं।';
+
+  @override
+  String get addCard => 'कार्ड जोड़ें';
+
+  @override
+  String get englishWord => 'अंग्रेज़ी शब्द';
+
+  @override
+  String get turkishMeaning => 'तुर्की अर्थ';
+
+  @override
+  String get add => 'जोड़ें';
+
+  @override
+  String get newCardTitle => 'नया शब्द कार्ड जोड़ें';
+
+  @override
+  String get englishWordHint => 'उदा: Apple';
+
+  @override
+  String get turkishMeaningHint => 'उदा: Elma';
 }

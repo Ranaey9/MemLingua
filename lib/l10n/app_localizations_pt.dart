@@ -41,13 +41,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get l10nDontHaveAccount => 'Não tem uma conta? ';
 
   @override
-  String get l10nSignUp => 'Inscrever-se';
+  String get l10nSignUp => 'Cadastrar-se';
 
   @override
   String get l10nCreateAccount => 'Criar conta';
 
   @override
-  String get l10nSignUpToStartLearning => 'Inscreva-se para começar a aprender';
+  String get l10nSignUpToStartLearning => 'Cadastre-se para começar a aprender';
 
   @override
   String get l10nFullName => 'Nome completo';
@@ -59,7 +59,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get l10nConfirmPassword => 'Confirmar senha';
 
   @override
-  String get l10nConfirmPasswordRequired => 'Confirmar a senha é obrigatório';
+  String get l10nConfirmPasswordRequired =>
+      'A confirmação de senha é obrigatória';
 
   @override
   String get l10nPasswordsDoNotMatch => 'As senhas não coincidem';
@@ -92,8 +93,51 @@ class AppLocalizationsPt extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'Selecionar';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'Pular';
+
+  @override
+  String get myDeckListTitle => 'Meus baralhos de palavras';
+
+  @override
+  String get addDeckTitle => 'Adicionar nova pasta';
+
+  @override
+  String get folderNameHint => 'Nome da pasta (ex: IELTS)';
+
+  @override
+  String get cancel => 'Cancelar';
+
+  @override
+  String get create => 'Criar';
+
+  @override
+  String get emptyDecks => 'Nenhuma pasta adicionada ainda. Clique no botão +.';
+
+  @override
+  String get noWordsInDeck =>
+      'Nenhuma palavra neste baralho ainda.\nVocê pode adicioná-las usando o botão abaixo.';
+
+  @override
+  String get addCard => 'Adicionar cartão';
+
+  @override
+  String get englishWord => 'Palavra em inglês';
+
+  @override
+  String get turkishMeaning => 'Significado em turco';
+
+  @override
+  String get add => 'Adicionar';
+
+  @override
+  String get newCardTitle => 'Adicionar novo cartão de palavra';
+
+  @override
+  String get englishWordHint => 'ex: Apple';
+
+  @override
+  String get turkishMeaningHint => 'ex: Elma';
 }

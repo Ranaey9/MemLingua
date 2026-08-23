@@ -16,16 +16,17 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nEmail => 'Correo electrónico';
 
   @override
-  String get l10nEmailRequired => 'El correo es requerido';
+  String get l10nEmailRequired => 'El correo electrónico es obligatorio';
 
   @override
-  String get l10nEnterValidEmail => 'Por favor ingrese un correo válido';
+  String get l10nEnterValidEmail =>
+      'Por favor, introduce un correo electrónico válido';
 
   @override
   String get l10nPassword => 'Contraseña';
 
   @override
-  String get l10nPasswordRequired => 'La contraseña es requerida';
+  String get l10nPasswordRequired => 'La contraseña es obligatoria';
 
   @override
   String get l10nPasswordMinLength =>
@@ -41,7 +42,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nDontHaveAccount => '¿No tienes una cuenta? ';
 
   @override
-  String get l10nSignUp => 'Regístrate';
+  String get l10nSignUp => 'Registrarse';
 
   @override
   String get l10nCreateAccount => 'Crear cuenta';
@@ -53,13 +54,14 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nFullName => 'Nombre completo';
 
   @override
-  String get l10nNameRequired => 'El nombre es requerido';
+  String get l10nNameRequired => 'El nombre es obligatorio';
 
   @override
   String get l10nConfirmPassword => 'Confirmar contraseña';
 
   @override
-  String get l10nConfirmPasswordRequired => 'Confirmar contraseña es requerido';
+  String get l10nConfirmPasswordRequired =>
+      'Confirmar contraseña es obligatorio';
 
   @override
   String get l10nPasswordsDoNotMatch => 'Las contraseñas no coinciden';
@@ -83,7 +85,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nLoginFailed => 'Error al iniciar sesión';
 
   @override
-  String get l10nSignUpFailed => 'Error al registrarse';
+  String get l10nSignUpFailed => 'Error en el registro';
 
   @override
   String get l10nError => 'Error';
@@ -92,8 +94,52 @@ class AppLocalizationsEs extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'Seleccionar';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'Omitir';
+
+  @override
+  String get myDeckListTitle => 'Mis mazos de palabras';
+
+  @override
+  String get addDeckTitle => 'Añadir nueva carpeta';
+
+  @override
+  String get folderNameHint => 'Nombre de carpeta (ej. IELTS)';
+
+  @override
+  String get cancel => 'Cancelar';
+
+  @override
+  String get create => 'Crear';
+
+  @override
+  String get emptyDecks =>
+      'Aún no hay carpetas añadidas. Haz clic en el botón +.';
+
+  @override
+  String get noWordsInDeck =>
+      'Aún no hay palabras en este mazo.\nPuedes añadirlas usando el botón de abajo.';
+
+  @override
+  String get addCard => 'Añadir tarjeta';
+
+  @override
+  String get englishWord => 'Palabra en inglés';
+
+  @override
+  String get turkishMeaning => 'Significado en turco';
+
+  @override
+  String get add => 'Añadir';
+
+  @override
+  String get newCardTitle => 'Añadir nueva tarjeta de palabras';
+
+  @override
+  String get englishWordHint => 'ej. Apple';
+
+  @override
+  String get turkishMeaningHint => 'ej. Elma';
 }

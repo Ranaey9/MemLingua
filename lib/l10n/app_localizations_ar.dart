@@ -18,7 +18,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nEmailRequired => 'البريد الإلكتروني مطلوب';
 
   @override
-  String get l10nEnterValidEmail => 'يرجى إدخال بريد إلكتروني صحيح';
+  String get l10nEnterValidEmail => 'الرجاء إدخال بريد إلكتروني صالح';
 
   @override
   String get l10nPassword => 'كلمة المرور';
@@ -28,7 +28,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get l10nPasswordMinLength =>
-      'يجب أن تتكون كلمة المرور من 6 أحرف على الأقل';
+      'يجب أن تكون كلمة المرور 6 أحرف على الأقل';
 
   @override
   String get l10nLogin => 'تسجيل الدخول';
@@ -43,10 +43,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nSignUp => 'إنشاء حساب';
 
   @override
-  String get l10nCreateAccount => 'إنشاء حساب';
+  String get l10nCreateAccount => 'إنشاء حساب جديد';
 
   @override
-  String get l10nSignUpToStartLearning => 'سجل لتبدأ التعلم';
+  String get l10nSignUpToStartLearning => 'سجل للبدء في التعلم';
 
   @override
   String get l10nFullName => 'الاسم الكامل';
@@ -82,7 +82,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nLoginFailed => 'فشل تسجيل الدخول';
 
   @override
-  String get l10nSignUpFailed => 'فشل إنشاء الحساب';
+  String get l10nSignUpFailed => 'فشل التسجيل';
 
   @override
   String get l10nError => 'خطأ';
@@ -91,8 +91,51 @@ class AppLocalizationsAr extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'اختر';
 
   @override
-  String get skipButton => 'Skip';
+  String get skipButton => 'تخطي';
+
+  @override
+  String get myDeckListTitle => 'قوائم الكلمات الخاصة بي';
+
+  @override
+  String get addDeckTitle => 'إضافة مجلد جديد';
+
+  @override
+  String get folderNameHint => 'اسم المجلد (مثل IELTS)';
+
+  @override
+  String get cancel => 'إلغاء';
+
+  @override
+  String get create => 'إنشاء';
+
+  @override
+  String get emptyDecks => 'لم تتم إضافة مجلدات بعد. انقر على زر +.';
+
+  @override
+  String get noWordsInDeck =>
+      'لا توجد كلمات في هذه القائمة بعد.\nيمكنك إضافتها باستخدام الزر أدناه.';
+
+  @override
+  String get addCard => 'إضافة بطاقة';
+
+  @override
+  String get englishWord => 'الكلمة الإنجليزية';
+
+  @override
+  String get turkishMeaning => 'المعنى التركي';
+
+  @override
+  String get add => 'إضافة';
+
+  @override
+  String get newCardTitle => 'إضافة بطاقة كلمة جديدة';
+
+  @override
+  String get englishWordHint => 'مثال: Apple';
+
+  @override
+  String get turkishMeaningHint => 'مثال: Elma';
 }

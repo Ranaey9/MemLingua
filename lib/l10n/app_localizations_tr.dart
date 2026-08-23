@@ -9,13 +9,13 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get l10nSmartestWayToLearn => 'Kelimeleri öğrenmenin en akıllı yolu';
+  String get l10nSmartestWayToLearn => 'Kelime öğrenmenin en akıllı yolu';
 
   @override
   String get l10nEmail => 'E-posta';
 
   @override
-  String get l10nEmailRequired => 'E-posta zorunludur';
+  String get l10nEmailRequired => 'E-posta gerekli';
 
   @override
   String get l10nEnterValidEmail => 'Lütfen geçerli bir e-posta girin';
@@ -24,7 +24,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get l10nPassword => 'Şifre';
 
   @override
-  String get l10nPasswordRequired => 'Şifre zorunludur';
+  String get l10nPasswordRequired => 'Şifre gerekli';
 
   @override
   String get l10nPasswordMinLength => 'Şifre en az 6 karakter olmalıdır';
@@ -45,19 +45,19 @@ class AppLocalizationsTr extends AppLocalizations {
   String get l10nCreateAccount => 'Hesap Oluştur';
 
   @override
-  String get l10nSignUpToStartLearning => 'Öğrenmeye başlamak için kayıt ol';
+  String get l10nSignUpToStartLearning => 'Öğrenmeye başlamak için kaydolun';
 
   @override
   String get l10nFullName => 'Ad Soyad';
 
   @override
-  String get l10nNameRequired => 'Ad Soyad zorunludur';
+  String get l10nNameRequired => 'Ad gereklidir';
 
   @override
   String get l10nConfirmPassword => 'Şifreyi Onayla';
 
   @override
-  String get l10nConfirmPasswordRequired => 'Şifre onayı zorunludur';
+  String get l10nConfirmPasswordRequired => 'Şifre onayı gereklidir';
 
   @override
   String get l10nPasswordsDoNotMatch => 'Şifreler eşleşmiyor';
@@ -81,7 +81,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get l10nLoginFailed => 'Giriş başarısız';
 
   @override
-  String get l10nSignUpFailed => 'Kayıt başarısız';
+  String get l10nSignUpFailed => 'Kayıt olma başarısız';
 
   @override
   String get l10nError => 'Hata';
@@ -93,5 +93,48 @@ class AppLocalizationsTr extends AppLocalizations {
   String get selectLanguageHint => 'Seç';
 
   @override
-  String get skipButton => 'Geç';
+  String get skipButton => 'Atla';
+
+  @override
+  String get myDeckListTitle => 'Kelime Destelerim';
+
+  @override
+  String get addDeckTitle => 'Yeni Klasör Ekle';
+
+  @override
+  String get folderNameHint => 'Klasör adı (örn. IELTS)';
+
+  @override
+  String get cancel => 'İptal';
+
+  @override
+  String get create => 'Oluştur';
+
+  @override
+  String get emptyDecks => 'Henüz klasör eklenmedi. + butonuna tıklayın.';
+
+  @override
+  String get noWordsInDeck =>
+      'Bu destede henüz kelime yok.\nAşağıdaki butonu kullanarak ekleyebilirsiniz.';
+
+  @override
+  String get addCard => 'Kart Ekle';
+
+  @override
+  String get englishWord => 'İngilizce Kelime';
+
+  @override
+  String get turkishMeaning => 'Türkçe Anlamı';
+
+  @override
+  String get add => 'Ekle';
+
+  @override
+  String get newCardTitle => 'Yeni Kelime Kartı Ekle';
+
+  @override
+  String get englishWordHint => 'örn: Apple';
+
+  @override
+  String get turkishMeaningHint => 'örn: Elma';
 }

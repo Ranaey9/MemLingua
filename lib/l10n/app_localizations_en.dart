@@ -94,4 +94,47 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get skipButton => 'Skip';
+
+  @override
+  String get myDeckListTitle => 'My Word Decks';
+
+  @override
+  String get addDeckTitle => 'Add New Folder';
+
+  @override
+  String get folderNameHint => 'Folder name (e.g., IELTS)';
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get create => 'Create';
+
+  @override
+  String get emptyDecks => 'No folders added yet. Click the + button.';
+
+  @override
+  String get noWordsInDeck =>
+      'No words in this deck yet.\nYou can add them using the button below.';
+
+  @override
+  String get addCard => 'Add Card';
+
+  @override
+  String get englishWord => 'English Word';
+
+  @override
+  String get turkishMeaning => 'Turkish Meaning';
+
+  @override
+  String get add => 'Add';
+
+  @override
+  String get newCardTitle => 'Add New Word Card';
+
+  @override
+  String get englishWordHint => 'e.g., Apple';
+
+  @override
+  String get turkishMeaningHint => 'e.g., Elma';
 }
