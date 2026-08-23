@@ -51,13 +51,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nFullName => 'पूरा नाम';
 
   @override
-  String get l10nNameRequired => 'नाम आवश्यक है';
+  String get l10nNameRequired => 'पूरा नाम आवश्यक है';
 
   @override
   String get l10nConfirmPassword => 'पासवर्ड की पुष्टि करें';
 
   @override
-  String get l10nConfirmPasswordRequired => 'पासवर्ड की पुष्टि करना आवश्यक है';
+  String get l10nConfirmPasswordRequired => 'पासवर्ड की पुष्टि आवश्यक है';
 
   @override
   String get l10nPasswordsDoNotMatch => 'पासवर्ड मेल नहीं खाते';
@@ -72,7 +72,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nSelectLanguage => 'भाषा चुनें';
 
   @override
-  String get l10nNext => 'अगला';
+  String get l10nNext => 'आगे';
 
   @override
   String get l10nContinueWithApple => 'Apple के साथ जारी रखें';

@@ -15,7 +15,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get l10nEmail => 'Эл. почта';
 
   @override
-  String get l10nEmailRequired => 'Эл. почта обязательна';
+  String get l10nEmailRequired => 'Требуется указать эл. почту';
 
   @override
   String get l10nEnterValidEmail =>
@@ -25,11 +25,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get l10nPassword => 'Пароль';
 
   @override
-  String get l10nPasswordRequired => 'Пароль обязателен';
+  String get l10nPasswordRequired => 'Требуется ввести пароль';
 
   @override
   String get l10nPasswordMinLength =>
-      'Пароль должен состоять не менее чем из 6 символов';
+      'Пароль должен содержать не менее 6 символов';
 
   @override
   String get l10nLogin => 'Войти';
@@ -48,19 +48,19 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get l10nSignUpToStartLearning =>
-      'Зарегистрируйтесь, чтобы начать учиться';
+      'Зарегистрируйтесь, чтобы начать обучение';
 
   @override
-  String get l10nFullName => 'Полное имя';
+  String get l10nFullName => 'ФИО';
 
   @override
-  String get l10nNameRequired => 'Имя обязательно';
+  String get l10nNameRequired => 'Требуется ввести имя';
 
   @override
   String get l10nConfirmPassword => 'Подтвердите пароль';
 
   @override
-  String get l10nConfirmPasswordRequired => 'Необходимо подтвердить пароль';
+  String get l10nConfirmPasswordRequired => 'Требуется подтверждение пароля';
 
   @override
   String get l10nPasswordsDoNotMatch => 'Пароли не совпадают';
@@ -93,7 +93,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get appName => 'MemLingua';
 
   @override
-  String get selectLanguageHint => 'Select';
+  String get selectLanguageHint => 'Выбрать';
 
   @override
   String get skipButton => 'Пропустить';

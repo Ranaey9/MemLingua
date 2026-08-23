@@ -32,7 +32,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Le mot de passe doit contenir au moins 6 caractères';
 
   @override
-  String get l10nLogin => 'Connexion';
+  String get l10nLogin => 'Se connecter';
 
   @override
   String get l10nOr => 'ou';
@@ -54,7 +54,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get l10nFullName => 'Nom complet';
 
   @override
-  String get l10nNameRequired => 'Le nom est requis';
+  String get l10nNameRequired => 'Le nom complet est requis';
 
   @override
   String get l10nConfirmPassword => 'Confirmer le mot de passe';
@@ -74,7 +74,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get l10nContinueWithGoogle => 'Continuer avec Google';
 
   @override
-  String get l10nSelectLanguage => 'Sélectionner la langue';
+  String get l10nSelectLanguage => 'Choisir la langue';
 
   @override
   String get l10nNext => 'Suivant';

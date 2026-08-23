@@ -9,7 +9,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get l10nSmartestWayToLearn => 'أذكى طريقة لتعلم الكلمات';
+  String get l10nSmartestWayToLearn => 'أذكى طريقة لتعلّم الكلمات';
 
   @override
   String get l10nEmail => 'البريد الإلكتروني';
@@ -52,7 +52,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nFullName => 'الاسم الكامل';
 
   @override
-  String get l10nNameRequired => 'الاسم مطلوب';
+  String get l10nNameRequired => 'الاسم الكامل مطلوب';
 
   @override
   String get l10nConfirmPassword => 'تأكيد كلمة المرور';
@@ -64,10 +64,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nPasswordsDoNotMatch => 'كلمات المرور غير متطابقة';
 
   @override
-  String get l10nAlreadyHaveAccount => 'لديك حساب بالفعل؟ ';
+  String get l10nAlreadyHaveAccount => 'هل لديك حساب بالفعل؟ ';
 
   @override
-  String get l10nContinueWithGoogle => 'المتابعة باستخدام Google';
+  String get l10nContinueWithGoogle => 'المتابعة باستخدام جوجل';
 
   @override
   String get l10nSelectLanguage => 'اختر اللغة';
@@ -76,7 +76,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nNext => 'التالي';
 
   @override
-  String get l10nContinueWithApple => 'المتابعة باستخدام Apple';
+  String get l10nContinueWithApple => 'المتابعة باستخدام أبل';
 
   @override
   String get l10nLoginFailed => 'فشل تسجيل الدخول';
