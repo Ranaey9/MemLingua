@@ -1,6 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:mem_lingua/features/auth/presentation/screens/home_screen.dart';
 import '../../data/auth_service.dart';
 import '../widgets/custom_text_field.dart';
 import '../widgets/social_login_buttons.dart';
@@ -38,12 +39,9 @@ class _LoginScreenState extends State<LoginScreen> {
         _passwordController.text.trim(),
       );
       if (mounted) {
-        Navigator.pushAndRemoveUntil(
+        Navigator.pushReplacement(
           context,
-          MaterialPageRoute(
-            builder: (context) => const WelcomeLanguageScreen(),
-          ),
-          (route) => false,
+          MaterialPageRoute(builder: (context) => const HomeScreen()),
         );
         return;
       }
