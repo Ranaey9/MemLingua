@@ -94,4 +94,48 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get skipButton => 'এড়িয়ে যান';
+
+  @override
+  String get myDeckListTitle => 'আমার শব্দ ডেকগুলি';
+
+  @override
+  String get addDeckTitle => 'নতুন ফোল্ডার যোগ করুন';
+
+  @override
+  String get folderNameHint => 'ফোল্ডারের নাম (যেমন: IELTS)';
+
+  @override
+  String get cancel => 'বাতিল';
+
+  @override
+  String get create => 'তৈরি করুন';
+
+  @override
+  String get emptyDecks =>
+      'এখনও কোনো ফোল্ডার যোগ করা হয়নি। + বোতামে ট্যাপ করুন।';
+
+  @override
+  String get noWordsInDeck =>
+      'এই ডেকের মধ্যে এখনও কোনো শব্দ নেই।\nআপনি নীচের বোতামটি ব্যবহার করে যোগ করতে পারেন।';
+
+  @override
+  String get addCard => 'কার্ড যোগ করুন';
+
+  @override
+  String get englishWord => 'ইংরেজি শব্দ';
+
+  @override
+  String get turkishMeaning => 'তুর্কি অর্থ';
+
+  @override
+  String get add => 'যোগ করুন';
+
+  @override
+  String get newCardTitle => 'নতুন শব্দ কার্ড যোগ করুন';
+
+  @override
+  String get englishWordHint => 'যেমন: Apple';
+
+  @override
+  String get turkishMeaningHint => 'যেমন: Elma';
 }

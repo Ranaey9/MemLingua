@@ -98,4 +98,47 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get skipButton => 'Omitir';
+
+  @override
+  String get myDeckListTitle => 'Mis mazos de palabras';
+
+  @override
+  String get addDeckTitle => 'Añadir nueva carpeta';
+
+  @override
+  String get folderNameHint => 'Nombre de carpeta (ej. IELTS)';
+
+  @override
+  String get cancel => 'Cancelar';
+
+  @override
+  String get create => 'Crear';
+
+  @override
+  String get emptyDecks => 'No hay carpetas añadidas aún. Toca el botón +.';
+
+  @override
+  String get noWordsInDeck =>
+      'No hay palabras en este mazo todavía.\nPuedes añadirlas usando el botón de abajo.';
+
+  @override
+  String get addCard => 'Añadir tarjeta';
+
+  @override
+  String get englishWord => 'Palabra en inglés';
+
+  @override
+  String get turkishMeaning => 'Significado en turco';
+
+  @override
+  String get add => 'Añadir';
+
+  @override
+  String get newCardTitle => 'Añadir nueva tarjeta de palabra';
+
+  @override
+  String get englishWordHint => 'ej. Apple';
+
+  @override
+  String get turkishMeaningHint => 'ej. Elma';
 }

@@ -99,4 +99,48 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get skipButton => 'Passer';
+
+  @override
+  String get myDeckListTitle => 'Mes listes de mots';
+
+  @override
+  String get addDeckTitle => 'Ajouter un nouveau dossier';
+
+  @override
+  String get folderNameHint => 'Nom du dossier (ex: IELTS)';
+
+  @override
+  String get cancel => 'Annuler';
+
+  @override
+  String get create => 'Créer';
+
+  @override
+  String get emptyDecks =>
+      'Aucun dossier ajouté pour le moment. Appuyez sur le bouton +.';
+
+  @override
+  String get noWordsInDeck =>
+      'Aucun mot dans ce dossier pour l\'instant.\nVous pouvez en ajouter en utilisant le bouton ci-dessous.';
+
+  @override
+  String get addCard => 'Ajouter une carte';
+
+  @override
+  String get englishWord => 'Mot en anglais';
+
+  @override
+  String get turkishMeaning => 'Signification en turc';
+
+  @override
+  String get add => 'Ajouter';
+
+  @override
+  String get newCardTitle => 'Ajouter une nouvelle carte de mot';
+
+  @override
+  String get englishWordHint => 'ex: Apple';
+
+  @override
+  String get turkishMeaningHint => 'ex: Elma';
 }

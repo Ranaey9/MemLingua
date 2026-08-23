@@ -28,6 +28,21 @@
     "l10nError": "Hata",
     "appName": "MemLingua",
     "selectLanguageHint": "Seç",
-     "skipButton": "Geç"
+    "skipButton": "Geç",
+    "myDeckListTitle": "Kelime Setlerim",
+  "addDeckTitle": "Yeni Klasör Ekle",
+  "folderNameHint": "Klasör adı (örn: YDS Kelimeleri)",
+  "cancel": "İptal",
+  "create": "Oluştur",
+  "emptyDecks": "Henüz klasör eklemediniz. + butonuna basın.",
+  "noWordsInDeck": "Bu klasörde henüz kelime yok.\nAşağıdaki butondan ekleyebilirsin.",
+  "addCard": "Kart Ekle",
+  "englishWord": "İngilizce Kelime",
+  "turkishMeaning": "Türkçe Anlamı",
+  "add": "Ekle",
+  "newCardTitle": "Yeni Kelime Kartı Ekle",
+  "englishWordHint": "örn: Apple",
+  "turkishMeaningHint": "örn: Elma"
+     
 
 }

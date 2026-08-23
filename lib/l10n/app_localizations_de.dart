@@ -97,4 +97,48 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get skipButton => 'Überspringen';
+
+  @override
+  String get myDeckListTitle => 'Meine Wortstapel';
+
+  @override
+  String get addDeckTitle => 'Neuen Ordner hinzufügen';
+
+  @override
+  String get folderNameHint => 'Ordnername (z. B. IELTS)';
+
+  @override
+  String get cancel => 'Abbrechen';
+
+  @override
+  String get create => 'Erstellen';
+
+  @override
+  String get emptyDecks =>
+      'Noch keine Ordner hinzugefügt. Tippe auf die Schaltfläche +.';
+
+  @override
+  String get noWordsInDeck =>
+      'Noch keine Wörter in diesem Stapel.\nDu kannst sie über die Schaltfläche unten hinzufügen.';
+
+  @override
+  String get addCard => 'Karte hinzufügen';
+
+  @override
+  String get englishWord => 'Englisches Wort';
+
+  @override
+  String get turkishMeaning => 'Türkische Bedeutung';
+
+  @override
+  String get add => 'Hinzufügen';
+
+  @override
+  String get newCardTitle => 'Neue Wortkarte hinzufügen';
+
+  @override
+  String get englishWordHint => 'z. B. Apple';
+
+  @override
+  String get turkishMeaningHint => 'z. B. Elma';
 }

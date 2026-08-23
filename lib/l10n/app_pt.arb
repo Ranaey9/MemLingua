@@ -28,5 +28,19 @@
   "l10nError": "Erro",
   "appName": "MemLingua",
   "selectLanguageHint": "Selecionar",
-  "skipButton": "Pular"
+  "skipButton": "Pular",
+  "myDeckListTitle": "Meus baralhos de palavras",
+  "addDeckTitle": "Adicionar nova pasta",
+  "folderNameHint": "Nome da pasta (ex: IELTS)",
+  "cancel": "Cancelar",
+  "create": "Criar",
+  "emptyDecks": "Nenhuma pasta adicionada ainda. Toque no botão +.",
+  "noWordsInDeck": "Ainda não há palavras neste baralhos.\nVocê pode adicioná-las usando o botão abaixo.",
+  "addCard": "Adicionar cartão",
+  "englishWord": "Palavra em inglês",
+  "turkishMeaning": "Significado em turco",
+  "add": "Adicionar",
+  "newCardTitle": "Adicionar novo cartão de palavra",
+  "englishWordHint": "ex: Apple",
+  "turkishMeaningHint": "ex: Elma"
 }
