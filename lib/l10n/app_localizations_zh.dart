@@ -9,13 +9,13 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get l10nSmartestWayToLearn => '学习单词的最聪明的方​​法';
+  String get l10nSmartestWayToLearn => '最聪明的背单词方式';
 
   @override
   String get l10nEmail => '电子邮箱';
 
   @override
-  String get l10nEmailRequired => '电子邮箱是必填项';
+  String get l10nEmailRequired => '邮箱不能为空';
 
   @override
   String get l10nEnterValidEmail => '请输入有效的电子邮箱';
@@ -24,7 +24,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get l10nPassword => '密码';
 
   @override
-  String get l10nPasswordRequired => '密码是必填项';
+  String get l10nPasswordRequired => '密码不能为空';
 
   @override
   String get l10nPasswordMinLength => '密码长度不能少于6位';
@@ -51,19 +51,19 @@ class AppLocalizationsZh extends AppLocalizations {
   String get l10nFullName => '全名';
 
   @override
-  String get l10nNameRequired => '全名是必填项';
+  String get l10nNameRequired => '姓名不能为空';
 
   @override
   String get l10nConfirmPassword => '确认密码';
 
   @override
-  String get l10nConfirmPasswordRequired => '确认密码是必填项';
+  String get l10nConfirmPasswordRequired => '确认密码不能为空';
 
   @override
   String get l10nPasswordsDoNotMatch => '两次输入的密码不一致';
 
   @override
-  String get l10nAlreadyHaveAccount => '已经有账号了？ ';
+  String get l10nAlreadyHaveAccount => '已有账号？ ';
 
   @override
   String get l10nContinueWithGoogle => '使用 Google 继续';
@@ -111,10 +111,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get create => '创建';
 
   @override
-  String get emptyDecks => '尚未添加文件夹。点击 + 按钮。';
+  String get emptyDecks => '尚未添加文件夹。请点击 + 按钮。';
 
   @override
-  String get noWordsInDeck => '此卡组中还没有单词。\n您可以使用下方的按钮添加。';
+  String get noWordsInDeck => '此卡组中暂无单词。\n您可以使用下方的按钮添加。';
 
   @override
   String get addCard => '添加卡片';

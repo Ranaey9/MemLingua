@@ -42,7 +42,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nDontHaveAccount => '¿No tienes una cuenta? ';
 
   @override
-  String get l10nSignUp => 'Regístrate';
+  String get l10nSignUp => 'Registrarse';
 
   @override
   String get l10nCreateAccount => 'Crear Cuenta';
@@ -54,14 +54,14 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nFullName => 'Nombre completo';
 
   @override
-  String get l10nNameRequired => 'El nombre completo es obligatorio';
+  String get l10nNameRequired => 'El nombre es obligatorio';
 
   @override
   String get l10nConfirmPassword => 'Confirmar contraseña';
 
   @override
   String get l10nConfirmPasswordRequired =>
-      'Se requiere confirmación de contraseña';
+      'Confirmar contraseña es obligatorio';
 
   @override
   String get l10nPasswordsDoNotMatch => 'Las contraseñas no coinciden';
@@ -115,11 +115,12 @@ class AppLocalizationsEs extends AppLocalizations {
   String get create => 'Crear';
 
   @override
-  String get emptyDecks => 'No hay carpetas añadidas aún. Toca el botón +.';
+  String get emptyDecks =>
+      'Aún no hay carpetas añadidas. Haz clic en el botón +.';
 
   @override
   String get noWordsInDeck =>
-      'No hay palabras en este mazo todavía.\nPuedes añadirlas usando el botón de abajo.';
+      'Aún no hay palabras en este mazo.\nPuedes añadirlas usando el botón de abajo.';
 
   @override
   String get addCard => 'Añadir tarjeta';
@@ -134,7 +135,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get add => 'Añadir';
 
   @override
-  String get newCardTitle => 'Añadir nueva tarjeta de palabra';
+  String get newCardTitle => 'Añadir nueva tarjeta de palabras';
 
   @override
   String get englishWordHint => 'ej. Apple';

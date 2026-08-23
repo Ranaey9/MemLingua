@@ -43,7 +43,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get l10nSignUp => 'إنشاء حساب';
 
   @override
-  String get l10nCreateAccount => 'إنشاء حساب';
+  String get l10nCreateAccount => 'إنشاء حساب جديد';
 
   @override
   String get l10nSignUpToStartLearning => 'سجل للبدء في التعلم';
@@ -103,7 +103,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get addDeckTitle => 'إضافة مجلد جديد';
 
   @override
-  String get folderNameHint => 'اسم المجلد (مثال: IELTS)';
+  String get folderNameHint => 'اسم المجلد (مثل IELTS)';
 
   @override
   String get cancel => 'إلغاء';
@@ -112,20 +112,20 @@ class AppLocalizationsAr extends AppLocalizations {
   String get create => 'إنشاء';
 
   @override
-  String get emptyDecks => 'لم يتم إضافة مجلدات بعد. اضغط على زر +.';
+  String get emptyDecks => 'لم تتم إضافة مجلدات بعد. انقر على زر +.';
 
   @override
   String get noWordsInDeck =>
-      'لا توجد كلمات في هذه المجموعة بعد.\nيمكنك إضافتها باستخدام الزر أدناه.';
+      'لا توجد كلمات في هذه القائمة بعد.\nيمكنك إضافتها باستخدام الزر أدناه.';
 
   @override
   String get addCard => 'إضافة بطاقة';
 
   @override
-  String get englishWord => 'الكلمة بالإنجليزية';
+  String get englishWord => 'الكلمة الإنجليزية';
 
   @override
-  String get turkishMeaning => 'المعنى بالتركية';
+  String get turkishMeaning => 'المعنى التركي';
 
   @override
   String get add => 'إضافة';

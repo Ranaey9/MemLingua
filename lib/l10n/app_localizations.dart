@@ -323,7 +323,7 @@ abstract class AppLocalizations {
   /// No description provided for @emptyDecks.
   ///
   /// In en, this message translates to:
-  /// **'No folders added yet. Tap the + button.'**
+  /// **'No folders added yet. Click the + button.'**
   String get emptyDecks;
 
   /// No description provided for @noWordsInDeck.

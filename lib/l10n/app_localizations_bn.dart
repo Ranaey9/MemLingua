@@ -18,7 +18,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get l10nEmailRequired => 'ইমেল প্রয়োজন';
 
   @override
-  String get l10nEnterValidEmail => 'দয়া করে একটি বৈধ ইমেল দিন';
+  String get l10nEnterValidEmail => 'দয়া করে একটি বৈধ ইমেল লিখুন';
 
   @override
   String get l10nPassword => 'পাসওয়ার্ড';
@@ -27,7 +27,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get l10nPasswordRequired => 'পাসওয়ার্ড প্রয়োজন';
 
   @override
-  String get l10nPasswordMinLength => 'পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে';
+  String get l10nPasswordMinLength => 'পাসওয়ার্ড অন্তত ৬ অক্ষরের হতে হবে';
 
   @override
   String get l10nLogin => 'লগইন করুন';
@@ -39,25 +39,25 @@ class AppLocalizationsBn extends AppLocalizations {
   String get l10nDontHaveAccount => 'অ্যাকাউন্ট নেই? ';
 
   @override
-  String get l10nSignUp => 'নিবন্ধন করুন';
+  String get l10nSignUp => 'সাইন আপ';
 
   @override
   String get l10nCreateAccount => 'অ্যাকাউন্ট তৈরি করুন';
 
   @override
-  String get l10nSignUpToStartLearning => 'শেখা শুরু করতে নিবন্ধন করুন';
+  String get l10nSignUpToStartLearning => 'শেখা শুরু করতে সাইন আপ করুন';
 
   @override
   String get l10nFullName => 'পূর্ণ নাম';
 
   @override
-  String get l10nNameRequired => 'পূর্ণ নাম প্রয়োজন';
+  String get l10nNameRequired => 'নাম প্রয়োজন';
 
   @override
   String get l10nConfirmPassword => 'পাসওয়ার্ড নিশ্চিত করুন';
 
   @override
-  String get l10nConfirmPasswordRequired => 'পাসওয়ার্ড নিশ্চিতকরণ প্রয়োজন';
+  String get l10nConfirmPasswordRequired => 'পাসওয়ার্ড নিশ্চিত করা প্রয়োজন';
 
   @override
   String get l10nPasswordsDoNotMatch => 'পাসওয়ার্ড মিলছে না';
@@ -66,7 +66,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get l10nAlreadyHaveAccount => 'ইতিমধ্যেই অ্যাকাউন্ট আছে? ';
 
   @override
-  String get l10nContinueWithGoogle => 'গুগল দিয়ে চালিয়ে যান';
+  String get l10nContinueWithGoogle => 'গুগলের মাধ্যমে চালিয়ে যান';
 
   @override
   String get l10nSelectLanguage => 'ভাষা নির্বাচন করুন';
@@ -75,13 +75,13 @@ class AppLocalizationsBn extends AppLocalizations {
   String get l10nNext => 'পরবর্তী';
 
   @override
-  String get l10nContinueWithApple => 'অ্যাপল দিয়ে চালিয়ে যান';
+  String get l10nContinueWithApple => 'অ্যাপলের মাধ্যমে চালিয়ে যান';
 
   @override
   String get l10nLoginFailed => 'লগইন ব্যর্থ হয়েছে';
 
   @override
-  String get l10nSignUpFailed => 'নিবন্ধন ব্যর্থ হয়েছে';
+  String get l10nSignUpFailed => 'সাইন আপ ব্যর্থ হয়েছে';
 
   @override
   String get l10nError => 'ত্রুটি';
@@ -96,13 +96,13 @@ class AppLocalizationsBn extends AppLocalizations {
   String get skipButton => 'এড়িয়ে যান';
 
   @override
-  String get myDeckListTitle => 'আমার শব্দ ডেকগুলি';
+  String get myDeckListTitle => 'আমার শব্দের তালিকা';
 
   @override
   String get addDeckTitle => 'নতুন ফোল্ডার যোগ করুন';
 
   @override
-  String get folderNameHint => 'ফোল্ডারের নাম (যেমন: IELTS)';
+  String get folderNameHint => 'ফোল্ডারের নাম (যেমন IELTS)';
 
   @override
   String get cancel => 'বাতিল';
@@ -112,11 +112,11 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get emptyDecks =>
-      'এখনও কোনো ফোল্ডার যোগ করা হয়নি। + বোতামে ট্যাপ করুন।';
+      'এখনো কোনো ফোল্ডার যোগ করা হয়নি। + বোতামে ক্লিক করুন।';
 
   @override
   String get noWordsInDeck =>
-      'এই ডেকের মধ্যে এখনও কোনো শব্দ নেই।\nআপনি নীচের বোতামটি ব্যবহার করে যোগ করতে পারেন।';
+      'এই ডেকের মধ্যে এখনো কোনো শব্দ নেই।\nনিচের বোতাম ব্যবহার করে যোগ করতে পারেন।';
 
   @override
   String get addCard => 'কার্ড যোগ করুন';

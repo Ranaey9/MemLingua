@@ -101,13 +101,13 @@ class AppLocalizationsFr extends AppLocalizations {
   String get skipButton => 'Passer';
 
   @override
-  String get myDeckListTitle => 'Mes listes de mots';
+  String get myDeckListTitle => 'Mes paquets de mots';
 
   @override
   String get addDeckTitle => 'Ajouter un nouveau dossier';
 
   @override
-  String get folderNameHint => 'Nom du dossier (ex: IELTS)';
+  String get folderNameHint => 'Nom du dossier (ex. IELTS)';
 
   @override
   String get cancel => 'Annuler';
@@ -117,30 +117,30 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get emptyDecks =>
-      'Aucun dossier ajouté pour le moment. Appuyez sur le bouton +.';
+      'Aucun dossier ajouté pour le moment. Cliquez sur le bouton +.';
 
   @override
   String get noWordsInDeck =>
-      'Aucun mot dans ce dossier pour l\'instant.\nVous pouvez en ajouter en utilisant le bouton ci-dessous.';
+      'Aucun mot dans ce paquet pour le moment.\nVous pouvez en ajouter via le bouton ci-dessous.';
 
   @override
   String get addCard => 'Ajouter une carte';
 
   @override
-  String get englishWord => 'Mot en anglais';
+  String get englishWord => 'Mot anglais';
 
   @override
-  String get turkishMeaning => 'Signification en turc';
+  String get turkishMeaning => 'Signification turque';
 
   @override
   String get add => 'Ajouter';
 
   @override
-  String get newCardTitle => 'Ajouter une nouvelle carte de mot';
+  String get newCardTitle => 'Ajouter une nouvelle carte de mots';
 
   @override
-  String get englishWordHint => 'ex: Apple';
+  String get englishWordHint => 'ex. Apple';
 
   @override
-  String get turkishMeaningHint => 'ex: Elma';
+  String get turkishMeaningHint => 'ex. Elma';
 }

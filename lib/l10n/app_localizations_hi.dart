@@ -30,7 +30,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nPasswordMinLength => 'पासवर्ड कम से कम 6 वर्ण का होना चाहिए';
 
   @override
-  String get l10nLogin => 'लॉग इन करें';
+  String get l10nLogin => 'लॉग in';
 
   @override
   String get l10nOr => 'या';
@@ -42,7 +42,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nSignUp => 'साइन अप करें';
 
   @override
-  String get l10nCreateAccount => 'खाता बनाएं';
+  String get l10nCreateAccount => 'खाता बनाएँ';
 
   @override
   String get l10nSignUpToStartLearning => 'सीखना शुरू करने के लिए साइन अप करें';
@@ -63,7 +63,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nPasswordsDoNotMatch => 'पासवर्ड मेल नहीं खाते';
 
   @override
-  String get l10nAlreadyHaveAccount => 'क्या आपके पास पहले से खाता है? ';
+  String get l10nAlreadyHaveAccount => 'पहले से खाता है? ';
 
   @override
   String get l10nContinueWithGoogle => 'Google के साथ जारी रखें';
@@ -78,10 +78,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get l10nContinueWithApple => 'Apple के साथ जारी रखें';
 
   @override
-  String get l10nLoginFailed => 'लॉगिन विफल';
+  String get l10nLoginFailed => 'लॉगिन विफल रहा';
 
   @override
-  String get l10nSignUpFailed => 'साइन अप विफल';
+  String get l10nSignUpFailed => 'साइन अप विफल रहा';
 
   @override
   String get l10nError => 'त्रुटि';
@@ -108,11 +108,11 @@ class AppLocalizationsHi extends AppLocalizations {
   String get cancel => 'रद्द करें';
 
   @override
-  String get create => 'बनाएं';
+  String get create => 'बनाएँ';
 
   @override
   String get emptyDecks =>
-      'अभी तक कोई फ़ोल्डर नहीं जोड़ा गया। + बटन पर टैप करें।';
+      'अभी तक कोई फ़ोल्डर नहीं जोड़ा गया। + बटन पर क्लिक करें।';
 
   @override
   String get noWordsInDeck =>
@@ -122,7 +122,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get addCard => 'कार्ड जोड़ें';
 
   @override
-  String get englishWord => 'अंग्रेजी शब्द';
+  String get englishWord => 'अंग्रेज़ी शब्द';
 
   @override
   String get turkishMeaning => 'तुर्की अर्थ';
@@ -134,8 +134,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get newCardTitle => 'नया शब्द कार्ड जोड़ें';
 
   @override
-  String get englishWordHint => 'जैसे: Apple';
+  String get englishWordHint => 'उदा: Apple';
 
   @override
-  String get turkishMeaningHint => 'जैसे: Elma';
+  String get turkishMeaningHint => 'उदा: Elma';
 }

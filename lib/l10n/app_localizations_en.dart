@@ -111,7 +111,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get create => 'Create';
 
   @override
-  String get emptyDecks => 'No folders added yet. Tap the + button.';
+  String get emptyDecks => 'No folders added yet. Click the + button.';
 
   @override
   String get noWordsInDeck =>

@@ -41,7 +41,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get l10nDontHaveAccount => 'Não tem uma conta? ';
 
   @override
-  String get l10nSignUp => 'Cadastre-se';
+  String get l10nSignUp => 'Cadastrar-se';
 
   @override
   String get l10nCreateAccount => 'Criar Conta';
@@ -114,11 +114,11 @@ class AppLocalizationsPt extends AppLocalizations {
   String get create => 'Criar';
 
   @override
-  String get emptyDecks => 'Nenhuma pasta adicionada ainda. Toque no botão +.';
+  String get emptyDecks => 'Nenhuma pasta adicionada ainda. Clique no botão +.';
 
   @override
   String get noWordsInDeck =>
-      'Ainda não há palavras neste baralhos.\nVocê pode adicioná-las usando o botão abaixo.';
+      'Nenhuma palavra neste baralho ainda.\nVocê pode adicioná-las usando o botão abaixo.';
 
   @override
   String get addCard => 'Adicionar cartão';
