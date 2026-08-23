@@ -97,4 +97,47 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get skipButton => 'Pular';
+
+  @override
+  String get myDeckListTitle => 'Meus baralhos de palavras';
+
+  @override
+  String get addDeckTitle => 'Adicionar nova pasta';
+
+  @override
+  String get folderNameHint => 'Nome da pasta (ex: IELTS)';
+
+  @override
+  String get cancel => 'Cancelar';
+
+  @override
+  String get create => 'Criar';
+
+  @override
+  String get emptyDecks => 'Nenhuma pasta adicionada ainda. Toque no botão +.';
+
+  @override
+  String get noWordsInDeck =>
+      'Ainda não há palavras neste baralhos.\nVocê pode adicioná-las usando o botão abaixo.';
+
+  @override
+  String get addCard => 'Adicionar cartão';
+
+  @override
+  String get englishWord => 'Palavra em inglês';
+
+  @override
+  String get turkishMeaning => 'Significado em turco';
+
+  @override
+  String get add => 'Adicionar';
+
+  @override
+  String get newCardTitle => 'Adicionar novo cartão de palavra';
+
+  @override
+  String get englishWordHint => 'ex: Apple';
+
+  @override
+  String get turkishMeaningHint => 'ex: Elma';
 }

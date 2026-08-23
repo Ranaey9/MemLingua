@@ -28,5 +28,19 @@
   "l10nError": "Error",
   "appName": "MemLingua",
   "selectLanguageHint": "Seleccionar",
-  "skipButton": "Omitir"
+  "skipButton": "Omitir",
+  "myDeckListTitle": "Mis mazos de palabras",
+  "addDeckTitle": "Añadir nueva carpeta",
+  "folderNameHint": "Nombre de carpeta (ej. IELTS)",
+  "cancel": "Cancelar",
+  "create": "Crear",
+  "emptyDecks": "No hay carpetas añadidas aún. Toca el botón +.",
+  "noWordsInDeck": "No hay palabras en este mazo todavía.\nPuedes añadirlas usando el botón de abajo.",
+  "addCard": "Añadir tarjeta",
+  "englishWord": "Palabra en inglés",
+  "turkishMeaning": "Significado en turco",
+  "add": "Añadir",
+  "newCardTitle": "Añadir nueva tarjeta de palabra",
+  "englishWordHint": "ej. Apple",
+  "turkishMeaningHint": "ej. Elma"
 }

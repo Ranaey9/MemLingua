@@ -28,5 +28,19 @@
   "l10nError": "त्रुटि",
   "appName": "MemLingua",
   "selectLanguageHint": "चुनें",
-  "skipButton": "छोड़ें"
+  "skipButton": "छोड़ें",
+  "myDeckListTitle": "मेरे शब्द डेक",
+  "addDeckTitle": "नया फ़ोल्डर जोड़ें",
+  "folderNameHint": "फ़ोल्डर का नाम (जैसे IELTS)",
+  "cancel": "रद्द करें",
+  "create": "बनाएं",
+  "emptyDecks": "अभी तक कोई फ़ोल्डर नहीं जोड़ा गया। + बटन पर टैप करें।",
+  "noWordsInDeck": "इस डेक में अभी तक कोई शब्द नहीं है।\nआप नीचे दिए गए बटन का उपयोग करके जोड़ सकते हैं।",
+  "addCard": "कार्ड जोड़ें",
+  "englishWord": "अंग्रेजी शब्द",
+  "turkishMeaning": "तुर्की अर्थ",
+  "add": "जोड़ें",
+  "newCardTitle": "नया शब्द कार्ड जोड़ें",
+  "englishWordHint": "जैसे: Apple",
+  "turkishMeaningHint": "जैसे: Elma"
 }

@@ -95,4 +95,47 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get skipButton => 'تخطي';
+
+  @override
+  String get myDeckListTitle => 'قوائم الكلمات الخاصة بي';
+
+  @override
+  String get addDeckTitle => 'إضافة مجلد جديد';
+
+  @override
+  String get folderNameHint => 'اسم المجلد (مثال: IELTS)';
+
+  @override
+  String get cancel => 'إلغاء';
+
+  @override
+  String get create => 'إنشاء';
+
+  @override
+  String get emptyDecks => 'لم يتم إضافة مجلدات بعد. اضغط على زر +.';
+
+  @override
+  String get noWordsInDeck =>
+      'لا توجد كلمات في هذه المجموعة بعد.\nيمكنك إضافتها باستخدام الزر أدناه.';
+
+  @override
+  String get addCard => 'إضافة بطاقة';
+
+  @override
+  String get englishWord => 'الكلمة بالإنجليزية';
+
+  @override
+  String get turkishMeaning => 'المعنى بالتركية';
+
+  @override
+  String get add => 'إضافة';
+
+  @override
+  String get newCardTitle => 'إضافة بطاقة كلمة جديدة';
+
+  @override
+  String get englishWordHint => 'مثال: Apple';
+
+  @override
+  String get turkishMeaningHint => 'مثال: Elma';
 }

@@ -28,5 +28,19 @@
   "l10nError": "Ошибка",
   "appName": "MemLingua",
   "selectLanguageHint": "Выбрать",
-  "skipButton": "Пропустить"
+  "skipButton": "Пропустить",
+  "myDeckListTitle": "Мои колоды слов",
+  "addDeckTitle": "Добавить новую папку",
+  "folderNameHint": "Имя папки (например, IELTS)",
+  "cancel": "Отмена",
+  "create": "Создать",
+  "emptyDecks": "Папки еще не добавлены. Нажмите кнопку +.",
+  "noWordsInDeck": "В этой колоде пока нет слов.\nВы можете добавить их с помощью кнопки ниже.",
+  "addCard": "Добавить карточку",
+  "englishWord": "Английское слово",
+  "turkishMeaning": "Турецкое значение",
+  "add": "Добавить",
+  "newCardTitle": "Добавить новую карточку слова",
+  "englishWordHint": "например: Apple",
+  "turkishMeaningHint": "например: Elma"
 }

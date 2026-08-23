@@ -97,4 +97,47 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get skipButton => 'Пропустить';
+
+  @override
+  String get myDeckListTitle => 'Мои колоды слов';
+
+  @override
+  String get addDeckTitle => 'Добавить новую папку';
+
+  @override
+  String get folderNameHint => 'Имя папки (например, IELTS)';
+
+  @override
+  String get cancel => 'Отмена';
+
+  @override
+  String get create => 'Создать';
+
+  @override
+  String get emptyDecks => 'Папки еще не добавлены. Нажмите кнопку +.';
+
+  @override
+  String get noWordsInDeck =>
+      'В этой колоде пока нет слов.\nВы можете добавить их с помощью кнопки ниже.';
+
+  @override
+  String get addCard => 'Добавить карточку';
+
+  @override
+  String get englishWord => 'Английское слово';
+
+  @override
+  String get turkishMeaning => 'Турецкое значение';
+
+  @override
+  String get add => 'Добавить';
+
+  @override
+  String get newCardTitle => 'Добавить новую карточку слова';
+
+  @override
+  String get englishWordHint => 'например: Apple';
+
+  @override
+  String get turkishMeaningHint => 'например: Elma';
 }

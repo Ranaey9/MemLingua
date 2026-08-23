@@ -94,4 +94,47 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get skipButton => 'Geç';
+
+  @override
+  String get myDeckListTitle => 'Kelime Setlerim';
+
+  @override
+  String get addDeckTitle => 'Yeni Klasör Ekle';
+
+  @override
+  String get folderNameHint => 'Klasör adı (örn: YDS Kelimeleri)';
+
+  @override
+  String get cancel => 'İptal';
+
+  @override
+  String get create => 'Oluştur';
+
+  @override
+  String get emptyDecks => 'Henüz klasör eklemediniz. + butonuna basın.';
+
+  @override
+  String get noWordsInDeck =>
+      'Bu klasörde henüz kelime yok.\nAşağıdaki butondan ekleyebilirsin.';
+
+  @override
+  String get addCard => 'Kart Ekle';
+
+  @override
+  String get englishWord => 'İngilizce Kelime';
+
+  @override
+  String get turkishMeaning => 'Türkçe Anlamı';
+
+  @override
+  String get add => 'Ekle';
+
+  @override
+  String get newCardTitle => 'Yeni Kelime Kartı Ekle';
+
+  @override
+  String get englishWordHint => 'örn: Apple';
+
+  @override
+  String get turkishMeaningHint => 'örn: Elma';
 }

@@ -28,5 +28,19 @@
   "l10nError": "Erreur",
   "appName": "MemLingua",
   "selectLanguageHint": "Sélectionner",
-  "skipButton": "Passer"
+  "skipButton": "Passer",
+  "myDeckListTitle": "Mes listes de mots",
+  "addDeckTitle": "Ajouter un nouveau dossier",
+  "folderNameHint": "Nom du dossier (ex: IELTS)",
+  "cancel": "Annuler",
+  "create": "Créer",
+  "emptyDecks": "Aucun dossier ajouté pour le moment. Appuyez sur le bouton +.",
+  "noWordsInDeck": "Aucun mot dans ce dossier pour l'instant.\nVous pouvez en ajouter en utilisant le bouton ci-dessous.",
+  "addCard": "Ajouter une carte",
+  "englishWord": "Mot en anglais",
+  "turkishMeaning": "Signification en turc",
+  "add": "Ajouter",
+  "newCardTitle": "Ajouter une nouvelle carte de mot",
+  "englishWordHint": "ex: Apple",
+  "turkishMeaningHint": "ex: Elma"
 }

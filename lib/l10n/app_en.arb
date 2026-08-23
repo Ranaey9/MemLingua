@@ -31,5 +31,19 @@
     "l10nError": "Error",
     "appName": "MemLingua",
     "selectLanguageHint": "Select",
-  "skipButton": "Skip"
+  "skipButton": "Skip",
+  "myDeckListTitle": "My Word Decks",
+  "addDeckTitle": "Add New Folder",
+  "folderNameHint": "Folder name (e.g., IELTS)",
+  "cancel": "Cancel",
+  "create": "Create",
+  "emptyDecks": "No folders added yet. Tap the + button.",
+  "noWordsInDeck": "No words in this deck yet.\nYou can add them using the button below.",
+  "addCard": "Add Card",
+  "englishWord": "English Word",
+  "turkishMeaning": "Turkish Meaning",
+  "add": "Add",
+  "newCardTitle": "Add New Word Card",
+  "englishWordHint": "e.g., Apple",
+  "turkishMeaningHint": "e.g., Elma"
 }

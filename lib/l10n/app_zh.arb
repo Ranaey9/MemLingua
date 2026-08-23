@@ -28,5 +28,19 @@
   "l10nError": "错误",
   "appName": "MemLingua",
   "selectLanguageHint": "选择",
-  "skipButton": "跳过"
+  "skipButton": "跳过",
+  "myDeckListTitle": "我的单词卡组",
+  "addDeckTitle": "添加新文件夹",
+  "folderNameHint": "文件夹名称 (例如 IELTS)",
+  "cancel": "取消",
+  "create": "创建",
+  "emptyDecks": "尚未添加文件夹。点击 + 按钮。",
+  "noWordsInDeck": "此卡组中还没有单词。\n您可以使用下方的按钮添加。",
+  "addCard": "添加卡片",
+  "englishWord": "英文单词",
+  "turkishMeaning": "土耳其语释义",
+  "add": "添加",
+  "newCardTitle": "添加新单词卡片",
+  "englishWordHint": "例如: Apple",
+  "turkishMeaningHint": "例如: Elma"
 }

@@ -28,5 +28,19 @@
   "l10nError": "Fehler",
   "appName": "MemLingua",
   "selectLanguageHint": "Auswählen",
-  "skipButton": "Überspringen"
+  "skipButton": "Überspringen",
+  "myDeckListTitle": "Meine Wortstapel",
+  "addDeckTitle": "Neuen Ordner hinzufügen",
+  "folderNameHint": "Ordnername (z. B. IELTS)",
+  "cancel": "Abbrechen",
+  "create": "Erstellen",
+  "emptyDecks": "Noch keine Ordner hinzugefügt. Tippe auf die Schaltfläche +.",
+  "noWordsInDeck": "Noch keine Wörter in diesem Stapel.\nDu kannst sie über die Schaltfläche unten hinzufügen.",
+  "addCard": "Karte hinzufügen",
+  "englishWord": "Englisches Wort",
+  "turkishMeaning": "Türkische Bedeutung",
+  "add": "Hinzufügen",
+  "newCardTitle": "Neue Wortkarte hinzufügen",
+  "englishWordHint": "z. B. Apple",
+  "turkishMeaningHint": "z. B. Elma"
 }

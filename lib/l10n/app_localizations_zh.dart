@@ -94,4 +94,46 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get skipButton => '跳过';
+
+  @override
+  String get myDeckListTitle => '我的单词卡组';
+
+  @override
+  String get addDeckTitle => '添加新文件夹';
+
+  @override
+  String get folderNameHint => '文件夹名称 (例如 IELTS)';
+
+  @override
+  String get cancel => '取消';
+
+  @override
+  String get create => '创建';
+
+  @override
+  String get emptyDecks => '尚未添加文件夹。点击 + 按钮。';
+
+  @override
+  String get noWordsInDeck => '此卡组中还没有单词。\n您可以使用下方的按钮添加。';
+
+  @override
+  String get addCard => '添加卡片';
+
+  @override
+  String get englishWord => '英文单词';
+
+  @override
+  String get turkishMeaning => '土耳其语释义';
+
+  @override
+  String get add => '添加';
+
+  @override
+  String get newCardTitle => '添加新单词卡片';
+
+  @override
+  String get englishWordHint => '例如: Apple';
+
+  @override
+  String get turkishMeaningHint => '例如: Elma';
 }
