@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:mem_lingua/features/auth/data/auth_service.dart';
+import 'package:mem_lingua/features/auth/presentation/screens/flashcard_screen.dart';
+import 'package:mem_lingua/features/auth/presentation/screens/login_screen.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});

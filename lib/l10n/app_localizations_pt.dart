@@ -44,19 +44,19 @@ class AppLocalizationsPt extends AppLocalizations {
   String get l10nSignUp => 'Cadastrar-se';
 
   @override
-  String get l10nCreateAccount => 'Criar Conta';
+  String get l10nCreateAccount => 'Criar conta';
 
   @override
   String get l10nSignUpToStartLearning => 'Cadastre-se para começar a aprender';
 
   @override
-  String get l10nFullName => 'Nome Completo';
+  String get l10nFullName => 'Nome completo';
 
   @override
-  String get l10nNameRequired => 'O nome completo é obrigatório';
+  String get l10nNameRequired => 'O nome é obrigatório';
 
   @override
-  String get l10nConfirmPassword => 'Confirmar Senha';
+  String get l10nConfirmPassword => 'Confirmar senha';
 
   @override
   String get l10nConfirmPasswordRequired =>
@@ -72,10 +72,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get l10nContinueWithGoogle => 'Continuar com o Google';
 
   @override
-  String get l10nSelectLanguage => 'Selecionar Idioma';
+  String get l10nSelectLanguage => 'Selecionar idioma';
 
   @override
-  String get l10nNext => 'Avançar';
+  String get l10nNext => 'Próximo';
 
   @override
   String get l10nContinueWithApple => 'Continuar com a Apple';
