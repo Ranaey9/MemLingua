@@ -41,5 +41,18 @@
   "add": "إضافة",
   "newCardTitle": "إضافة بطاقة كلمة جديدة",
   "englishWordHint": "مثال: Apple",
-  "turkishMeaningHint": "مثال: Elma"
+  "turkishMeaningHint": "مثال: Elma",
+  "homeMenu": "الرئيسية",
+  "decksMenu": "القوائم",
+  "settingsMenu": "الإعدادات",
+  "streakTitle": "التتابع",
+  "learnedWordsTitle": "المتعلمة",
+  "dailyGoalTitle": "الهدف اليومي",
+  "workspaceTitle": "مساحة العمل",
+  "myDeckSubtitle": "المجلدات والبطاقات التي أنشأتها",
+  "solveQuizTitle": "حل اختبار",
+  "solveQuizSubtitle": "اختبر ما تعلمته",
+  "comingSoon": "هذه الميزة ستتوفر قريباً",
+  "streakDayLabel": "أيام متتالية",
+  "streakMotivation": "الدراسة المنتظمة تسرع مهارات اللغة 5 أضعاف!"
 }

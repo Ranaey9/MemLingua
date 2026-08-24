@@ -41,5 +41,18 @@
   "add": "Ajouter",
   "newCardTitle": "Ajouter une nouvelle carte de mots",
   "englishWordHint": "ex. Apple",
-  "turkishMeaningHint": "ex. Elma"
+  "turkishMeaningHint": "ex. Elma",
+  "homeMenu": "Accueil",
+  "decksMenu": "Paquets",
+  "settingsMenu": "Paramètres",
+  "streakTitle": "Série",
+  "learnedWordsTitle": "Appris",
+  "dailyGoalTitle": "Objectif quotidien",
+  "workspaceTitle": "Espace de travail",
+  "myDeckSubtitle": "Dossiers et cartes que vous avez créés",
+  "solveQuizTitle": "Faire un quiz",
+  "solveQuizSubtitle": "Testez ce que vous avez appris",
+  "comingSoon": "Cette fonctionnalité arrive bientôt",
+  "streakDayLabel": "jours de série",
+  "streakMotivation": "L'étude régulière améliore les compétences linguistiques 5 fois plus vite !"
 }

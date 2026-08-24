@@ -138,4 +138,44 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get turkishMeaningHint => 'उदा: Elma';
+
+  @override
+  String get homeMenu => 'होम';
+
+  @override
+  String get decksMenu => 'डेक';
+
+  @override
+  String get settingsMenu => 'सेटिंग्स';
+
+  @override
+  String get streakTitle => 'स्ट्रीक';
+
+  @override
+  String get learnedWordsTitle => 'सीखे गए';
+
+  @override
+  String get dailyGoalTitle => 'दैनिक लक्ष्य';
+
+  @override
+  String get workspaceTitle => 'कार्यक्षेत्र';
+
+  @override
+  String get myDeckSubtitle => 'आपके द्वारा बनाए गए फ़ोल्डर और कार्ड';
+
+  @override
+  String get solveQuizTitle => 'क्विज़ लें';
+
+  @override
+  String get solveQuizSubtitle => 'जाँचें कि आपने क्या सीखा है';
+
+  @override
+  String get comingSoon => 'यह सुविधा जल्द आ रही है';
+
+  @override
+  String get streakDayLabel => 'दिन की स्ट्रीक';
+
+  @override
+  String get streakMotivation =>
+      'नियमित अध्ययन भाषा कौशल को 5 गुना तेजी से सुधारता है!';
 }

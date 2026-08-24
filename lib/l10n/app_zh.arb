@@ -41,5 +41,18 @@
   "add": "添加",
   "newCardTitle": "添加新单词卡片",
   "englishWordHint": "例如: Apple",
-  "turkishMeaningHint": "例如: Elma"
+  "turkishMeaningHint": "例如: Elma",
+  "homeMenu": "首页",
+  "decksMenu": "卡组",
+  "settingsMenu": "设置",
+  "streakTitle": "连续打卡",
+  "learnedWordsTitle": "已掌握",
+  "dailyGoalTitle": "每日目标",
+  "workspaceTitle": "工作区",
+  "myDeckSubtitle": "你创建的文件夹和卡片",
+  "solveQuizTitle": "参加测验",
+  "solveQuizSubtitle": "测试你学到的内容",
+  "comingSoon": "此功能即将推出",
+  "streakDayLabel": "天连续打卡",
+  "streakMotivation": "坚持学习能使语言能力提升速度加快5倍！"
 }

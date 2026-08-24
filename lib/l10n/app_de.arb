@@ -42,5 +42,18 @@
   "add": "Hinzufügen",
   "newCardTitle": "Neue Wortkarte hinzufügen",
   "englishWordHint": "z. B. Apple",
-  "turkishMeaningHint": "z. B. Elma"
+  "turkishMeaningHint": "z. B. Elma",
+  "homeMenu": "Startseite",
+  "decksMenu": "Decks",
+  "settingsMenu": "Einstellungen",
+  "streakTitle": "Serie",
+  "learnedWordsTitle": "Gelernt",
+  "dailyGoalTitle": "Tägliches Ziel",
+  "workspaceTitle": "Arbeitsbereich",
+  "myDeckSubtitle": "Von dir erstellte Ordner und Karten",
+  "solveQuizTitle": "Quiz machen",
+  "solveQuizSubtitle": "Teste, was du gelernt hast",
+  "comingSoon": "Diese Funktion ist bald verfügbar",
+  "streakDayLabel": "Tage Serie",
+  "streakMotivation": "Regelmäßiges Lernen beschleunigt die Sprachkenntnisse um das 5-fache!"
 }

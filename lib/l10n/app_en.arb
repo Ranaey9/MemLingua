@@ -45,5 +45,18 @@
     "add": "Add",
     "newCardTitle": "Add New Word Card",
     "englishWordHint": "e.g., Apple",
-    "turkishMeaningHint": "e.g., Elma"
+    "turkishMeaningHint": "e.g., Elma",
+    "homeMenu": "Home",
+    "decksMenu": "Decks",
+    "settingsMenu": "Settings",
+    "streakTitle": "Streak",
+     "learnedWordsTitle": "Learned",
+    "dailyGoalTitle": "Daily Goal",
+    "workspaceTitle": "Workspace",
+    "myDeckSubtitle": "Folders and cards you created",
+    "solveQuizTitle": "Take a Quiz",
+    "solveQuizSubtitle": "Test what you have learned",
+    "comingSoon": "This feature is coming soon",
+    "streakDayLabel": "day Streak",
+  "streakMotivation": "Consistent study boosts language skills 5x faster!"
 }

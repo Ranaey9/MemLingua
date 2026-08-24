@@ -41,5 +41,18 @@
   "add": "Adicionar",
   "newCardTitle": "Adicionar novo cartão de palavra",
   "englishWordHint": "ex: Apple",
-  "turkishMeaningHint": "ex: Elma"
+  "turkishMeaningHint": "ex: Elma",
+  "homeMenu": "Início",
+  "decksMenu": "Baralhos",
+  "settingsMenu": "Configurações",
+  "streakTitle": "Ofensiva",
+  "learnedWordsTitle": "Aprendidas",
+  "dailyGoalTitle": "Meta diária",
+  "workspaceTitle": "Espaço de trabalho",
+  "myDeckSubtitle": "Pastas e cartões que você criou",
+  "solveQuizTitle": "Fazer um quiz",
+  "solveQuizSubtitle": "Teste o que você aprendeu",
+  "comingSoon": "Este recurso estará disponível em breve",
+  "streakDayLabel": "dias de ofensiva",
+  "streakMotivation": "O estudo consistente acelera as habilidades de idioma 5 vezes mais rápido!"
 }
