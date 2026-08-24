@@ -140,4 +140,44 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get turkishMeaningHint => 'например: Elma';
+
+  @override
+  String get homeMenu => 'Главная';
+
+  @override
+  String get decksMenu => 'Колоды';
+
+  @override
+  String get settingsMenu => 'Настройки';
+
+  @override
+  String get streakTitle => 'Серия дней';
+
+  @override
+  String get learnedWordsTitle => 'Изучено';
+
+  @override
+  String get dailyGoalTitle => 'Дневная цель';
+
+  @override
+  String get workspaceTitle => 'Рабочее пространство';
+
+  @override
+  String get myDeckSubtitle => 'Созданные папки и карточки';
+
+  @override
+  String get solveQuizTitle => 'Пройти тест';
+
+  @override
+  String get solveQuizSubtitle => 'Проверьте то, чему вы научились';
+
+  @override
+  String get comingSoon => 'Эта функция скоро появится';
+
+  @override
+  String get streakDayLabel => 'день подряд';
+
+  @override
+  String get streakMotivation =>
+      'Регулярное обучение ускоряет языковые навыки в 5 раз!';
 }

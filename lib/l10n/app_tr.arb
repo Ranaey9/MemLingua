@@ -41,5 +41,18 @@
   "add": "Ekle",
   "newCardTitle": "Yeni Kelime Kartı Ekle",
   "englishWordHint": "örn: Apple",
-  "turkishMeaningHint": "örn: Elma"
+  "turkishMeaningHint": "örn: Elma",
+  "homeMenu": "Ana Sayfa",
+  "decksMenu": "Desteler",
+  "settingsMenu": "Ayarlar",
+  "streakTitle": "Devam Serisi",
+  "learnedWordsTitle": "Öğrenilen",
+  "dailyGoalTitle": "Günlük Hedef",
+  "workspaceTitle": "Çalışma Alanı",
+  "myDeckSubtitle": "Oluşturduğun klasörler ve kartlar",
+  "solveQuizTitle": "Test Çöz",
+  "solveQuizSubtitle": "Öğrendiklerini test et",
+  "comingSoon": "Bu özellik yakında eklenecek",
+  "streakDayLabel": "Gün Seri",
+  "streakMotivation": "Düzenli çalışma dil becerilerini 5 kat daha hızlı geliştirir!"
 }

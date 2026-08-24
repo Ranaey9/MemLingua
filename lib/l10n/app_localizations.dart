@@ -373,6 +373,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'e.g., Elma'**
   String get turkishMeaningHint;
+
+  /// No description provided for @homeMenu.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get homeMenu;
+
+  /// No description provided for @decksMenu.
+  ///
+  /// In en, this message translates to:
+  /// **'Decks'**
+  String get decksMenu;
+
+  /// No description provided for @settingsMenu.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsMenu;
+
+  /// No description provided for @streakTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Streak'**
+  String get streakTitle;
+
+  /// No description provided for @learnedWordsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Learned'**
+  String get learnedWordsTitle;
+
+  /// No description provided for @dailyGoalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Goal'**
+  String get dailyGoalTitle;
+
+  /// No description provided for @workspaceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Workspace'**
+  String get workspaceTitle;
+
+  /// No description provided for @myDeckSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Folders and cards you created'**
+  String get myDeckSubtitle;
+
+  /// No description provided for @solveQuizTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a Quiz'**
+  String get solveQuizTitle;
+
+  /// No description provided for @solveQuizSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Test what you have learned'**
+  String get solveQuizSubtitle;
+
+  /// No description provided for @comingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'This feature is coming soon'**
+  String get comingSoon;
+
+  /// No description provided for @streakDayLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'day Streak'**
+  String get streakDayLabel;
+
+  /// No description provided for @streakMotivation.
+  ///
+  /// In en, this message translates to:
+  /// **'Consistent study boosts language skills 5x faster!'**
+  String get streakMotivation;
 }
 
 class _AppLocalizationsDelegate

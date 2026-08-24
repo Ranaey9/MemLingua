@@ -136,4 +136,43 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get turkishMeaningHint => '例如: Elma';
+
+  @override
+  String get homeMenu => '首页';
+
+  @override
+  String get decksMenu => '卡组';
+
+  @override
+  String get settingsMenu => '设置';
+
+  @override
+  String get streakTitle => '连续打卡';
+
+  @override
+  String get learnedWordsTitle => '已掌握';
+
+  @override
+  String get dailyGoalTitle => '每日目标';
+
+  @override
+  String get workspaceTitle => '工作区';
+
+  @override
+  String get myDeckSubtitle => '你创建的文件夹和卡片';
+
+  @override
+  String get solveQuizTitle => '参加测验';
+
+  @override
+  String get solveQuizSubtitle => '测试你学到的内容';
+
+  @override
+  String get comingSoon => '此功能即将推出';
+
+  @override
+  String get streakDayLabel => '天连续打卡';
+
+  @override
+  String get streakMotivation => '坚持学习能使语言能力提升速度加快5倍！';
 }

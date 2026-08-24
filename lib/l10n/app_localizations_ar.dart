@@ -138,4 +138,43 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get turkishMeaningHint => 'مثال: Elma';
+
+  @override
+  String get homeMenu => 'الرئيسية';
+
+  @override
+  String get decksMenu => 'القوائم';
+
+  @override
+  String get settingsMenu => 'الإعدادات';
+
+  @override
+  String get streakTitle => 'التتابع';
+
+  @override
+  String get learnedWordsTitle => 'المتعلمة';
+
+  @override
+  String get dailyGoalTitle => 'الهدف اليومي';
+
+  @override
+  String get workspaceTitle => 'مساحة العمل';
+
+  @override
+  String get myDeckSubtitle => 'المجلدات والبطاقات التي أنشأتها';
+
+  @override
+  String get solveQuizTitle => 'حل اختبار';
+
+  @override
+  String get solveQuizSubtitle => 'اختبر ما تعلمته';
+
+  @override
+  String get comingSoon => 'هذه الميزة ستتوفر قريباً';
+
+  @override
+  String get streakDayLabel => 'أيام متتالية';
+
+  @override
+  String get streakMotivation => 'الدراسة المنتظمة تسرع مهارات اللغة 5 أضعاف!';
 }

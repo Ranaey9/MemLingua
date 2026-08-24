@@ -138,4 +138,44 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get turkishMeaningHint => 'যেমন: Elma';
+
+  @override
+  String get homeMenu => 'হোম';
+
+  @override
+  String get decksMenu => 'ডেক্স';
+
+  @override
+  String get settingsMenu => 'সেটিংস';
+
+  @override
+  String get streakTitle => 'স্ট্রিক';
+
+  @override
+  String get learnedWordsTitle => 'শেখা হয়েছে';
+
+  @override
+  String get dailyGoalTitle => 'দৈনিক লক্ষ্য';
+
+  @override
+  String get workspaceTitle => 'কাজের জায়গা';
+
+  @override
+  String get myDeckSubtitle => 'আপনার তৈরি করা ফোল্ডার এবং কার্ড';
+
+  @override
+  String get solveQuizTitle => 'কুইজ দিন';
+
+  @override
+  String get solveQuizSubtitle => 'আপনি যা শিখেছেন তা পরীক্ষা করুন';
+
+  @override
+  String get comingSoon => 'এই ফিচারটি শীঘ্রই আসছে';
+
+  @override
+  String get streakDayLabel => 'দিন স্ট্রিক';
+
+  @override
+  String get streakMotivation =>
+      'নিয়মিত পড়াশোনা ভাষা দক্ষতাকে ৫ গুণ দ্রুত বৃদ্ধি করে!';
 }

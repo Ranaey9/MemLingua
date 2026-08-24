@@ -41,5 +41,18 @@
   "add": "Добавить",
   "newCardTitle": "Добавить новую карточку слова",
   "englishWordHint": "например: Apple",
-  "turkishMeaningHint": "например: Elma"
+  "turkishMeaningHint": "например: Elma",
+  "homeMenu": "Главная",
+  "decksMenu": "Колоды",
+  "settingsMenu": "Настройки",
+  "streakTitle": "Серия дней",
+  "learnedWordsTitle": "Изучено",
+  "dailyGoalTitle": "Дневная цель",
+  "workspaceTitle": "Рабочее пространство",
+  "myDeckSubtitle": "Созданные папки и карточки",
+  "solveQuizTitle": "Пройти тест",
+  "solveQuizSubtitle": "Проверьте то, чему вы научились",
+  "comingSoon": "Эта функция скоро появится",
+  "streakDayLabel": "день подряд",
+  "streakMotivation": "Регулярное обучение ускоряет языковые навыки в 5 раз!"
 }

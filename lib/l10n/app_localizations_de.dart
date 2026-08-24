@@ -141,4 +141,44 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get turkishMeaningHint => 'z. B. Elma';
+
+  @override
+  String get homeMenu => 'Startseite';
+
+  @override
+  String get decksMenu => 'Decks';
+
+  @override
+  String get settingsMenu => 'Einstellungen';
+
+  @override
+  String get streakTitle => 'Serie';
+
+  @override
+  String get learnedWordsTitle => 'Gelernt';
+
+  @override
+  String get dailyGoalTitle => 'Tägliches Ziel';
+
+  @override
+  String get workspaceTitle => 'Arbeitsbereich';
+
+  @override
+  String get myDeckSubtitle => 'Von dir erstellte Ordner und Karten';
+
+  @override
+  String get solveQuizTitle => 'Quiz machen';
+
+  @override
+  String get solveQuizSubtitle => 'Teste, was du gelernt hast';
+
+  @override
+  String get comingSoon => 'Diese Funktion ist bald verfügbar';
+
+  @override
+  String get streakDayLabel => 'Tage Serie';
+
+  @override
+  String get streakMotivation =>
+      'Regelmäßiges Lernen beschleunigt die Sprachkenntnisse um das 5-fache!';
 }

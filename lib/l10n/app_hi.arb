@@ -41,5 +41,18 @@
   "add": "जोड़ें",
   "newCardTitle": "नया शब्द कार्ड जोड़ें",
   "englishWordHint": "उदा: Apple",
-  "turkishMeaningHint": "उदा: Elma"
+  "turkishMeaningHint": "उदा: Elma",
+  "homeMenu": "होम",
+  "decksMenu": "डेक",
+  "settingsMenu": "सेटिंग्स",
+  "streakTitle": "स्ट्रीक",
+  "learnedWordsTitle": "सीखे गए",
+  "dailyGoalTitle": "दैनिक लक्ष्य",
+  "workspaceTitle": "कार्यक्षेत्र",
+  "myDeckSubtitle": "आपके द्वारा बनाए गए फ़ोल्डर और कार्ड",
+  "solveQuizTitle": "क्विज़ लें",
+  "solveQuizSubtitle": "जाँचें कि आपने क्या सीखा है",
+  "comingSoon": "यह सुविधा जल्द आ रही है",
+  "streakDayLabel": "दिन की स्ट्रीक",
+  "streakMotivation": "नियमित अध्ययन भाषा कौशल को 5 गुना तेजी से सुधारता है!"
 }
