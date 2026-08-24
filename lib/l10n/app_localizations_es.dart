@@ -33,7 +33,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'La contraseña debe tener al menos 6 caracteres';
 
   @override
-  String get l10nLogin => 'Iniciar Sesión';
+  String get l10nLogin => 'Iniciar sesión';
 
   @override
   String get l10nOr => 'o';
@@ -45,7 +45,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nSignUp => 'Registrarse';
 
   @override
-  String get l10nCreateAccount => 'Crear Cuenta';
+  String get l10nCreateAccount => 'Crear cuenta';
 
   @override
   String get l10nSignUpToStartLearning => 'Regístrate para empezar a aprender';
@@ -73,7 +73,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get l10nContinueWithGoogle => 'Continuar con Google';
 
   @override
-  String get l10nSelectLanguage => 'Seleccionar Idioma';
+  String get l10nSelectLanguage => 'Seleccionar idioma';
 
   @override
   String get l10nNext => 'Siguiente';

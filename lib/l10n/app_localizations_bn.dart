@@ -30,13 +30,13 @@ class AppLocalizationsBn extends AppLocalizations {
   String get l10nPasswordMinLength => 'পাসওয়ার্ড অন্তত ৬ অক্ষরের হতে হবে';
 
   @override
-  String get l10nLogin => 'লগইন করুন';
+  String get l10nLogin => 'লগইন';
 
   @override
   String get l10nOr => 'অথবা';
 
   @override
-  String get l10nDontHaveAccount => 'অ্যাকাউন্ট নেই? ';
+  String get l10nDontHaveAccount => 'কোনো অ্যাকাউন্ট নেই? ';
 
   @override
   String get l10nSignUp => 'সাইন আপ';
