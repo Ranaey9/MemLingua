@@ -180,4 +180,14 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get streakMotivation =>
       'O estudo consistente acelera as habilidades de idioma 5 vezes mais rápido!';
+
+  @override
+  String get quizTitle => 'Fazer um quiz';
+
+  @override
+  String get quizSubtitle => 'O módulo de quiz está sendo preparado...';
+
+  @override
+  String get quizComingSoon =>
+      'Muito em breve você poderá testar\nas palavras que aprendeu aqui!';
 }

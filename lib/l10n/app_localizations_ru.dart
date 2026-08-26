@@ -180,4 +180,14 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get streakMotivation =>
       'Регулярное обучение ускоряет языковые навыки в 5 раз!';
+
+  @override
+  String get quizTitle => 'Пройти тест';
+
+  @override
+  String get quizSubtitle => 'Модуль викторины готовится...';
+
+  @override
+  String get quizComingSoon =>
+      'Совсем скоро вы сможете протестировать\nизученные здесь слова!';
 }

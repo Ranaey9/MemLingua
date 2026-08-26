@@ -55,5 +55,8 @@
   "solveQuizSubtitle": "Teste, was du gelernt hast",
   "comingSoon": "Diese Funktion ist bald verfügbar",
   "streakDayLabel": "Tage Serie",
-  "streakMotivation": "Regelmäßiges Lernen beschleunigt die Sprachkenntnisse um das 5-fache!"
+  "streakMotivation": "Regelmäßiges Lernen beschleunigt die Sprachkenntnisse um das 5-fache!",
+  "quizTitle": "Quiz machen",
+  "quizSubtitle": "Das Quiz-Modul wird vorbereitet...",
+  "quizComingSoon": "Sehr bald kannst du hier die Wörter\ntesten, die du gelernt hast!"
 }

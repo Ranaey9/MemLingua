@@ -181,4 +181,14 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get streakMotivation =>
       'Regelmäßiges Lernen beschleunigt die Sprachkenntnisse um das 5-fache!';
+
+  @override
+  String get quizTitle => 'Quiz machen';
+
+  @override
+  String get quizSubtitle => 'Das Quiz-Modul wird vorbereitet...';
+
+  @override
+  String get quizComingSoon =>
+      'Sehr bald kannst du hier die Wörter\ntesten, die du gelernt hast!';
 }

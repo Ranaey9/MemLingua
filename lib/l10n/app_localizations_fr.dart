@@ -183,4 +183,14 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get streakMotivation =>
       'L\'étude régulière améliore les compétences linguistiques 5 fois plus vite !';
+
+  @override
+  String get quizTitle => 'Faire un quiz';
+
+  @override
+  String get quizSubtitle => 'Le module de quiz se prépare...';
+
+  @override
+  String get quizComingSoon =>
+      'Bientôt, vous pourrez tester\nles mots que vous avez appris ici !';
 }

@@ -177,4 +177,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get streakMotivation => 'الدراسة المنتظمة تسرع مهارات اللغة 5 أضعاف!';
+
+  @override
+  String get quizTitle => 'حل اختبار';
+
+  @override
+  String get quizSubtitle => 'وحدة الاختبار قيد التجهيز...';
+
+  @override
+  String get quizComingSoon =>
+      'قريباً ستتمكن من اختبار\nالكلمات التي تعلمتها هنا!';
 }

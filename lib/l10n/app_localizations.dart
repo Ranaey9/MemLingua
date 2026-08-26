@@ -451,6 +451,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Consistent study boosts language skills 5x faster!'**
   String get streakMotivation;
+
+  /// No description provided for @quizTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a Quiz'**
+  String get quizTitle;
+
+  /// No description provided for @quizSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiz Module is Getting Ready...'**
+  String get quizSubtitle;
+
+  /// No description provided for @quizComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Soon you will be able to test\nthe words you\'ve learned here!'**
+  String get quizComingSoon;
 }
 
 class _AppLocalizationsDelegate
