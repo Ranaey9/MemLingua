@@ -177,4 +177,14 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get streakMotivation =>
       'Düzenli çalışma dil becerilerini 5 kat daha hızlı geliştirir!';
+
+  @override
+  String get quizTitle => 'Test Çöz';
+
+  @override
+  String get quizSubtitle => 'Quiz Modülü Hazırlanıyor...';
+
+  @override
+  String get quizComingSoon =>
+      'Çok yakında burada öğrendiğin\nkelimeleri test edebileceksin!';
 }

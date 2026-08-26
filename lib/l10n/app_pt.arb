@@ -54,5 +54,8 @@
   "solveQuizSubtitle": "Teste o que você aprendeu",
   "comingSoon": "Este recurso estará disponível em breve",
   "streakDayLabel": "dias de ofensiva",
-  "streakMotivation": "O estudo consistente acelera as habilidades de idioma 5 vezes mais rápido!"
+  "streakMotivation": "O estudo consistente acelera as habilidades de idioma 5 vezes mais rápido!",
+  "quizTitle": "Fazer um quiz",
+  "quizSubtitle": "O módulo de quiz está sendo preparado...",
+  "quizComingSoon": "Muito em breve você poderá testar\nas palavras que aprendeu aqui!"
 }

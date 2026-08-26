@@ -182,4 +182,14 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get streakMotivation =>
       '¡El estudio constante mejora las habilidades lingüísticas 5 veces más rápido!';
+
+  @override
+  String get quizTitle => 'Hacer un cuestionario';
+
+  @override
+  String get quizSubtitle => 'El módulo de cuestionarios se está preparando...';
+
+  @override
+  String get quizComingSoon =>
+      '¡Muy pronto podrás probar\nlas palabras que has aprendido aquí!';
 }

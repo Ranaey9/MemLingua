@@ -175,4 +175,13 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get streakMotivation => '坚持学习能使语言能力提升速度加快5倍！';
+
+  @override
+  String get quizTitle => '参加测验';
+
+  @override
+  String get quizSubtitle => '测验模块正在准备中...';
+
+  @override
+  String get quizComingSoon => '很快你就可以在这里测试\n你学过的主题词汇了！';
 }

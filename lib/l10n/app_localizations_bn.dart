@@ -178,4 +178,14 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get streakMotivation =>
       'নিয়মিত পড়াশোনা ভাষা দক্ষতাকে ৫ গুণ দ্রুত বৃদ্ধি করে!';
+
+  @override
+  String get quizTitle => 'কুইজ দিন';
+
+  @override
+  String get quizSubtitle => 'কুইজ মডিউল প্রস্তুত হচ্ছে...';
+
+  @override
+  String get quizComingSoon =>
+      'শীঘ্রই আপনি এখানে আপনার শেখা শব্দগুলি\nপরীক্ষা করতে পারবেন!';
 }

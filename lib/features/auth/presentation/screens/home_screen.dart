@@ -7,6 +7,7 @@ import 'package:mem_lingua/features/auth/presentation/screens/login_screen.dart'
 import 'package:mem_lingua/features/decks/presentation/deck_list_screen.dart';
 import 'package:mem_lingua/l10n/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:mem_lingua/features/study/presentation/screens/quiz_screen.dart';
 
 /// ===========================================================================
 /// ANA SAYFA KABUĞU (HOME SCREEN CONTAINER & BOTTOM NAVIGATION BAR)
@@ -283,7 +284,7 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
                         ),
                       ),
                       Text(
-                        '4 / 10',
+                        '',
                         style: GoogleFonts.poppins(
                           fontSize: 13,
                           fontWeight: FontWeight.w600,
@@ -340,9 +341,11 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
               subtitle: l10n.solveQuizSubtitle,
               icon: Icons.quiz_outlined,
               onTap: () {
-                ScaffoldMessenger.of(
+                // Tıklandığında doğrudan Quiz ekranına yönlendir
+                Navigator.push(
                   context,
-                ).showSnackBar(SnackBar(content: Text(l10n.comingSoon)));
+                  MaterialPageRoute(builder: (context) => const QuizScreen()),
+                );
               },
             ),
           ],
