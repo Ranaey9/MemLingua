@@ -190,4 +190,36 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get quizComingSoon =>
       'Muito em breve você poderá testar\nas palavras que aprendeu aqui!';
+
+  @override
+  String get myDecksTitle => 'Meus baralhos de palavras';
+
+  @override
+  String get createNewDeckTitle => 'Criar novo baralho';
+
+  @override
+  String get deckNameLabel => 'Nome do baralho';
+
+  @override
+  String get deckNameHint => 'ex: Palavras de viagem';
+
+  @override
+  String get deckDescriptionLabel => 'Descrição';
+
+  @override
+  String get deckDescriptionHint => 'Que tipo de palavras estão neste baralho?';
+
+  @override
+  String get defaultDeckDescription => 'Baralho de palavras personalizado.';
+
+  @override
+  String get saveDeckButton => 'Salvar baralho';
+
+  @override
+  String get newDeckButton => 'Novo baralho';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count palavras';
+  }
 }

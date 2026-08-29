@@ -193,4 +193,36 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get quizComingSoon =>
       'Bientôt, vous pourrez tester\nles mots que vous avez appris ici !';
+
+  @override
+  String get myDecksTitle => 'Mes paquets de mots';
+
+  @override
+  String get createNewDeckTitle => 'Créer un nouveau paquet';
+
+  @override
+  String get deckNameLabel => 'Nom du paquet';
+
+  @override
+  String get deckNameHint => 'ex : Mots de voyage';
+
+  @override
+  String get deckDescriptionLabel => 'Description';
+
+  @override
+  String get deckDescriptionHint => 'Quel type de mots contient ce paquet ?';
+
+  @override
+  String get defaultDeckDescription => 'Paquet de mots personnalisé.';
+
+  @override
+  String get saveDeckButton => 'Enregistrer le paquet';
+
+  @override
+  String get newDeckButton => 'Nouveau paquet';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count mots';
+  }
 }

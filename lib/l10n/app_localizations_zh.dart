@@ -184,4 +184,36 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get quizComingSoon => '很快你就可以在这里测试\n你学过的主题词汇了！';
+
+  @override
+  String get myDecksTitle => '我的词库';
+
+  @override
+  String get createNewDeckTitle => '创建新词库';
+
+  @override
+  String get deckNameLabel => '词库名称';
+
+  @override
+  String get deckNameHint => '例如：旅行词汇';
+
+  @override
+  String get deckDescriptionLabel => '描述';
+
+  @override
+  String get deckDescriptionHint => '这个词库里有什么样的单词？';
+
+  @override
+  String get defaultDeckDescription => '自定义创建的词库。';
+
+  @override
+  String get saveDeckButton => '保存词库';
+
+  @override
+  String get newDeckButton => '新词库';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count 个单词';
+  }
 }

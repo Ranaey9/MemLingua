@@ -57,5 +57,22 @@
   "streakMotivation": "नियमित अध्ययन भाषा कौशल को 5 गुना तेजी से सुधारता है!",
   "quizTitle": "क्विज़ लें",
   "quizSubtitle": "क्विज़ मॉड्यूल तैयार हो रहा है...",
-  "quizComingSoon": "बहुत जल्द आप यहाँ सीखे गए\nशब्दों का परीक्षण कर सकेंगे!"
+  "quizComingSoon": "बहुत जल्द आप यहाँ सीखे गए\nशब्दों का परीक्षण कर सकेंगे!",
+  "myDecksTitle": "मेरे शब्द डेک",
+  "createNewDeckTitle": "नया डेक बनाएं",
+  "deckNameLabel": "डेक का नाम",
+  "deckNameHint": "जैसे: यात्रा के शब्द",
+  "deckDescriptionLabel": "विवरण",
+  "deckDescriptionHint": "इस डेक में किस प्रकार के शब्द हैं?",
+  "defaultDeckDescription": "कस्टम बनाया गया शब्द डेक।",
+  "saveDeckButton": "डेक सहेजें",
+  "newDeckButton": "नया डेक",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} शब्द"
 }

@@ -57,5 +57,22 @@
   "streakMotivation": "L'étude régulière améliore les compétences linguistiques 5 fois plus vite !",
   "quizTitle": "Faire un quiz",
   "quizSubtitle": "Le module de quiz se prépare...",
-  "quizComingSoon": "Bientôt, vous pourrez tester\nles mots que vous avez appris ici !"
+  "quizComingSoon": "Bientôt, vous pourrez tester\nles mots que vous avez appris ici !",
+  "myDecksTitle": "Mes paquets de mots",
+  "createNewDeckTitle": "Créer un nouveau paquet",
+  "deckNameLabel": "Nom du paquet",
+  "deckNameHint": "ex : Mots de voyage",
+  "deckDescriptionLabel": "Description",
+  "deckDescriptionHint": "Quel type de mots contient ce paquet ?",
+  "defaultDeckDescription": "Paquet de mots personnalisé.",
+  "saveDeckButton": "Enregistrer le paquet",
+  "newDeckButton": "Nouveau paquet",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} mots"
 }

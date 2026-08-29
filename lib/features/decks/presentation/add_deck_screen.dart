@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:mem_lingua/l10n/app_localizations.dart';
 
 /// ===========================================================================
 /// DESTE MODELİ (DECK MODEL)
@@ -51,7 +52,7 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
   ];
 
   /// Yeni Deste Ekleme Alt Penceresi (Bottom Sheet)
-  void _showAddDeckBottomSheet() {
+  void _showAddDeckBottomSheet(AppLocalizations l10n) {
     final titleController = TextEditingController();
     final descController = TextEditingController();
 
@@ -74,7 +75,7 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Text(
-              'Yeni Deste Oluştur',
+              l10n.createNewDeckTitle,
               style: GoogleFonts.poppins(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
@@ -85,8 +86,8 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
             TextField(
               controller: titleController,
               decoration: InputDecoration(
-                labelText: 'Deste Adı',
-                hintText: 'Örn: Seyahat Kelimeleri',
+                labelText: l10n.deckNameLabel,
+                hintText: l10n.deckNameHint,
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(16),
                 ),
@@ -96,8 +97,8 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
             TextField(
               controller: descController,
               decoration: InputDecoration(
-                labelText: 'Açıklama',
-                hintText: 'Bu destede ne tür kelimeler var?',
+                labelText: l10n.deckDescriptionLabel,
+                hintText: l10n.deckDescriptionHint,
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(16),
                 ),
@@ -114,7 +115,7 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
                         title: titleController.text,
                         description: descController.text.isNotEmpty
                             ? descController.text
-                            : 'Özel oluşturulmuş kelime destesi.',
+                            : l10n.defaultDeckDescription,
                         cardCount: 0,
                         icon: Icons.folder_special_outlined,
                       ),
@@ -132,7 +133,7 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
                 elevation: 0,
               ),
               child: Text(
-                'Desteyi Kaydet',
+                l10n.saveDeckButton,
                 style: GoogleFonts.poppins(
                   fontSize: 16,
                   fontWeight: FontWeight.w600,
@@ -149,6 +150,7 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
   @override
   Widget build(BuildContext context) {
     final primaryColor = const Color(0xFF6C5CE7);
+    final l10n = AppLocalizations.of(context)!;
 
     return Scaffold(
       backgroundColor: const Color(0xFFF8F9FA),
@@ -157,7 +159,7 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
         elevation: 0,
         centerTitle: true,
         title: Text(
-          'Kelime Destelerim',
+          l10n.myDecksTitle,
           style: GoogleFonts.poppins(
             fontSize: 16,
             fontWeight: FontWeight.w600,
@@ -220,7 +222,7 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
                         ),
                         const SizedBox(height: 8),
                         Text(
-                          '${deck.cardCount} Kelime',
+                          l10n.wordCountLabel(deck.cardCount),
                           style: GoogleFonts.poppins(
                             fontSize: 11,
                             fontWeight: FontWeight.w600,
@@ -242,11 +244,11 @@ class _DeckManagementScreenState extends State<DeckManagementScreen> {
         ),
       ),
       floatingActionButton: FloatingActionButton.extended(
-        onPressed: _showAddDeckBottomSheet,
+        onPressed: () => _showAddDeckBottomSheet(l10n),
         backgroundColor: primaryColor,
         icon: const Icon(Icons.add, color: Colors.white),
         label: Text(
-          'Yeni Deste',
+          l10n.newDeckButton,
           style: GoogleFonts.poppins(
             fontWeight: FontWeight.w600,
             color: Colors.white,

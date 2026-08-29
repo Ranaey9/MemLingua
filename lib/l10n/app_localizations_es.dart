@@ -192,4 +192,36 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get quizComingSoon =>
       '¡Muy pronto podrás probar\nlas palabras que has aprendido aquí!';
+
+  @override
+  String get myDecksTitle => 'Mis mazos de palabras';
+
+  @override
+  String get createNewDeckTitle => 'Crear nuevo mazo';
+
+  @override
+  String get deckNameLabel => 'Nombre del mazo';
+
+  @override
+  String get deckNameHint => 'ej. Palabras de viaje';
+
+  @override
+  String get deckDescriptionLabel => 'Descripción';
+
+  @override
+  String get deckDescriptionHint => '¿Qué tipo de palabras hay en este mazo?';
+
+  @override
+  String get defaultDeckDescription => 'Mazo de palabras personalizado.';
+
+  @override
+  String get saveDeckButton => 'Guardar mazo';
+
+  @override
+  String get newDeckButton => 'Nuevo mazo';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count palabras';
+  }
 }

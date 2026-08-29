@@ -57,5 +57,22 @@
   "streakMotivation": "নিয়মিত পড়াশোনা ভাষা দক্ষতাকে ৫ গুণ দ্রুত বৃদ্ধি করে!",
   "quizTitle": "কুইজ দিন",
   "quizSubtitle": "কুইজ মডিউল প্রস্তুত হচ্ছে...",
-  "quizComingSoon": "শীঘ্রই আপনি এখানে আপনার শেখা শব্দগুলি\nপরীক্ষা করতে পারবেন!"
+  "quizComingSoon": "শীঘ্রই আপনি এখানে আপনার শেখা শব্দগুলি\nপরীক্ষা করতে পারবেন!",
+  "myDecksTitle": "আমার শব্দ ডেকগুলি",
+  "createNewDeckTitle": "নতুন ডেক তৈরি করুন",
+  "deckNameLabel": "ডেকের নাম",
+  "deckNameHint": "যেমন: ভ্রমণের শব্দ",
+  "deckDescriptionLabel": "বিবরণ",
+  "deckDescriptionHint": "এই ডেকে কি ধরনের শব্দ আছে?",
+  "defaultDeckDescription": "কাস্টম তৈরি শব্দ ডেক।",
+  "saveDeckButton": "ডেক সংরক্ষণ করুন",
+  "newDeckButton": "নতুন ডেক",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count}টি শব্দ"
 }

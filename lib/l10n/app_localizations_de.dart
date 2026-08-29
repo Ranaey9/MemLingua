@@ -191,4 +191,37 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get quizComingSoon =>
       'Sehr bald kannst du hier die Wörter\ntesten, die du gelernt hast!';
+
+  @override
+  String get myDecksTitle => 'Meine Wortstapel';
+
+  @override
+  String get createNewDeckTitle => 'Neuen Stapel erstellen';
+
+  @override
+  String get deckNameLabel => 'Stapelname';
+
+  @override
+  String get deckNameHint => 'z. B. Reisevokabeln';
+
+  @override
+  String get deckDescriptionLabel => 'Beschreibung';
+
+  @override
+  String get deckDescriptionHint =>
+      'Welche Art von Wörtern sind in diesem Stapel?';
+
+  @override
+  String get defaultDeckDescription => 'Benutzerdefinierter Wortstapel.';
+
+  @override
+  String get saveDeckButton => 'Stapel speichern';
+
+  @override
+  String get newDeckButton => 'Neuer Stapel';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count Wörter';
+  }
 }

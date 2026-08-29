@@ -57,5 +57,22 @@
   "streakMotivation": "O estudo consistente acelera as habilidades de idioma 5 vezes mais rápido!",
   "quizTitle": "Fazer um quiz",
   "quizSubtitle": "O módulo de quiz está sendo preparado...",
-  "quizComingSoon": "Muito em breve você poderá testar\nas palavras que aprendeu aqui!"
+  "quizComingSoon": "Muito em breve você poderá testar\nas palavras que aprendeu aqui!",
+  "myDecksTitle": "Meus baralhos de palavras",
+  "createNewDeckTitle": "Criar novo baralho",
+  "deckNameLabel": "Nome do baralho",
+  "deckNameHint": "ex: Palavras de viagem",
+  "deckDescriptionLabel": "Descrição",
+  "deckDescriptionHint": "Que tipo de palavras estão neste baralho?",
+  "defaultDeckDescription": "Baralho de palavras personalizado.",
+  "saveDeckButton": "Salvar baralho",
+  "newDeckButton": "Novo baralho",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} palavras"
 }

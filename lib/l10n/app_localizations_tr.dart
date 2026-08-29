@@ -187,4 +187,36 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get quizComingSoon =>
       'Çok yakında burada öğrendiğin\nkelimeleri test edebileceksin!';
+
+  @override
+  String get myDecksTitle => 'Kelime Destelerim';
+
+  @override
+  String get createNewDeckTitle => 'Yeni Deste Oluştur';
+
+  @override
+  String get deckNameLabel => 'Deste Adı';
+
+  @override
+  String get deckNameHint => 'Örn: Seyahat Kelimeleri';
+
+  @override
+  String get deckDescriptionLabel => 'Açıklama';
+
+  @override
+  String get deckDescriptionHint => 'Bu destede ne tür kelimeler var?';
+
+  @override
+  String get defaultDeckDescription => 'Özel oluşturulmuş kelime destesi.';
+
+  @override
+  String get saveDeckButton => 'Desteyi Kaydet';
+
+  @override
+  String get newDeckButton => 'Yeni Deste';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count Kelime';
+  }
 }
