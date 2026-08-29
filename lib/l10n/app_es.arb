@@ -57,5 +57,22 @@
   "streakMotivation": "¡El estudio constante mejora las habilidades lingüísticas 5 veces más rápido!",
   "quizTitle": "Hacer un cuestionario",
   "quizSubtitle": "El módulo de cuestionarios se está preparando...",
-  "quizComingSoon": "¡Muy pronto podrás probar\nlas palabras que has aprendido aquí!"
+  "quizComingSoon": "¡Muy pronto podrás probar\nlas palabras que has aprendido aquí!",
+  "myDecksTitle": "Mis mazos de palabras",
+  "createNewDeckTitle": "Crear nuevo mazo",
+  "deckNameLabel": "Nombre del mazo",
+  "deckNameHint": "ej. Palabras de viaje",
+  "deckDescriptionLabel": "Descripción",
+  "deckDescriptionHint": "¿Qué tipo de palabras hay en este mazo?",
+  "defaultDeckDescription": "Mazo de palabras personalizado.",
+  "saveDeckButton": "Guardar mazo",
+  "newDeckButton": "Nuevo mazo",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} palabras"
 }

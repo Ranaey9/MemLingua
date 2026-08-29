@@ -57,5 +57,22 @@
   "streakMotivation": "坚持学习能使语言能力提升速度加快5倍！",
   "quizTitle": "参加测验",
   "quizSubtitle": "测验模块正在准备中...",
-  "quizComingSoon": "很快你就可以在这里测试\n你学过的主题词汇了！"
+  "quizComingSoon": "很快你就可以在这里测试\n你学过的主题词汇了！",
+  "myDecksTitle": "我的词库",
+  "createNewDeckTitle": "创建新词库",
+  "deckNameLabel": "词库名称",
+  "deckNameHint": "例如：旅行词汇",
+  "deckDescriptionLabel": "描述",
+  "deckDescriptionHint": "这个词库里有什么样的单词？",
+  "defaultDeckDescription": "自定义创建的词库。",
+  "saveDeckButton": "保存词库",
+  "newDeckButton": "新词库",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} 个单词"
 }

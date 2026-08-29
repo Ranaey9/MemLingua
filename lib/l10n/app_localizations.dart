@@ -469,6 +469,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Soon you will be able to test\nthe words you\'ve learned here!'**
   String get quizComingSoon;
+
+  /// No description provided for @myDecksTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My Word Decks'**
+  String get myDecksTitle;
+
+  /// No description provided for @createNewDeckTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create New Deck'**
+  String get createNewDeckTitle;
+
+  /// No description provided for @deckNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Deck Name'**
+  String get deckNameLabel;
+
+  /// No description provided for @deckNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g., Travel Words'**
+  String get deckNameHint;
+
+  /// No description provided for @deckDescriptionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Description'**
+  String get deckDescriptionLabel;
+
+  /// No description provided for @deckDescriptionHint.
+  ///
+  /// In en, this message translates to:
+  /// **'What kind of words are in this deck?'**
+  String get deckDescriptionHint;
+
+  /// No description provided for @defaultDeckDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom created word deck.'**
+  String get defaultDeckDescription;
+
+  /// No description provided for @saveDeckButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Deck'**
+  String get saveDeckButton;
+
+  /// No description provided for @newDeckButton.
+  ///
+  /// In en, this message translates to:
+  /// **'New Deck'**
+  String get newDeckButton;
+
+  /// No description provided for @wordCountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Words'**
+  String wordCountLabel(int count);
 }
 
 class _AppLocalizationsDelegate

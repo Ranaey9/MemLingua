@@ -58,5 +58,22 @@
   "streakMotivation": "Regelmäßiges Lernen beschleunigt die Sprachkenntnisse um das 5-fache!",
   "quizTitle": "Quiz machen",
   "quizSubtitle": "Das Quiz-Modul wird vorbereitet...",
-  "quizComingSoon": "Sehr bald kannst du hier die Wörter\ntesten, die du gelernt hast!"
+  "quizComingSoon": "Sehr bald kannst du hier die Wörter\ntesten, die du gelernt hast!",
+  "myDecksTitle": "Meine Wortstapel",
+  "createNewDeckTitle": "Neuen Stapel erstellen",
+  "deckNameLabel": "Stapelname",
+  "deckNameHint": "z. B. Reisevokabeln",
+  "deckDescriptionLabel": "Beschreibung",
+  "deckDescriptionHint": "Welche Art von Wörtern sind in diesem Stapel?",
+  "defaultDeckDescription": "Benutzerdefinierter Wortstapel.",
+  "saveDeckButton": "Stapel speichern",
+  "newDeckButton": "Neuer Stapel",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} Wörter"
 }

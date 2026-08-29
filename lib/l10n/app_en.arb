@@ -61,5 +61,22 @@
   "streakMotivation": "Consistent study boosts language skills 5x faster!",
   "quizTitle": "Take a Quiz",
   "quizSubtitle": "Quiz Module is Getting Ready...",
-  "quizComingSoon": "Soon you will be able to test\nthe words you've learned here!"
+  "quizComingSoon": "Soon you will be able to test\nthe words you've learned here!",
+  "myDecksTitle": "My Word Decks",
+  "createNewDeckTitle": "Create New Deck",
+  "deckNameLabel": "Deck Name",
+  "deckNameHint": "e.g., Travel Words",
+  "deckDescriptionLabel": "Description",
+  "deckDescriptionHint": "What kind of words are in this deck?",
+  "defaultDeckDescription": "Custom created word deck.",
+  "saveDeckButton": "Save Deck",
+  "newDeckButton": "New Deck",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} Words"
 }

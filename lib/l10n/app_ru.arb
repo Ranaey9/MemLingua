@@ -57,5 +57,22 @@
   "streakMotivation": "Регулярное обучение ускоряет языковые навыки в 5 раз!",
   "quizTitle": "Пройти тест",
   "quizSubtitle": "Модуль викторины готовится...",
-  "quizComingSoon": "Совсем скоро вы сможете протестировать\nизученные здесь слова!"
+  "quizComingSoon": "Совсем скоро вы сможете протестировать\nизученные здесь слова!",
+  "myDecksTitle": "Мои колоды слов",
+  "createNewDeckTitle": "Создать новую колоду",
+  "deckNameLabel": "Название колоды",
+  "deckNameHint": "напр., Слова для путешествий",
+  "deckDescriptionLabel": "Описание",
+  "deckDescriptionHint": "Какие слова находятся в этой колоде?",
+  "defaultDeckDescription": "Пользовательская колода слов.",
+  "saveDeckButton": "Сохранить колоду",
+  "newDeckButton": "Новая колода",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} слов"
 }

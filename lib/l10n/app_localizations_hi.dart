@@ -188,4 +188,36 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get quizComingSoon =>
       'बहुत जल्द आप यहाँ सीखे गए\nशब्दों का परीक्षण कर सकेंगे!';
+
+  @override
+  String get myDecksTitle => 'मेरे शब्द डेک';
+
+  @override
+  String get createNewDeckTitle => 'नया डेक बनाएं';
+
+  @override
+  String get deckNameLabel => 'डेक का नाम';
+
+  @override
+  String get deckNameHint => 'जैसे: यात्रा के शब्द';
+
+  @override
+  String get deckDescriptionLabel => 'विवरण';
+
+  @override
+  String get deckDescriptionHint => 'इस डेक में किस प्रकार के शब्द हैं?';
+
+  @override
+  String get defaultDeckDescription => 'कस्टम बनाया गया शब्द डेक।';
+
+  @override
+  String get saveDeckButton => 'डेक सहेजें';
+
+  @override
+  String get newDeckButton => 'नया डेक';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count शब्द';
+  }
 }

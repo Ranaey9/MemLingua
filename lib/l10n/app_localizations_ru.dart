@@ -190,4 +190,36 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get quizComingSoon =>
       'Совсем скоро вы сможете протестировать\nизученные здесь слова!';
+
+  @override
+  String get myDecksTitle => 'Мои колоды слов';
+
+  @override
+  String get createNewDeckTitle => 'Создать новую колоду';
+
+  @override
+  String get deckNameLabel => 'Название колоды';
+
+  @override
+  String get deckNameHint => 'напр., Слова для путешествий';
+
+  @override
+  String get deckDescriptionLabel => 'Описание';
+
+  @override
+  String get deckDescriptionHint => 'Какие слова находятся в этой колоде?';
+
+  @override
+  String get defaultDeckDescription => 'Пользовательская колода слов.';
+
+  @override
+  String get saveDeckButton => 'Сохранить колоду';
+
+  @override
+  String get newDeckButton => 'Новая колода';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count слов';
+  }
 }

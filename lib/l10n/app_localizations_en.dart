@@ -187,4 +187,36 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get quizComingSoon =>
       'Soon you will be able to test\nthe words you\'ve learned here!';
+
+  @override
+  String get myDecksTitle => 'My Word Decks';
+
+  @override
+  String get createNewDeckTitle => 'Create New Deck';
+
+  @override
+  String get deckNameLabel => 'Deck Name';
+
+  @override
+  String get deckNameHint => 'e.g., Travel Words';
+
+  @override
+  String get deckDescriptionLabel => 'Description';
+
+  @override
+  String get deckDescriptionHint => 'What kind of words are in this deck?';
+
+  @override
+  String get defaultDeckDescription => 'Custom created word deck.';
+
+  @override
+  String get saveDeckButton => 'Save Deck';
+
+  @override
+  String get newDeckButton => 'New Deck';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count Words';
+  }
 }

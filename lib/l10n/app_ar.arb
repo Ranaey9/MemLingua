@@ -57,5 +57,22 @@
   "streakMotivation": "الدراسة المنتظمة تسرع مهارات اللغة 5 أضعاف!",
   "quizTitle": "حل اختبار",
   "quizSubtitle": "وحدة الاختبار قيد التجهيز...",
-  "quizComingSoon": "قريباً ستتمكن من اختبار\nالكلمات التي تعلمتها هنا!"
+  "quizComingSoon": "قريباً ستتمكن من اختبار\nالكلمات التي تعلمتها هنا!",
+  "myDecksTitle": "حزم الكلمات الخاصة بي",
+  "createNewDeckTitle": "إنشاء حزمة جديدة",
+  "deckNameLabel": "اسم الحزمة",
+  "deckNameHint": "مثال: كلمات السفر",
+  "deckDescriptionLabel": "الوصف",
+  "deckDescriptionHint": "ما نوع الكلمات الموجودة في هذه الحزمة؟",
+  "defaultDeckDescription": "حزمة كلمات مخصصة.",
+  "saveDeckButton": "حفظ الحزمة",
+  "newDeckButton": "حزمة جديدة",
+  "@wordCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordCountLabel": "{count} كلمة"
 }

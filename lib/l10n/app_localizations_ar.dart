@@ -187,4 +187,36 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get quizComingSoon =>
       'قريباً ستتمكن من اختبار\nالكلمات التي تعلمتها هنا!';
+
+  @override
+  String get myDecksTitle => 'حزم الكلمات الخاصة بي';
+
+  @override
+  String get createNewDeckTitle => 'إنشاء حزمة جديدة';
+
+  @override
+  String get deckNameLabel => 'اسم الحزمة';
+
+  @override
+  String get deckNameHint => 'مثال: كلمات السفر';
+
+  @override
+  String get deckDescriptionLabel => 'الوصف';
+
+  @override
+  String get deckDescriptionHint => 'ما نوع الكلمات الموجودة في هذه الحزمة؟';
+
+  @override
+  String get defaultDeckDescription => 'حزمة كلمات مخصصة.';
+
+  @override
+  String get saveDeckButton => 'حفظ الحزمة';
+
+  @override
+  String get newDeckButton => 'حزمة جديدة';
+
+  @override
+  String wordCountLabel(int count) {
+    return '$count كلمة';
+  }
 }
