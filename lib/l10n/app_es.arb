@@ -74,5 +74,10 @@
       }
     }
   },
-  "wordCountLabel": "{count} palabras"
+  "wordCountLabel": "{count} palabras",
+  "profileTitle": "Perfil y Estadísticas",
+  "streakStatsTitle": "Racha diaria",
+  "learnedWordsStatsTitle": "Palabras aprendidas",
+  "quizzesTakenStatsTitle": "Cuestionarios realizados",
+  "accuracyStatsTitle": "Tasa de acierto"
 }

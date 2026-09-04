@@ -222,4 +222,19 @@ class AppLocalizationsPt extends AppLocalizations {
   String wordCountLabel(int count) {
     return '$count palavras';
   }
+
+  @override
+  String get profileTitle => 'Perfil e Estatísticas';
+
+  @override
+  String get streakStatsTitle => 'Sequência diária';
+
+  @override
+  String get learnedWordsStatsTitle => 'Palavras aprendidas';
+
+  @override
+  String get quizzesTakenStatsTitle => 'Quizzes realizados';
+
+  @override
+  String get accuracyStatsTitle => 'Taxa de acerto';
 }

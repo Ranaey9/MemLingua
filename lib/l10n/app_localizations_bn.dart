@@ -220,4 +220,19 @@ class AppLocalizationsBn extends AppLocalizations {
   String wordCountLabel(int count) {
     return '$countটি শব্দ';
   }
+
+  @override
+  String get profileTitle => 'প্রফাইল এবং পরিসংখ্যান';
+
+  @override
+  String get streakStatsTitle => 'দৈনিক স্ট্রিক';
+
+  @override
+  String get learnedWordsStatsTitle => 'শেখা শব্দগুলি';
+
+  @override
+  String get quizzesTakenStatsTitle => 'সম্পন্ন কুইজ';
+
+  @override
+  String get accuracyStatsTitle => 'সঠিকতার হার';
 }

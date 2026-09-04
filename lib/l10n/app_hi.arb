@@ -74,5 +74,10 @@
       }
     }
   },
-  "wordCountLabel": "{count} शब्द"
+  "wordCountLabel": "{count} शब्द",
+  "profileTitle": "प्रोफ़ाइल और आँकड़े",
+  "streakStatsTitle": "दैनिक स्ट्रीक",
+  "learnedWordsStatsTitle": "सीखे गए शब्द",
+  "quizzesTakenStatsTitle": "दिए गए क्विज़",
+  "accuracyStatsTitle": "सटीकता दर"
 }

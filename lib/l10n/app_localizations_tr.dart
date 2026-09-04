@@ -219,4 +219,19 @@ class AppLocalizationsTr extends AppLocalizations {
   String wordCountLabel(int count) {
     return '$count Kelime';
   }
+
+  @override
+  String get profileTitle => 'Profil ve İstatistikler';
+
+  @override
+  String get streakStatsTitle => 'Günlük Seri';
+
+  @override
+  String get learnedWordsStatsTitle => 'Öğrenilen Kelime';
+
+  @override
+  String get quizzesTakenStatsTitle => 'Çözülen Test';
+
+  @override
+  String get accuracyStatsTitle => 'Doğruluk Oranı';
 }

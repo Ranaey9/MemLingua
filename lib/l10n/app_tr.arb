@@ -74,5 +74,10 @@
       }
     }
   },
-  "wordCountLabel": "{count} Kelime"
+  "wordCountLabel": "{count} Kelime",
+  "profileTitle": "Profil ve İstatistikler",
+  "streakStatsTitle": "Günlük Seri",
+  "learnedWordsStatsTitle": "Öğrenilen Kelime",
+  "quizzesTakenStatsTitle": "Çözülen Test",
+  "accuracyStatsTitle": "Doğruluk Oranı"
 }
