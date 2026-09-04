@@ -529,6 +529,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count} Words'**
   String wordCountLabel(int count);
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile & Statistics'**
+  String get profileTitle;
+
+  /// No description provided for @streakStatsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Streak'**
+  String get streakStatsTitle;
+
+  /// No description provided for @learnedWordsStatsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Learned Words'**
+  String get learnedWordsStatsTitle;
+
+  /// No description provided for @quizzesTakenStatsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Quizzes Taken'**
+  String get quizzesTakenStatsTitle;
+
+  /// No description provided for @accuracyStatsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Accuracy Rate'**
+  String get accuracyStatsTitle;
 }
 
 class _AppLocalizationsDelegate

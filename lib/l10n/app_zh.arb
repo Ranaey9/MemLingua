@@ -74,5 +74,10 @@
       }
     }
   },
-  "wordCountLabel": "{count} 个单词"
+  "wordCountLabel": "{count} 个单词",
+  "profileTitle": "个人资料与统计",
+  "streakStatsTitle": "每日连续",
+  "learnedWordsStatsTitle": "已学单词",
+  "quizzesTakenStatsTitle": "完成测验",
+  "accuracyStatsTitle": "正确率"
 }

@@ -78,5 +78,10 @@
       }
     }
   },
-  "wordCountLabel": "{count} Words"
+  "wordCountLabel": "{count} Words",
+  "profileTitle": "Profile & Statistics",
+  "streakStatsTitle": "Daily Streak",
+  "learnedWordsStatsTitle": "Learned Words",
+  "quizzesTakenStatsTitle": "Quizzes Taken",
+  "accuracyStatsTitle": "Accuracy Rate"
 }

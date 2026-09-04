@@ -222,4 +222,19 @@ class AppLocalizationsRu extends AppLocalizations {
   String wordCountLabel(int count) {
     return '$count слов';
   }
+
+  @override
+  String get profileTitle => 'Профиль и статистика';
+
+  @override
+  String get streakStatsTitle => 'Ежедневная серия';
+
+  @override
+  String get learnedWordsStatsTitle => 'Изученные слова';
+
+  @override
+  String get quizzesTakenStatsTitle => 'Пройденные тесты';
+
+  @override
+  String get accuracyStatsTitle => 'Точность';
 }

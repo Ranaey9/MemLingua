@@ -74,5 +74,10 @@
       }
     }
   },
-  "wordCountLabel": "{count}টি শব্দ"
+  "wordCountLabel": "{count}টি শব্দ",
+  "profileTitle": "প্রফাইল এবং পরিসংখ্যান",
+  "streakStatsTitle": "দৈনিক স্ট্রিক",
+  "learnedWordsStatsTitle": "শেখা শব্দগুলি",
+  "quizzesTakenStatsTitle": "সম্পন্ন কুইজ",
+  "accuracyStatsTitle": "সঠিকতার হার"
 }

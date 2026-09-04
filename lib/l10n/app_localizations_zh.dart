@@ -216,4 +216,19 @@ class AppLocalizationsZh extends AppLocalizations {
   String wordCountLabel(int count) {
     return '$count 个单词';
   }
+
+  @override
+  String get profileTitle => '个人资料与统计';
+
+  @override
+  String get streakStatsTitle => '每日连续';
+
+  @override
+  String get learnedWordsStatsTitle => '已学单词';
+
+  @override
+  String get quizzesTakenStatsTitle => '完成测验';
+
+  @override
+  String get accuracyStatsTitle => '正确率';
 }

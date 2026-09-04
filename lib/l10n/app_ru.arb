@@ -74,5 +74,10 @@
       }
     }
   },
-  "wordCountLabel": "{count} слов"
+  "wordCountLabel": "{count} слов",
+  "profileTitle": "Профиль и статистика",
+  "streakStatsTitle": "Ежедневная серия",
+  "learnedWordsStatsTitle": "Изученные слова",
+  "quizzesTakenStatsTitle": "Пройденные тесты",
+  "accuracyStatsTitle": "Точность"
 }

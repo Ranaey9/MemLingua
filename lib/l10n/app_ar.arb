@@ -74,5 +74,10 @@
       }
     }
   },
-  "wordCountLabel": "{count} كلمة"
+  "wordCountLabel": "{count} كلمة",
+  "profileTitle": "الملف الشخصي والإحصاءات",
+  "streakStatsTitle": "التتابع اليومي",
+  "learnedWordsStatsTitle": "الكلمات المتعلمة",
+  "quizzesTakenStatsTitle": "الاختبارات المجراة",
+  "accuracyStatsTitle": "معدل الدقة"
 }
