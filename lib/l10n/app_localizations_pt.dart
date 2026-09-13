@@ -237,4 +237,29 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'Taxa de acerto';
+
+  @override
+  String get settingsTitle => 'Configurações';
+
+  @override
+  String get preferencesSectionTitle => 'PREFERÊNCIAS';
+
+  @override
+  String get generalSectionTitle => 'GERAL';
+
+  @override
+  String get notificationsSettingTitle => 'Lembretes diários';
+
+  @override
+  String get notificationsSettingSubtitle =>
+      'Recebernotificações para manter sua sequência';
+
+  @override
+  String get darkModeSettingTitle => 'Modo escuro';
+
+  @override
+  String get darkModeSettingSubtitle => 'Ativaraparência escura';
+
+  @override
+  String get languageSettingTitle => 'Idioma do aplicativo';
 }

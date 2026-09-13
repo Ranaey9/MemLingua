@@ -235,4 +235,29 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'সঠিকতার হার';
+
+  @override
+  String get settingsTitle => 'সেটিংস';
+
+  @override
+  String get preferencesSectionTitle => 'পছন্দসমূহ';
+
+  @override
+  String get generalSectionTitle => 'সাধারণ';
+
+  @override
+  String get notificationsSettingTitle => 'দৈনিক অনুস্মারক';
+
+  @override
+  String get notificationsSettingSubtitle =>
+      'আপনার স্ট্রিক বজায় রাখতে বিজ্ঞপ্তি পান';
+
+  @override
+  String get darkModeSettingTitle => 'ডার্ক মোড';
+
+  @override
+  String get darkModeSettingSubtitle => 'ডার্ক থিম সক্রিয় করুন';
+
+  @override
+  String get languageSettingTitle => 'অ্যাপের ভাষা';
 }

@@ -79,5 +79,13 @@
   "streakStatsTitle": "দৈনিক স্ট্রিক",
   "learnedWordsStatsTitle": "শেখা শব্দগুলি",
   "quizzesTakenStatsTitle": "সম্পন্ন কুইজ",
-  "accuracyStatsTitle": "সঠিকতার হার"
+  "accuracyStatsTitle": "সঠিকতার হার",
+  "settingsTitle": "সেটিংস",
+  "preferencesSectionTitle": "পছন্দসমূহ",
+  "generalSectionTitle": "সাধারণ",
+  "notificationsSettingTitle": "দৈনিক অনুস্মারক",
+  "notificationsSettingSubtitle": "আপনার স্ট্রিক বজায় রাখতে বিজ্ঞপ্তি পান",
+  "darkModeSettingTitle": "ডার্ক মোড",
+  "darkModeSettingSubtitle": "ডার্ক থিম সক্রিয় করুন",
+  "languageSettingTitle": "অ্যাপের ভাষা"
 }

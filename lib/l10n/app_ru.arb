@@ -79,5 +79,13 @@
   "streakStatsTitle": "Ежедневная серия",
   "learnedWordsStatsTitle": "Изученные слова",
   "quizzesTakenStatsTitle": "Пройденные тесты",
-  "accuracyStatsTitle": "Точность"
+  "accuracyStatsTitle": "Точность",
+  "settingsTitle": "Настройки",
+  "preferencesSectionTitle": "ПРЕДПОЧТЕНИЯ",
+  "generalSectionTitle": "ОБЩЕЕ",
+  "notificationsSettingTitle": "Ежедневные напоминания",
+  "notificationsSettingSubtitle": "Уведомления для сохранения серии",
+  "darkModeSettingTitle": "Темная тема",
+  "darkModeSettingSubtitle": "Включить темный режим",
+  "languageSettingTitle": "Язык приложения"
 }

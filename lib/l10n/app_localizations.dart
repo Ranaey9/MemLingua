@@ -559,6 +559,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Accuracy Rate'**
   String get accuracyStatsTitle;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsTitle;
+
+  /// No description provided for @preferencesSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'PREFERENCES'**
+  String get preferencesSectionTitle;
+
+  /// No description provided for @generalSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'GENERAL'**
+  String get generalSectionTitle;
+
+  /// No description provided for @notificationsSettingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Reminders'**
+  String get notificationsSettingTitle;
+
+  /// No description provided for @notificationsSettingSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Get notified to keep your streak'**
+  String get notificationsSettingSubtitle;
+
+  /// No description provided for @darkModeSettingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark Mode'**
+  String get darkModeSettingTitle;
+
+  /// No description provided for @darkModeSettingSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Enable dark appearance'**
+  String get darkModeSettingSubtitle;
+
+  /// No description provided for @languageSettingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'App Language'**
+  String get languageSettingTitle;
 }
 
 class _AppLocalizationsDelegate

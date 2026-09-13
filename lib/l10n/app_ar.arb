@@ -79,5 +79,13 @@
   "streakStatsTitle": "التتابع اليومي",
   "learnedWordsStatsTitle": "الكلمات المتعلمة",
   "quizzesTakenStatsTitle": "الاختبارات المجراة",
-  "accuracyStatsTitle": "معدل الدقة"
+  "accuracyStatsTitle": "معدل الدقة",
+  "settingsTitle": "الإعدادات",
+  "preferencesSectionTitle": "التفضيلات",
+  "generalSectionTitle": "عام",
+  "notificationsSettingTitle": "التذكيرات اليومية",
+  "notificationsSettingSubtitle": "تلقي إشعارات للحفاظ على التتابع",
+  "darkModeSettingTitle": "الوضع الداكن",
+  "darkModeSettingSubtitle": "تفعيل المظهر الداكن",
+  "languageSettingTitle": "لغة التطبيق"
 }

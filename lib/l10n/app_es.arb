@@ -79,5 +79,13 @@
   "streakStatsTitle": "Racha diaria",
   "learnedWordsStatsTitle": "Palabras aprendidas",
   "quizzesTakenStatsTitle": "Cuestionarios realizados",
-  "accuracyStatsTitle": "Tasa de acierto"
+  "accuracyStatsTitle": "Tasa de acierto",
+  "settingsTitle": "Ajustes",
+  "preferencesSectionTitle": "PREFERENCIAS",
+  "generalSectionTitle": "GENERAL",
+  "notificationsSettingTitle": "Recordatorios diarios",
+  "notificationsSettingSubtitle": "Recibir avisos para mantener tu racha",
+  "darkModeSettingTitle": "Modo oscuro",
+  "darkModeSettingSubtitle": "Activar apariencia oscura",
+  "languageSettingTitle": "Idioma de la aplicación"
 }

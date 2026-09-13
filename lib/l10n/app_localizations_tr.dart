@@ -234,4 +234,29 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'Doğruluk Oranı';
+
+  @override
+  String get settingsTitle => 'Ayarlar';
+
+  @override
+  String get preferencesSectionTitle => 'TERCİHLER';
+
+  @override
+  String get generalSectionTitle => 'GENEL';
+
+  @override
+  String get notificationsSettingTitle => 'Günlük Hatırlatıcılar';
+
+  @override
+  String get notificationsSettingSubtitle =>
+      'Serini kaybetmemen için bildirim al';
+
+  @override
+  String get darkModeSettingTitle => 'Koyu Tema';
+
+  @override
+  String get darkModeSettingSubtitle => 'Koyu arayüz görünümünü aktifleştir';
+
+  @override
+  String get languageSettingTitle => 'Uygulama Dili';
 }

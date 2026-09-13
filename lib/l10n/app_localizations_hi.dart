@@ -235,4 +235,29 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'सटीकता दर';
+
+  @override
+  String get settingsTitle => 'सेटिंग्स';
+
+  @override
+  String get preferencesSectionTitle => 'प्राथमिकताएं';
+
+  @override
+  String get generalSectionTitle => 'सामान्य';
+
+  @override
+  String get notificationsSettingTitle => 'दैनिक अनुस्मारक';
+
+  @override
+  String get notificationsSettingSubtitle =>
+      'अपनी स्ट्रीक बनाए रखने के लिए सूचनाएं प्राप्त करें';
+
+  @override
+  String get darkModeSettingTitle => 'डार्क मोड';
+
+  @override
+  String get darkModeSettingSubtitle => 'डार्क थीम सक्षम करें';
+
+  @override
+  String get languageSettingTitle => 'ऐप की भाषा';
 }

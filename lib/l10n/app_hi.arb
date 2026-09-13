@@ -79,5 +79,13 @@
   "streakStatsTitle": "दैनिक स्ट्रीक",
   "learnedWordsStatsTitle": "सीखे गए शब्द",
   "quizzesTakenStatsTitle": "दिए गए क्विज़",
-  "accuracyStatsTitle": "सटीकता दर"
+  "accuracyStatsTitle": "सटीकता दर",
+  "settingsTitle": "सेटिंग्स",
+  "preferencesSectionTitle": "प्राथमिकताएं",
+  "generalSectionTitle": "सामान्य",
+  "notificationsSettingTitle": "दैनिक अनुस्मारक",
+  "notificationsSettingSubtitle": "अपनी स्ट्रीक बनाए रखने के लिए सूचनाएं प्राप्त करें",
+  "darkModeSettingTitle": "डार्क मोड",
+  "darkModeSettingSubtitle": "डार्क थीम सक्षम करें",
+  "languageSettingTitle": "ऐप की भाषा"
 }

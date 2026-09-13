@@ -79,5 +79,13 @@
   "streakStatsTitle": "Série quotidienne",
   "learnedWordsStatsTitle": "Mots appris",
   "quizzesTakenStatsTitle": "Quiz réalisés",
-  "accuracyStatsTitle": "Taux de réussite"
+  "accuracyStatsTitle": "Taux de réussite",
+  "settingsTitle": "Paramètres",
+  "preferencesSectionTitle": "PRÉFÉRENCES",
+  "generalSectionTitle": "GÉNÉRAL",
+  "notificationsSettingTitle": "Rappels quotidiens",
+  "notificationsSettingSubtitle": "Recevoir des notifications pour garder votre série",
+  "darkModeSettingTitle": "Mode sombre",
+  "darkModeSettingSubtitle": "Activer l'apparence sombre",
+  "languageSettingTitle": "Langue de l'application"
 }

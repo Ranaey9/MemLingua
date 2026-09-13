@@ -237,4 +237,28 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'Точность';
+
+  @override
+  String get settingsTitle => 'Настройки';
+
+  @override
+  String get preferencesSectionTitle => 'ПРЕДПОЧТЕНИЯ';
+
+  @override
+  String get generalSectionTitle => 'ОБЩЕЕ';
+
+  @override
+  String get notificationsSettingTitle => 'Ежедневные напоминания';
+
+  @override
+  String get notificationsSettingSubtitle => 'Уведомления для сохранения серии';
+
+  @override
+  String get darkModeSettingTitle => 'Темная тема';
+
+  @override
+  String get darkModeSettingSubtitle => 'Включить темный режим';
+
+  @override
+  String get languageSettingTitle => 'Язык приложения';
 }

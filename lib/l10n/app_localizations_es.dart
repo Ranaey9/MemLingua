@@ -239,4 +239,29 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'Tasa de acierto';
+
+  @override
+  String get settingsTitle => 'Ajustes';
+
+  @override
+  String get preferencesSectionTitle => 'PREFERENCIAS';
+
+  @override
+  String get generalSectionTitle => 'GENERAL';
+
+  @override
+  String get notificationsSettingTitle => 'Recordatorios diarios';
+
+  @override
+  String get notificationsSettingSubtitle =>
+      'Recibir avisos para mantener tu racha';
+
+  @override
+  String get darkModeSettingTitle => 'Modo oscuro';
+
+  @override
+  String get darkModeSettingSubtitle => 'Activar apariencia oscura';
+
+  @override
+  String get languageSettingTitle => 'Idioma de la aplicación';
 }

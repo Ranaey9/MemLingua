@@ -239,4 +239,29 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'Genauigkeitsrate';
+
+  @override
+  String get settingsTitle => 'Einstellungen';
+
+  @override
+  String get preferencesSectionTitle => 'PRÄFERENZEN';
+
+  @override
+  String get generalSectionTitle => 'ALLGEMEIN';
+
+  @override
+  String get notificationsSettingTitle => 'Tägliche Erinnerungen';
+
+  @override
+  String get notificationsSettingSubtitle =>
+      'Erinnerungen erhalten, um die Serie zu halten';
+
+  @override
+  String get darkModeSettingTitle => 'Dunkelmodus';
+
+  @override
+  String get darkModeSettingSubtitle => 'Dunkles Design aktivieren';
+
+  @override
+  String get languageSettingTitle => 'App-Sprache';
 }

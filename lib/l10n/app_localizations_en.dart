@@ -234,4 +234,28 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'Accuracy Rate';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get preferencesSectionTitle => 'PREFERENCES';
+
+  @override
+  String get generalSectionTitle => 'GENERAL';
+
+  @override
+  String get notificationsSettingTitle => 'Daily Reminders';
+
+  @override
+  String get notificationsSettingSubtitle => 'Get notified to keep your streak';
+
+  @override
+  String get darkModeSettingTitle => 'Dark Mode';
+
+  @override
+  String get darkModeSettingSubtitle => 'Enable dark appearance';
+
+  @override
+  String get languageSettingTitle => 'App Language';
 }

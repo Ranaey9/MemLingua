@@ -240,4 +240,29 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'Taux de réussite';
+
+  @override
+  String get settingsTitle => 'Paramètres';
+
+  @override
+  String get preferencesSectionTitle => 'PRÉFÉRENCES';
+
+  @override
+  String get generalSectionTitle => 'GÉNÉRAL';
+
+  @override
+  String get notificationsSettingTitle => 'Rappels quotidiens';
+
+  @override
+  String get notificationsSettingSubtitle =>
+      'Recevoir des notifications pour garder votre série';
+
+  @override
+  String get darkModeSettingTitle => 'Mode sombre';
+
+  @override
+  String get darkModeSettingSubtitle => 'Activer l\'apparence sombre';
+
+  @override
+  String get languageSettingTitle => 'Langue de l\'application';
 }
