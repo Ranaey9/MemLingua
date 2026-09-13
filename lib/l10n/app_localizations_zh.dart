@@ -231,4 +231,28 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => '正确率';
+
+  @override
+  String get settingsTitle => '设置';
+
+  @override
+  String get preferencesSectionTitle => '偏好设置';
+
+  @override
+  String get generalSectionTitle => '通用';
+
+  @override
+  String get notificationsSettingTitle => '每日提醒';
+
+  @override
+  String get notificationsSettingSubtitle => '接收通知以保持连续记录';
+
+  @override
+  String get darkModeSettingTitle => '深色模式';
+
+  @override
+  String get darkModeSettingSubtitle => '启用深色外观';
+
+  @override
+  String get languageSettingTitle => '应用语言';
 }

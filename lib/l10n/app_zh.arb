@@ -79,5 +79,13 @@
   "streakStatsTitle": "每日连续",
   "learnedWordsStatsTitle": "已学单词",
   "quizzesTakenStatsTitle": "完成测验",
-  "accuracyStatsTitle": "正确率"
+  "accuracyStatsTitle": "正确率",
+  "settingsTitle": "设置",
+  "preferencesSectionTitle": "偏好设置",
+  "generalSectionTitle": "通用",
+  "notificationsSettingTitle": "每日提醒",
+  "notificationsSettingSubtitle": "接收通知以保持连续记录",
+  "darkModeSettingTitle": "深色模式",
+  "darkModeSettingSubtitle": "启用深色外观",
+  "languageSettingTitle": "应用语言"
 }

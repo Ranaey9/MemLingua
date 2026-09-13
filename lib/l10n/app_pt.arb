@@ -79,5 +79,13 @@
   "streakStatsTitle": "Sequência diária",
   "learnedWordsStatsTitle": "Palavras aprendidas",
   "quizzesTakenStatsTitle": "Quizzes realizados",
-  "accuracyStatsTitle": "Taxa de acerto"
+  "accuracyStatsTitle": "Taxa de acerto",
+  "settingsTitle": "Configurações",
+  "preferencesSectionTitle": "PREFERÊNCIAS",
+  "generalSectionTitle": "GERAL",
+  "notificationsSettingTitle": "Lembretes diários",
+  "notificationsSettingSubtitle": "Recebernotificações para manter sua sequência",
+  "darkModeSettingTitle": "Modo escuro",
+  "darkModeSettingSubtitle": "Ativaraparência escura",
+  "languageSettingTitle": "Idioma do aplicativo"
 }

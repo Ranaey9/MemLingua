@@ -234,4 +234,28 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accuracyStatsTitle => 'معدل الدقة';
+
+  @override
+  String get settingsTitle => 'الإعدادات';
+
+  @override
+  String get preferencesSectionTitle => 'التفضيلات';
+
+  @override
+  String get generalSectionTitle => 'عام';
+
+  @override
+  String get notificationsSettingTitle => 'التذكيرات اليومية';
+
+  @override
+  String get notificationsSettingSubtitle => 'تلقي إشعارات للحفاظ على التتابع';
+
+  @override
+  String get darkModeSettingTitle => 'الوضع الداكن';
+
+  @override
+  String get darkModeSettingSubtitle => 'تفعيل المظهر الداكن';
+
+  @override
+  String get languageSettingTitle => 'لغة التطبيق';
 }

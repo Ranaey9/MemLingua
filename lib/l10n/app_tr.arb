@@ -79,5 +79,13 @@
   "streakStatsTitle": "Günlük Seri",
   "learnedWordsStatsTitle": "Öğrenilen Kelime",
   "quizzesTakenStatsTitle": "Çözülen Test",
-  "accuracyStatsTitle": "Doğruluk Oranı"
+  "accuracyStatsTitle": "Doğruluk Oranı",
+  "settingsTitle": "Ayarlar",
+  "preferencesSectionTitle": "TERCİHLER",
+  "generalSectionTitle": "GENEL",
+  "notificationsSettingTitle": "Günlük Hatırlatıcılar",
+  "notificationsSettingSubtitle": "Serini kaybetmemen için bildirim al",
+  "darkModeSettingTitle": "Koyu Tema",
+  "darkModeSettingSubtitle": "Koyu arayüz görünümünü aktifleştir",
+  "languageSettingTitle": "Uygulama Dili"
 }

@@ -83,5 +83,13 @@
   "streakStatsTitle": "Daily Streak",
   "learnedWordsStatsTitle": "Learned Words",
   "quizzesTakenStatsTitle": "Quizzes Taken",
-  "accuracyStatsTitle": "Accuracy Rate"
+  "accuracyStatsTitle": "Accuracy Rate",
+  "settingsTitle": "Settings",
+  "preferencesSectionTitle": "PREFERENCES",
+  "generalSectionTitle": "GENERAL",
+  "notificationsSettingTitle": "Daily Reminders",
+  "notificationsSettingSubtitle": "Get notified to keep your streak",
+  "darkModeSettingTitle": "Dark Mode",
+  "darkModeSettingSubtitle": "Enable dark appearance",
+  "languageSettingTitle": "App Language"
 }

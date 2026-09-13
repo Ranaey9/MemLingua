@@ -80,5 +80,13 @@
   "streakStatsTitle": "Tägliche Serie",
   "learnedWordsStatsTitle": "Gelernte Wörter",
   "quizzesTakenStatsTitle": "Absolvierte Quiz",
-  "accuracyStatsTitle": "Genauigkeitsrate"
+  "accuracyStatsTitle": "Genauigkeitsrate",
+  "settingsTitle": "Einstellungen",
+  "preferencesSectionTitle": "PRÄFERENZEN",
+  "generalSectionTitle": "ALLGEMEIN",
+  "notificationsSettingTitle": "Tägliche Erinnerungen",
+  "notificationsSettingSubtitle": "Erinnerungen erhalten, um die Serie zu halten",
+  "darkModeSettingTitle": "Dunkelmodus",
+  "darkModeSettingSubtitle": "Dunkles Design aktivieren",
+  "languageSettingTitle": "App-Sprache"
 }
