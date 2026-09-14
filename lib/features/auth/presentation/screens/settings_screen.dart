@@ -1,22 +1,90 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:mem_lingua/l10n/app_localizations.dart';
+import 'package:mem_lingua/main.dart';
 
-class SettingsScreen extends StatefulWidget {
+class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
 
   @override
-  State<SettingsScreen> createState() => _SettingsScreenState();
+  ConsumerState<SettingsScreen> createState() => _SettingsScreenState();
 }
 
-class _SettingsScreenState extends State<SettingsScreen> {
+class _SettingsScreenState extends ConsumerState<SettingsScreen> {
   bool _notificationsEnabled = true;
   bool _darkModeEnabled = false;
+
+  final Map<String, String> _supportedLanguages = {
+    'tr': 'Türkçe',
+    'en': 'English',
+    'ar': 'العربية',
+    'de': 'Deutsch',
+    'ru': 'Русский',
+    'fr': 'Français',
+    'es': 'Español',
+    'pt': 'Português',
+    'hi': 'हिन्दी',
+    'bn': 'বাংলা',
+    'zh': '中文',
+  };
+
+  void _showLanguageBottomSheet(AppLocalizations l10n, Locale currentLocale) {
+    showModalBottomSheet(
+      context: context,
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+      ),
+      backgroundColor: Colors.white,
+      builder: (context) => Padding(
+        padding: const EdgeInsets.all(24.0),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              l10n.languageSettingTitle,
+              style: GoogleFonts.poppins(
+                fontSize: 18,
+                fontWeight: FontWeight.bold,
+                color: Colors.black87,
+              ),
+            ),
+            const SizedBox(height: 16),
+            SizedBox(
+              height: 300,
+              child: ListView(
+                children: _supportedLanguages.entries.map((entry) {
+                  final isSelected = currentLocale.languageCode == entry.key;
+                  return ListTile(
+                    title: Text(entry.value, style: GoogleFonts.poppins()),
+                    trailing: isSelected
+                        ? const Icon(
+                            Icons.check_rounded,
+                            color: Color(0xFF6C5CE7),
+                          )
+                        : null,
+                    onTap: () {
+                      ref.read(localeProvider.notifier).changeLocale(entry.key);
+                      Navigator.pop(context);
+                    },
+                  );
+                }).toList(),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
     final primaryColor = const Color(0xFF6C5CE7);
     final l10n = AppLocalizations.of(context)!;
+    final currentLocale = ref.watch(localeProvider);
+    final currentLangName =
+        _supportedLanguages[currentLocale.languageCode] ?? 'English';
 
     return Scaffold(
       backgroundColor: const Color(0xFFF8F9FA),
@@ -114,7 +182,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       Text(
-                        'English',
+                        currentLangName,
                         style: GoogleFonts.poppins(
                           fontSize: 12,
                           color: Colors.grey,
@@ -128,9 +196,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ],
                   ),
-                  onTap: () {
-                    // Dil seçimi modal/sayfa yönlendirmesi buraya eklenebilir
-                  },
+                  onTap: () => _showLanguageBottomSheet(l10n, currentLocale),
                 ),
               ],
             ),
