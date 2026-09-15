@@ -83,7 +83,7 @@ class _DeckListScreenState extends ConsumerState<DeckListScreen> {
                         context,
                         MaterialPageRoute(
                           builder: (context) =>
-                              DeckDetailScreen(deckName: _decks[index]),
+                              DeckDetailScreen(deckName: _decks[index], deckTitle: '',),
                         ),
                       );
                     },
