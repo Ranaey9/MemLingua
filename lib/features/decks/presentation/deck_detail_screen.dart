@@ -24,7 +24,7 @@ class WordItem {
 class DeckDetailScreen extends ConsumerStatefulWidget {
   final String deckTitle;
 
-  const DeckDetailScreen({super.key, required this.deckTitle});
+  const DeckDetailScreen({super.key, required this.deckTitle, required String deckName});
 
   @override
   ConsumerState<DeckDetailScreen> createState() => _DeckDetailScreenState();
