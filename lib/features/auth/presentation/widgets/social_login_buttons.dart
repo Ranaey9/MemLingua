@@ -3,7 +3,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../../data/auth_service.dart';
-import '../../../onboarding/language_screen.dart';
+import '../screens/home_screen.dart';
 import '../../../../l10n/app_localizations.dart';
 
 class SocialLoginButtons extends StatefulWidget {
@@ -25,7 +25,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
       if (result != null && mounted) {
         Navigator.pushAndRemoveUntil(
           context,
-          MaterialPageRoute(builder: (context) => const WelcomeLanguageScreen()),
+          MaterialPageRoute(builder: (context) => const HomeScreen()),
           (route) => false,
         );
         return;
@@ -62,7 +62,7 @@ class _SocialLoginButtonsState extends State<SocialLoginButtons> {
       if (mounted) {
         Navigator.pushAndRemoveUntil(
           context,
-          MaterialPageRoute(builder: (context) => const WelcomeLanguageScreen()),
+          MaterialPageRoute(builder: (context) => const HomeScreen()),
           (route) => false,
         );
         return;

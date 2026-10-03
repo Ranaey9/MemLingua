@@ -1,10 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:mem_lingua/core/constants/app_colors.dart';
 import 'package:mem_lingua/features/auth/data/auth_service.dart';
-import 'package:mem_lingua/features/auth/presentation/screens/flashcard_screen.dart'; // Flashcard ekranı importu eklendi
+import 'package:mem_lingua/features/auth/presentation/screens/flashcard_screen.dart';
 import 'package:mem_lingua/features/auth/presentation/screens/login_screen.dart';
-import 'package:mem_lingua/features/decks/presentation/deck_list_screen.dart';
+import 'package:mem_lingua/features/auth/presentation/screens/profile_screen.dart';
+import 'package:mem_lingua/features/auth/presentation/screens/settings_screen.dart';
+import 'package:mem_lingua/features/decks/data/deck_providers.dart';
+import 'package:mem_lingua/features/decks/presentation/add_deck_screen.dart';
 import 'package:mem_lingua/l10n/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:mem_lingua/features/study/presentation/screens/quiz_screen.dart';
@@ -12,7 +16,6 @@ import 'package:mem_lingua/features/study/presentation/screens/quiz_screen.dart'
 /// ===========================================================================
 /// ANA SAYFA KABUĞU (HOME SCREEN CONTAINER & BOTTOM NAVIGATION BAR)
 /// ===========================================================================
-/// Uygulamanın iskeletini oluşturur; alt menüyle sekmeler arası geçişi sağlar.
 class HomeScreen extends ConsumerStatefulWidget {
   const HomeScreen({super.key});
 
@@ -26,42 +29,62 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     final List<Widget> screens = [
-      const HomeContentTab(), // 0. İndeks: Dashboard ve döngüsel streak kartı
-      const DeckListScreen(), // 1. İndeks: Klasörler / Desteler
-      const SettingsTabPlaceholder(), // 2. İndeks: Ayarlar sekmesi
+      const HomeContentTab(),
+      const DeckManagementScreen(),
+      const SettingsScreen(),
     ];
 
     final l10n = AppLocalizations.of(context)!;
 
     return Scaffold(
-      backgroundColor: const Color(0xFFFAFAFC),
+      backgroundColor: AppColors.surfaceVariant,
       body: screens[currentIndex],
-      bottomNavigationBar: BottomNavigationBar(
-        currentIndex: currentIndex,
-        onTap: (index) {
-          setState(() {
-            currentIndex = index;
-          });
-        },
-        selectedItemColor: const Color(0xFF6C5CE7),
-        unselectedItemColor: Colors.grey[400],
-        backgroundColor: Colors.white,
-        elevation: 10,
-        type: BottomNavigationBarType.fixed,
-        items: [
-          BottomNavigationBarItem(
-            icon: const Icon(Icons.home_rounded),
-            label: l10n.homeMenu,
+      bottomNavigationBar: Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          boxShadow: [
+            BoxShadow(
+              color: Colors.black.withValues(alpha: 0.04),
+              blurRadius: 20,
+              offset: const Offset(0, -4),
+            ),
+          ],
+        ),
+        child: BottomNavigationBar(
+          currentIndex: currentIndex,
+          onTap: (index) {
+            setState(() {
+              currentIndex = index;
+            });
+          },
+          selectedItemColor: AppColors.primary,
+          unselectedItemColor: Colors.grey[400],
+          backgroundColor: Colors.transparent,
+          elevation: 0,
+          type: BottomNavigationBarType.fixed,
+          selectedLabelStyle: GoogleFonts.poppins(
+            fontSize: 11,
+            fontWeight: FontWeight.w600,
           ),
-          BottomNavigationBarItem(
-            icon: const Icon(Icons.folder_rounded),
-            label: l10n.decksMenu,
+          unselectedLabelStyle: GoogleFonts.poppins(
+            fontSize: 11,
+            fontWeight: FontWeight.w500,
           ),
-          BottomNavigationBarItem(
-            icon: const Icon(Icons.settings_rounded),
-            label: l10n.settingsMenu,
-          ),
-        ],
+          items: [
+            BottomNavigationBarItem(
+              icon: const Icon(Icons.home_rounded),
+              label: l10n.homeMenu,
+            ),
+            BottomNavigationBarItem(
+              icon: const Icon(Icons.folder_rounded),
+              label: l10n.decksMenu,
+            ),
+            BottomNavigationBarItem(
+              icon: const Icon(Icons.settings_rounded),
+              label: l10n.settingsMenu,
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -86,9 +109,7 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
     _calculateStreak();
   }
 
-  /// -------------------------------------------------------------------------
-  /// SAAT 00:00 / TARİH BAZLI OTOMATİK STREAK & SIFIRLAMA ALGORİTMASI
-  /// -------------------------------------------------------------------------
+  /// Streak hesaplama algoritması
   Future<void> _calculateStreak() async {
     final prefs = await SharedPreferences.getInstance();
     final String? lastLoginDateStr = prefs.getString('last_login_date');
@@ -130,61 +151,98 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
 
   @override
   Widget build(BuildContext context) {
-    final primaryColor = const Color(0xFF6C5CE7);
     final authService = AuthService();
     final l10n = AppLocalizations.of(context)!;
+    final userName = authService.currentUser?.displayName ?? 'Kullanıcı';
+    final statsAsync = ref.watch(userStatsProvider);
 
     int currentStepInWeek = ((_streakDays - 1) % 7) + 1;
 
     return Scaffold(
-      backgroundColor: const Color(0xFFFAFAFC),
+      backgroundColor: AppColors.surfaceVariant,
       appBar: AppBar(
         backgroundColor: Colors.white,
         elevation: 0,
-        title: Text(
-          l10n.appName,
-          style: GoogleFonts.poppins(
-            fontSize: 18,
-            fontWeight: FontWeight.w600,
-            color: Colors.black87,
-          ),
+        title: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              l10n.appName,
+              style: GoogleFonts.poppins(
+                fontSize: 18,
+                fontWeight: FontWeight.w700,
+                color: AppColors.primary,
+              ),
+            ),
+          ],
         ),
         actions: [
+          // Profil butonu
           IconButton(
-            icon: Icon(Icons.logout_rounded, color: Colors.grey[600], size: 22),
+            icon: CircleAvatar(
+              radius: 16,
+              backgroundColor: AppColors.primary.withValues(alpha: 0.1),
+              child: Text(
+                userName.isNotEmpty ? userName[0].toUpperCase() : 'U',
+                style: GoogleFonts.poppins(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                  color: AppColors.primary,
+                ),
+              ),
+            ),
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const ProfileScreen()),
+              );
+            },
+          ),
+          // Çıkış butonu
+          IconButton(
+            icon: Icon(Icons.logout_rounded, color: Colors.grey[500], size: 22),
             onPressed: () async {
               await authService.signOut();
               if (context.mounted) {
-                Navigator.pushReplacement(
+                Navigator.pushAndRemoveUntil(
                   context,
-                  MaterialPageRoute(builder: (context) => const LoginScreen()),
+                  MaterialPageRoute(
+                    builder: (context) => const LoginScreen(),
+                  ),
+                  (route) => false,
                 );
               }
             },
           ),
-          const SizedBox(width: 8),
+          const SizedBox(width: 4),
         ],
       ),
       body: SingleChildScrollView(
-        padding: const EdgeInsets.all(24.0),
+        padding: const EdgeInsets.all(20.0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             // ===============================================================
-            // DÖNGÜSEL HAFTALIK ÇEMBERLERLE STREAK KARTI (L10N UYUMLU)
+            // STREAK KARTI
             // ===============================================================
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                color: Colors.white,
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [
+                    AppColors.primary,
+                    AppColors.primary.withValues(alpha: 0.85),
+                  ],
+                ),
                 borderRadius: BorderRadius.circular(20),
-                border: Border.all(color: Colors.grey.shade100),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.02),
-                    blurRadius: 10,
-                    offset: const Offset(0, 4),
+                    color: AppColors.primary.withValues(alpha: 0.25),
+                    blurRadius: 20,
+                    offset: const Offset(0, 8),
                   ),
                 ],
               ),
@@ -193,81 +251,124 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
                 children: [
                   Row(
                     children: [
-                      const Text('🔥', style: TextStyle(fontSize: 22)),
-                      const SizedBox(width: 8),
-                      Text(
-                        '$_streakDays ${l10n.streakDayLabel}', // L10n dil desteği
-                        style: GoogleFonts.poppins(
-                          fontSize: 18,
-                          fontWeight: FontWeight.bold,
-                          color: Colors.black87,
+                      Container(
+                        padding: const EdgeInsets.all(10),
+                        decoration: BoxDecoration(
+                          color: Colors.white.withValues(alpha: 0.2),
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                        child: const Text('🔥', style: TextStyle(fontSize: 24)),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '$_streakDays ${l10n.streakDayLabel}',
+                              style: GoogleFonts.poppins(
+                                fontSize: 20,
+                                fontWeight: FontWeight.bold,
+                                color: Colors.white,
+                              ),
+                            ),
+                            Text(
+                              l10n.streakMotivation,
+                              style: GoogleFonts.poppins(
+                                fontSize: 11,
+                                color: Colors.white70,
+                              ),
+                            ),
+                          ],
                         ),
                       ),
                     ],
                   ),
-                  const SizedBox(height: 6),
-                  Text(
-                    l10n.streakMotivation, // L10n dil desteği
-                    style: GoogleFonts.poppins(
-                      fontSize: 12,
-                      color: Colors.grey[500],
-                    ),
-                  ),
                   const SizedBox(height: 20),
-
-                  // Döngüsel Haftalık İlerleme Çubuğu ve Çemberler
+                  // Haftalık çemberler
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                     children: [
-                      _buildStreakCircle(
-                        dayIndex: 1,
-                        currentStep: currentStepInWeek,
-                      ),
+                      _buildStreakCircle(dayIndex: 1, currentStep: currentStepInWeek),
                       _buildLine(isCompleted: currentStepInWeek > 1),
-                      _buildStreakCircle(
-                        dayIndex: 2,
-                        currentStep: currentStepInWeek,
-                      ),
+                      _buildStreakCircle(dayIndex: 2, currentStep: currentStepInWeek),
                       _buildLine(isCompleted: currentStepInWeek > 2),
-                      _buildStreakCircle(
-                        dayIndex: 3,
-                        currentStep: currentStepInWeek,
-                      ),
+                      _buildStreakCircle(dayIndex: 3, currentStep: currentStepInWeek),
                       _buildLine(isCompleted: currentStepInWeek > 3),
-                      _buildStreakCircle(
-                        dayIndex: 4,
-                        currentStep: currentStepInWeek,
-                      ),
+                      _buildStreakCircle(dayIndex: 4, currentStep: currentStepInWeek),
                       _buildLine(isCompleted: currentStepInWeek > 4),
-                      _buildStreakCircle(
-                        dayIndex: 5,
-                        currentStep: currentStepInWeek,
-                      ),
+                      _buildStreakCircle(dayIndex: 5, currentStep: currentStepInWeek),
                       _buildLine(isCompleted: currentStepInWeek > 5),
-                      _buildStreakCircle(
-                        dayIndex: 6,
-                        currentStep: currentStepInWeek,
-                      ),
+                      _buildStreakCircle(dayIndex: 6, currentStep: currentStepInWeek),
                       _buildLine(isCompleted: currentStepInWeek > 6),
                       _buildTrophyCircle(
-                        isCompleted:
-                            currentStepInWeek == 7 || _streakDays % 7 == 0,
+                        isCompleted: currentStepInWeek == 7 || _streakDays % 7 == 0,
                       ),
                     ],
                   ),
                 ],
               ),
             ),
+            const SizedBox(height: 20),
+
+            // ===============================================================
+            // İSTATİSTİK KARTLARI
+            // ===============================================================
+            statsAsync.when(
+              data: (stats) {
+                final totalCards = stats['total_cards'] as int? ?? 0;
+                final learnedCards = stats['learned_cards'] as int? ?? 0;
+                final quizzes = stats['total_quizzes_taken'] as int? ?? 0;
+
+                return Row(
+                  children: [
+                    Expanded(
+                      child: _buildMiniStatCard(
+                        icon: Icons.style_rounded,
+                        value: '$totalCards',
+                        label: l10n.learnedWordsTitle,
+                        color: AppColors.info,
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: _buildMiniStatCard(
+                        icon: Icons.check_circle_outline_rounded,
+                        value: '$learnedCards',
+                        label: l10n.streakTitle,
+                        color: AppColors.success,
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: _buildMiniStatCard(
+                        icon: Icons.quiz_outlined,
+                        value: '$quizzes',
+                        label: l10n.solveQuizTitle,
+                        color: AppColors.warning,
+                      ),
+                    ),
+                  ],
+                );
+              },
+              loading: () => const SizedBox(
+                height: 80,
+                child: Center(child: CircularProgressIndicator()),
+              ),
+              error: (_, __) => const SizedBox.shrink(),
+            ),
             const SizedBox(height: 24),
 
+            // ===============================================================
             // GÜNLÜK HEDEF KARTI
+            // ===============================================================
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(20),
-                border: Border.all(color: Colors.grey.shade100),
+                border: Border.all(color: AppColors.cardBorder),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -275,20 +376,27 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text(
-                        l10n.dailyGoalTitle,
-                        style: GoogleFonts.poppins(
-                          fontSize: 14,
-                          fontWeight: FontWeight.w600,
-                          color: Colors.black87,
-                        ),
+                      Row(
+                        children: [
+                          Icon(Icons.flag_rounded,
+                              color: AppColors.primary, size: 20),
+                          const SizedBox(width: 8),
+                          Text(
+                            l10n.dailyGoalTitle,
+                            style: GoogleFonts.poppins(
+                              fontSize: 14,
+                              fontWeight: FontWeight.w600,
+                              color: AppColors.textPrimary,
+                            ),
+                          ),
+                        ],
                       ),
                       Text(
-                        '',
+                        '0 / 10',
                         style: GoogleFonts.poppins(
                           fontSize: 13,
                           fontWeight: FontWeight.w600,
-                          color: primaryColor,
+                          color: AppColors.primary,
                         ),
                       ),
                     ],
@@ -297,34 +405,38 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
                   ClipRRect(
                     borderRadius: BorderRadius.circular(8),
                     child: LinearProgressIndicator(
-                      value: 0.4,
+                      value: 0.0,
                       backgroundColor: Colors.grey.shade100,
-                      valueColor: AlwaysStoppedAnimation<Color>(primaryColor),
+                      valueColor: const AlwaysStoppedAnimation<Color>(
+                          AppColors.primary),
                       minHeight: 6,
                     ),
                   ),
                 ],
               ),
             ),
-            const SizedBox(height: 28),
+            const SizedBox(height: 24),
 
+            // ===============================================================
             // ÇALIŞMA ALANI BAŞLIĞI
+            // ===============================================================
             Text(
               l10n.workspaceTitle,
               style: GoogleFonts.poppins(
                 fontSize: 16,
                 fontWeight: FontWeight.w600,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
-            const SizedBox(height: 16),
+            const SizedBox(height: 12),
 
-            // AKSİYON KARTLARI (Flashcard Ekranına Yönlendirme Entegre Edildi)
+            // Flashcard kartları çalış
             _buildActionTile(
               context: context,
               title: l10n.myDeckListTitle,
               subtitle: l10n.myDeckSubtitle,
               icon: Icons.style_outlined,
+              color: AppColors.primary,
               onTap: () {
                 Navigator.push(
                   context,
@@ -335,13 +447,15 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
               },
             ),
             const SizedBox(height: 12),
+
+            // Quiz çöz
             _buildActionTile(
               context: context,
               title: l10n.solveQuizTitle,
               subtitle: l10n.solveQuizSubtitle,
               icon: Icons.quiz_outlined,
+              color: AppColors.warning,
               onTap: () {
-                // Tıklandığında doğrudan Quiz ekranına yönlendir
                 Navigator.push(
                   context,
                   MaterialPageRoute(builder: (context) => const QuizScreen()),
@@ -354,19 +468,61 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
     );
   }
 
+  Widget _buildMiniStatCard({
+    required IconData icon,
+    required String value,
+    required String label,
+    required Color color,
+  }) {
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: AppColors.cardBorder),
+      ),
+      child: Column(
+        children: [
+          Icon(icon, color: color, size: 22),
+          const SizedBox(height: 8),
+          Text(
+            value,
+            style: GoogleFonts.poppins(
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+              color: AppColors.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 2),
+          Text(
+            label,
+            style: GoogleFonts.poppins(
+              fontSize: 10,
+              color: AppColors.textSecondary,
+              fontWeight: FontWeight.w500,
+            ),
+            textAlign: TextAlign.center,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _buildStreakCircle({required int dayIndex, required int currentStep}) {
     bool isDone = dayIndex <= currentStep;
     return Container(
-      width: 30,
-      height: 30,
+      width: 28,
+      height: 28,
       decoration: BoxDecoration(
-        color: isDone ? const Color(0xFFFF9F43) : Colors.grey.shade200,
+        color: isDone ? Colors.white : Colors.white.withValues(alpha: 0.2),
         shape: BoxShape.circle,
       ),
       child: Icon(
         Icons.check,
         size: 14,
-        color: isDone ? Colors.white : Colors.transparent,
+        color: isDone ? AppColors.primary : Colors.transparent,
       ),
     );
   }
@@ -374,24 +530,24 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
   Widget _buildLine({required bool isCompleted}) {
     return Expanded(
       child: Container(
-        height: 3,
-        color: isCompleted ? const Color(0xFFFF9F43) : Colors.grey.shade200,
+        height: 2,
+        color: isCompleted ? Colors.white : Colors.white.withValues(alpha: 0.2),
       ),
     );
   }
 
   Widget _buildTrophyCircle({required bool isCompleted}) {
     return Container(
-      width: 30,
-      height: 30,
+      width: 28,
+      height: 28,
       decoration: BoxDecoration(
-        color: isCompleted ? const Color(0xFFFF9F43) : Colors.grey.shade200,
+        color: isCompleted ? Colors.white : Colors.white.withValues(alpha: 0.2),
         shape: BoxShape.circle,
       ),
       child: Icon(
         Icons.emoji_events,
         size: 14,
-        color: isCompleted ? Colors.white : Colors.grey[400],
+        color: isCompleted ? AppColors.streakActive : Colors.white54,
       ),
     );
   }
@@ -401,6 +557,7 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
     required String title,
     required String subtitle,
     required IconData icon,
+    required Color color,
     required VoidCallback onTap,
   }) {
     return InkWell(
@@ -411,17 +568,17 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
         decoration: BoxDecoration(
           color: Colors.white,
           borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: Colors.grey.shade100),
+          border: Border.all(color: AppColors.cardBorder),
         ),
         child: Row(
           children: [
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: const Color(0xFF6C5CE7).withOpacity(0.06),
+                color: color.withValues(alpha: 0.08),
                 borderRadius: BorderRadius.circular(12),
               ),
-              child: Icon(icon, color: const Color(0xFF6C5CE7), size: 24),
+              child: Icon(icon, color: color, size: 24),
             ),
             const SizedBox(width: 16),
             Expanded(
@@ -433,7 +590,7 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
                     style: GoogleFonts.poppins(
                       fontSize: 14,
                       fontWeight: FontWeight.w600,
-                      color: Colors.black87,
+                      color: AppColors.textPrimary,
                     ),
                   ),
                   const SizedBox(height: 2),
@@ -441,7 +598,7 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
                     subtitle,
                     style: GoogleFonts.poppins(
                       fontSize: 12,
-                      color: Colors.grey[400],
+                      color: AppColors.textHint,
                     ),
                   ),
                 ],
@@ -455,19 +612,6 @@ class _HomeContentTabState extends ConsumerState<HomeContentTab> {
           ],
         ),
       ),
-    );
-  }
-}
-
-class SettingsTabPlaceholder extends StatelessWidget {
-  const SettingsTabPlaceholder({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
-    return Scaffold(
-      appBar: AppBar(title: Text(l10n.settingsMenu)),
-      body: Center(child: Text(l10n.comingSoon)),
     );
   }
 }

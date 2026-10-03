@@ -260,4 +260,90 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get languageSettingTitle => 'অ্যাপের ভাষা';
+
+  @override
+  String get quizResultGreat => 'Great!';
+
+  @override
+  String get quizResultGoodTry => 'Good Try!';
+
+  @override
+  String quizResultScore(int score, int total, int percentage) {
+    return '$score / $total correct ($percentage%)';
+  }
+
+  @override
+  String get returnToHome => 'Return to Home';
+
+  @override
+  String get quizNotEnoughCards => 'At least 4 cards are required for the quiz';
+
+  @override
+  String get quizNotEnoughCardsDesc =>
+      'You can start taking quizzes by adding cards to your decks.';
+
+  @override
+  String get quizMeaningQuestion => 'What does this word mean?';
+
+  @override
+  String get quizNextQuestion => 'Next Question';
+
+  @override
+  String get quizComplete => 'Complete Quiz';
+
+  @override
+  String get deckDeleted => 'Deck successfully deleted';
+
+  @override
+  String get noCardsYet => 'No cards yet';
+
+  @override
+  String get noCardsYetDesc =>
+      'You haven\'t added any cards to this deck yet. You can add new cards from the section below.';
+
+  @override
+  String get frontSideLabel => 'Front Side (English)';
+
+  @override
+  String get frontSideHint => 'e.g., Apple';
+
+  @override
+  String get backSideLabel => 'Back Side (Turkish)';
+
+  @override
+  String get backSideHint => 'e.g., Elma';
+
+  @override
+  String get exampleSentenceLabel => 'Example Sentence (Optional)';
+
+  @override
+  String get addCardButton => 'Add Card';
+
+  @override
+  String get defaultUserName => 'User';
+
+  @override
+  String get studyCompletedTitle => 'Congratulations!';
+
+  @override
+  String get studyCompletedDesc =>
+      'You have studied all the cards in this deck for today.';
+
+  @override
+  String get returnToCards => 'Return to Cards';
+
+  @override
+  String get studyDontKnow => 'Don\'t Know';
+
+  @override
+  String get studyHard => 'Hard';
+
+  @override
+  String get studyGood => 'Good';
+
+  @override
+  String get studyEasy => 'Easy';
+
+  @override
+  String get studyExample => 'Example';
 }

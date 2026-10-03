@@ -1,20 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:mem_lingua/core/constants/app_colors.dart';
+import 'package:mem_lingua/core/services/tts_service.dart';
+import 'package:mem_lingua/features/decks/data/deck_providers.dart';
+import 'package:mem_lingua/features/decks/domain/flashcard_model.dart';
+import 'package:mem_lingua/features/study/utils/sm2_algorithm.dart';
+import 'package:mem_lingua/features/study/presentation/widgets/flip_card.dart';
+import 'package:mem_lingua/l10n/app_localizations.dart';
 
-// Örnek Kelime Modeli
-class WordCard {
-  final String english;
-  final String turkish;
-  final String example;
 
-  WordCard({
-    required this.english,
-    required this.turkish,
-    required this.example,
-  });
-}
-
+/// ===========================================================================
+/// FLASHCARD ÇALIŞMA EKRANI
+/// ===========================================================================
 class FlashcardScreen extends ConsumerStatefulWidget {
   const FlashcardScreen({super.key});
 
@@ -23,200 +21,190 @@ class FlashcardScreen extends ConsumerStatefulWidget {
 }
 
 class _FlashcardScreenState extends ConsumerState<FlashcardScreen> {
-  // Örnek kelime listesi
-  final List<WordCard> _words = [
-    WordCard(
-      english: 'Resilient',
-      turkish: 'Dayanıklı, dirençli',
-      example: 'She is a resilient person who never gives up.',
-    ),
-    WordCard(
-      english: 'Curiosity',
-      turkish: 'Merak',
-      example: 'Curiosity led her to explore new things.',
-    ),
-    WordCard(
-      english: 'Significant',
-      turkish: 'Önemli, anlamlı',
-      example: 'This is a significant milestone for our project.',
-    ),
-    WordCard(
-      english: 'Establish',
-      turkish: 'Kurmak, tesis etmek',
-      example: 'They decided to establish a new company.',
-    ),
-  ];
-
+  final TtsService _ttsService = TtsService();
+  List<Flashcard> _cards = [];
   int _currentIndex = 0;
-  bool _isFlipped = false;
+  bool _isLoading = true;
+  bool _sessionComplete = false;
+  int _knownCount = 0;
+  int _unknownCount = 0;
+  final GlobalKey<FlipCardState> _flipKey = GlobalKey<FlipCardState>();
 
-  void _nextCard() {
+  @override
+  void initState() {
+    super.initState();
+    _ttsService.initialize();
+    _loadDueCards();
+  }
+
+  Future<void> _loadDueCards() async {
+    final repo = ref.read(deckRepositoryProvider);
+    final dueCards = await repo.getAllDueCards();
+
+    if (mounted) {
+      setState(() {
+        _cards = dueCards;
+        _isLoading = false;
+        if (_cards.isEmpty) _sessionComplete = true;
+      });
+    }
+  }
+
+  void _handleAnswer(bool isKnown) async {
+    if (_cards.isEmpty) return;
+
+    final currentCard = _cards[_currentIndex];
+    final quality = SM2Algorithm.qualityFromKnown(isKnown);
+    final updatedCard = SM2Algorithm.calculate(currentCard, quality);
+
+    // Veritabanını güncelle
+    final repo = ref.read(deckRepositoryProvider);
+    await repo.updateCard(updatedCard);
+
     setState(() {
-      _isFlipped = false;
-      if (_currentIndex < _words.length - 1) {
-        _currentIndex++;
+      if (isKnown) {
+        _knownCount++;
       } else {
-        _currentIndex = 0; // Başa dön veya tebrikler ekranı göster
+        _unknownCount++;
+      }
+
+      if (_currentIndex < _cards.length - 1) {
+        _currentIndex++;
+        _flipKey.currentState?.reset();
+      } else {
+        _sessionComplete = true;
+        // Çalışma oturumunu kaydet
+        repo.recordStudySession(_cards.length);
+        ref.invalidate(userStatsProvider);
       }
     });
   }
 
   @override
   Widget build(BuildContext context) {
-    final primaryColor = const Color(0xFF6C5CE7);
-    final currentWord = _words[_currentIndex];
+    final l10n = AppLocalizations.of(context)!;
+
+    if (_isLoading) {
+      return Scaffold(
+        backgroundColor: AppColors.surfaceVariant,
+        appBar: AppBar(
+          backgroundColor: Colors.white,
+          title: Text(
+            l10n.myDeckListTitle,
+            style: GoogleFonts.poppins(
+              fontSize: 16,
+              fontWeight: FontWeight.w600,
+              color: AppColors.textPrimary,
+            ),
+          ),
+        ),
+        body: const Center(child: CircularProgressIndicator()),
+      );
+    }
+
+    if (_sessionComplete) {
+      return _buildCompletionScreen(l10n);
+    }
+
+    final currentCard = _cards[_currentIndex];
 
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F9FA),
+      backgroundColor: AppColors.surfaceVariant,
       appBar: AppBar(
         backgroundColor: Colors.white,
         elevation: 0,
         centerTitle: true,
         title: Text(
-          'Kelime Pratiği (${_currentIndex + 1}/${_words.length})',
+          '${_currentIndex + 1} / ${_cards.length}',
           style: GoogleFonts.poppins(
             fontSize: 16,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         iconTheme: const IconThemeData(color: Colors.black87),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.volume_up_rounded, color: AppColors.primary),
+            onPressed: () => _ttsService.speak(currentCard.frontText),
+          ),
+        ],
       ),
       body: Padding(
-        padding: const EdgeInsets.all(24.0),
+        padding: const EdgeInsets.all(20.0),
         child: Column(
           children: [
-            const SizedBox(height: 20),
             // İlerleme Çubuğu
             ClipRRect(
               borderRadius: BorderRadius.circular(10),
               child: LinearProgressIndicator(
-                value: (_currentIndex + 1) / _words.length,
+                value: (_currentIndex + 1) / _cards.length,
                 backgroundColor: Colors.grey.shade200,
-                valueColor: AlwaysStoppedAnimation<Color>(primaryColor),
-                minHeight: 8,
+                valueColor: const AlwaysStoppedAnimation<Color>(AppColors.primary),
+                minHeight: 6,
               ),
             ),
-            const SizedBox(height: 40),
-
-            // Kart Alanı (Flashcard)
-            Expanded(
-              child: GestureDetector(
-                onTap: () {
-                  setState(() {
-                    _isFlipped = !_isFlipped;
-                  });
-                },
-                child: AnimatedContainer(
-                  duration: const Duration(milliseconds: 300),
-                  width: double.infinity,
-                  padding: const EdgeInsets.all(32),
-                  decoration: BoxDecoration(
-                    color: _isFlipped ? primaryColor : Colors.white,
-                    borderRadius: BorderRadius.circular(24),
-                    boxShadow: [
-                      BoxShadow(
-                        color: Colors.black.withOpacity(0.05),
-                        blurRadius: 20,
-                        offset: const Offset(0, 10),
-                      ),
-                    ],
-                    border: Border.all(
-                      color: _isFlipped ? primaryColor : Colors.grey.shade200,
-                    ),
-                  ),
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Icon(
-                        _isFlipped
-                            ? Icons.lightbulb_rounded
-                            : Icons.style_rounded,
-                        size: 48,
-                        color: _isFlipped ? Colors.white70 : primaryColor,
-                      ),
-                      const SizedBox(height: 24),
-                      Text(
-                        _isFlipped ? currentWord.turkish : currentWord.english,
-                        textAlign: TextAlign.center,
-                        style: GoogleFonts.poppins(
-                          fontSize: 32,
-                          fontWeight: FontWeight.bold,
-                          color: _isFlipped ? Colors.white : Colors.black87,
-                        ),
-                      ),
-                      const SizedBox(height: 16),
-                      if (_isFlipped) ...[
-                        Text(
-                          'Örnek Cümle:',
-                          style: GoogleFonts.poppins(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w600,
-                            color: Colors.white70,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
-                        Text(
-                          currentWord.example,
-                          textAlign: TextAlign.center,
-                          style: GoogleFonts.poppins(
-                            fontSize: 14,
-                            fontStyle: FontStyle.italic,
-                            color: Colors.white,
-                          ),
-                        ),
-                      ] else ...[
-                        Text(
-                          'Anlamını görmek için karta dokun',
-                          style: GoogleFonts.poppins(
-                            fontSize: 13,
-                            color: Colors.grey[400],
-                          ),
-                        ),
-                      ],
-                    ],
-                  ),
+            const SizedBox(height: 8),
+            // Doğru/Yanlış sayacı
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                _buildCounter(
+                  icon: Icons.check_circle_rounded,
+                  count: _knownCount,
+                  color: AppColors.success,
                 ),
+                const SizedBox(width: 24),
+                _buildCounter(
+                  icon: Icons.cancel_rounded,
+                  count: _unknownCount,
+                  color: AppColors.error,
+                ),
+              ],
+            ),
+            const SizedBox(height: 24),
+
+            // Flip Card
+            Expanded(
+              child: FlipCard(
+                key: _flipKey,
+                frontText: currentCard.frontText,
+                backText: currentCard.backText,
+                exampleSentence: currentCard.exampleSentence,
               ),
             ),
-            const SizedBox(height: 40),
+            const SizedBox(height: 24),
 
             // Alt Butonlar (Biliyorum / Bilmiyorum)
             Row(
               children: [
                 Expanded(
-                  child: OutlinedButton(
-                    onPressed: _nextCard,
-                    style: OutlinedButton.styleFrom(
-                      padding: const EdgeInsets.symmetric(vertical: 16),
-                      side: BorderSide(color: Colors.red.shade300),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(16),
-                      ),
-                    ),
-                    child: Text(
-                      'Bilmiyorum',
+                  child: OutlinedButton.icon(
+                    onPressed: () => _handleAnswer(false),
+                    icon: Icon(Icons.close_rounded, color: AppColors.error),
+                    label: Text(
+                      l10n.studyDontKnow,
                       style: GoogleFonts.poppins(
                         fontSize: 15,
                         fontWeight: FontWeight.w600,
-                        color: Colors.red.shade400,
+                        color: AppColors.error,
+                      ),
+                    ),
+                    style: OutlinedButton.styleFrom(
+                      padding: const EdgeInsets.symmetric(vertical: 16),
+                      side: BorderSide(color: AppColors.error.withValues(alpha: 0.3)),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(16),
                       ),
                     ),
                   ),
                 ),
                 const SizedBox(width: 16),
                 Expanded(
-                  child: ElevatedButton(
-                    onPressed: _nextCard,
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: primaryColor,
-                      padding: const EdgeInsets.symmetric(vertical: 16),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(16),
-                      ),
-                      elevation: 0,
-                    ),
-                    child: Text(
+                  child: ElevatedButton.icon(
+                    onPressed: () => _handleAnswer(true),
+                    icon: const Icon(Icons.check_rounded, color: Colors.white),
+                    label: Text(
                       'Biliyorum',
                       style: GoogleFonts.poppins(
                         fontSize: 15,
@@ -224,14 +212,190 @@ class _FlashcardScreenState extends ConsumerState<FlashcardScreen> {
                         color: Colors.white,
                       ),
                     ),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: AppColors.success,
+                      padding: const EdgeInsets.symmetric(vertical: 16),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(16),
+                      ),
+                      elevation: 0,
+                    ),
                   ),
                 ),
               ],
             ),
-            const SizedBox(height: 20),
+            const SizedBox(height: 16),
           ],
         ),
       ),
+    );
+  }
+
+  Widget _buildCounter({
+    required IconData icon,
+    required int count,
+    required Color color,
+  }) {
+    return Row(
+      children: [
+        Icon(icon, size: 18, color: color),
+        const SizedBox(width: 4),
+        Text(
+          '$count',
+          style: GoogleFonts.poppins(
+            fontSize: 14,
+            fontWeight: FontWeight.w600,
+            color: color,
+          ),
+        ),
+      ],
+    );
+  }
+
+  Widget _buildCompletionScreen(AppLocalizations l10n) {
+    final total = _knownCount + _unknownCount;
+    final percentage = total > 0 ? (_knownCount / total * 100).round() : 0;
+
+    return Scaffold(
+      backgroundColor: AppColors.surfaceVariant,
+      appBar: AppBar(
+        backgroundColor: Colors.white,
+        elevation: 0,
+        title: Text(
+          l10n.myDeckListTitle,
+          style: GoogleFonts.poppins(
+            fontSize: 16,
+            fontWeight: FontWeight.w600,
+            color: AppColors.textPrimary,
+          ),
+        ),
+      ),
+      body: Center(
+        child: Padding(
+          padding: const EdgeInsets.all(40),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Container(
+                padding: const EdgeInsets.all(24),
+                decoration: BoxDecoration(
+                  color: AppColors.primary.withValues(alpha: 0.08),
+                  shape: BoxShape.circle,
+                ),
+                child: total > 0
+                    ? Text(
+                        '🎉',
+                        style: const TextStyle(fontSize: 56),
+                      )
+                    : Icon(
+                        Icons.inbox_rounded,
+                        size: 56,
+                        color: AppColors.primary.withValues(alpha: 0.5),
+                      ),
+              ),
+              const SizedBox(height: 24),
+              Text(
+                total > 0 ? l10n.studyCompletedTitle : 'Bugün çalışılacak kart yok',
+                style: GoogleFonts.poppins(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: AppColors.textPrimary,
+                ),
+              ),
+              const SizedBox(height: 8),
+              if (total > 0) ...[
+                Text(
+                  'Bu oturumda $total kart çalıştın',
+                  style: GoogleFonts.poppins(
+                    fontSize: 14,
+                    color: AppColors.textSecondary,
+                  ),
+                ),
+                const SizedBox(height: 24),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    _buildResultStat(
+                      label: 'Doğru',
+                      value: '$_knownCount',
+                      color: AppColors.success,
+                    ),
+                    const SizedBox(width: 32),
+                    _buildResultStat(
+                      label: 'Yanlış',
+                      value: '$_unknownCount',
+                      color: AppColors.error,
+                    ),
+                    const SizedBox(width: 32),
+                    _buildResultStat(
+                      label: 'Başarı',
+                      value: '%$percentage',
+                      color: AppColors.primary,
+                    ),
+                  ],
+                ),
+              ] else
+                Text(
+                  'Yeni kart ekleyerek çalışmaya başlayabilirsin!',
+                  textAlign: TextAlign.center,
+                  style: GoogleFonts.poppins(
+                    fontSize: 14,
+                    color: AppColors.textSecondary,
+                  ),
+                ),
+              const SizedBox(height: 40),
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () => Navigator.pop(context),
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: AppColors.primary,
+                    padding: const EdgeInsets.symmetric(vertical: 16),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(16),
+                    ),
+                    elevation: 0,
+                  ),
+                  child: Text(
+                    'Ana Sayfaya Dön',
+                    style: GoogleFonts.poppins(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
+                      color: Colors.white,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildResultStat({
+    required String label,
+    required String value,
+    required Color color,
+  }) {
+    return Column(
+      children: [
+        Text(
+          value,
+          style: GoogleFonts.poppins(
+            fontSize: 28,
+            fontWeight: FontWeight.bold,
+            color: color,
+          ),
+        ),
+        Text(
+          label,
+          style: GoogleFonts.poppins(
+            fontSize: 12,
+            color: AppColors.textSecondary,
+          ),
+        ),
+      ],
     );
   }
 }
