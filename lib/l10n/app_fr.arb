@@ -87,5 +87,45 @@
   "notificationsSettingSubtitle": "Recevoir des notifications pour garder votre série",
   "darkModeSettingTitle": "Mode sombre",
   "darkModeSettingSubtitle": "Activer l'apparence sombre",
-  "languageSettingTitle": "Langue de l'application"
+  "languageSettingTitle": "Langue de l'application",
+  "quizResultGreat": "Great!",
+  "quizResultGoodTry": "Good Try!",
+  "quizResultScore": "{score} / {total} correct ({percentage}%)",
+  "@quizResultScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percentage": {
+        "type": "int"
+      }
+    }
+  },
+  "returnToHome": "Return to Home",
+  "quizNotEnoughCards": "At least 4 cards are required for the quiz",
+  "quizNotEnoughCardsDesc": "You can start taking quizzes by adding cards to your decks.",
+  "quizMeaningQuestion": "What does this word mean?",
+  "quizNextQuestion": "Next Question",
+  "quizComplete": "Complete Quiz",
+  "deckDeleted": "Deck successfully deleted",
+  "noCardsYet": "No cards yet",
+  "noCardsYetDesc": "You haven't added any cards to this deck yet. You can add new cards from the section below.",
+  "frontSideLabel": "Front Side (English)",
+  "frontSideHint": "e.g., Apple",
+  "backSideLabel": "Back Side (Turkish)",
+  "backSideHint": "e.g., Elma",
+  "exampleSentenceLabel": "Example Sentence (Optional)",
+  "addCardButton": "Add Card",
+  "defaultUserName": "User",
+  "studyCompletedTitle": "Congratulations!",
+  "studyCompletedDesc": "You have studied all the cards in this deck for today.",
+  "returnToCards": "Return to Cards",
+  "studyDontKnow": "Don't Know",
+  "studyHard": "Hard",
+  "studyGood": "Good",
+  "studyEasy": "Easy",
+  "studyExample": "Example"
 }

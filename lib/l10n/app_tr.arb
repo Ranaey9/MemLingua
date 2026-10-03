@@ -87,5 +87,45 @@
   "notificationsSettingSubtitle": "Serini kaybetmemen için bildirim al",
   "darkModeSettingTitle": "Koyu Tema",
   "darkModeSettingSubtitle": "Koyu arayüz görünümünü aktifleştir",
-  "languageSettingTitle": "Uygulama Dili"
+  "languageSettingTitle": "Uygulama Dili",
+  "quizResultGreat": "Harika!",
+  "quizResultGoodTry": "İyi Deneme!",
+  "quizResultScore": "{score} / {total} doğru (%{percentage})",
+  "@quizResultScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percentage": {
+        "type": "int"
+      }
+    }
+  },
+  "returnToHome": "Ana Sayfaya Dön",
+  "quizNotEnoughCards": "Quiz için en az 4 kart gerekli",
+  "quizNotEnoughCardsDesc": "Destelerine kart ekleyerek quiz çözmeye başlayabilirsin.",
+  "quizMeaningQuestion": "Bu kelimenin anlamı nedir?",
+  "quizNextQuestion": "Sonraki Soru",
+  "quizComplete": "Testi Tamamla",
+  "deckDeleted": "Deste başarıyla silindi",
+  "noCardsYet": "Henüz kart yok",
+  "noCardsYetDesc": "Bu desteye henüz kart eklemedin. Alt kısımdaki bölümden yeni kartlar ekleyebilirsin.",
+  "frontSideLabel": "Ön Yüz (İngilizce)",
+  "frontSideHint": "Örn: Apple",
+  "backSideLabel": "Arka Yüz (Türkçe)",
+  "backSideHint": "Örn: Elma",
+  "exampleSentenceLabel": "Örnek Cümle (İsteğe bağlı)",
+  "addCardButton": "Kart Ekle",
+  "defaultUserName": "Kullanıcı",
+  "studyCompletedTitle": "Tebrikler!",
+  "studyCompletedDesc": "Bugünlük bu destedeki tüm kartları çalıştın.",
+  "returnToCards": "Kartlara Dön",
+  "studyDontKnow": "Bilmiyorum",
+  "studyHard": "Zor",
+  "studyGood": "İyi",
+  "studyEasy": "Kolay",
+  "studyExample": "Örnek"
 }

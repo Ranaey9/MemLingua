@@ -259,4 +259,90 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get languageSettingTitle => 'Uygulama Dili';
+
+  @override
+  String get quizResultGreat => 'Harika!';
+
+  @override
+  String get quizResultGoodTry => 'İyi Deneme!';
+
+  @override
+  String quizResultScore(int score, int total, int percentage) {
+    return '$score / $total doğru (%$percentage)';
+  }
+
+  @override
+  String get returnToHome => 'Ana Sayfaya Dön';
+
+  @override
+  String get quizNotEnoughCards => 'Quiz için en az 4 kart gerekli';
+
+  @override
+  String get quizNotEnoughCardsDesc =>
+      'Destelerine kart ekleyerek quiz çözmeye başlayabilirsin.';
+
+  @override
+  String get quizMeaningQuestion => 'Bu kelimenin anlamı nedir?';
+
+  @override
+  String get quizNextQuestion => 'Sonraki Soru';
+
+  @override
+  String get quizComplete => 'Testi Tamamla';
+
+  @override
+  String get deckDeleted => 'Deste başarıyla silindi';
+
+  @override
+  String get noCardsYet => 'Henüz kart yok';
+
+  @override
+  String get noCardsYetDesc =>
+      'Bu desteye henüz kart eklemedin. Alt kısımdaki bölümden yeni kartlar ekleyebilirsin.';
+
+  @override
+  String get frontSideLabel => 'Ön Yüz (İngilizce)';
+
+  @override
+  String get frontSideHint => 'Örn: Apple';
+
+  @override
+  String get backSideLabel => 'Arka Yüz (Türkçe)';
+
+  @override
+  String get backSideHint => 'Örn: Elma';
+
+  @override
+  String get exampleSentenceLabel => 'Örnek Cümle (İsteğe bağlı)';
+
+  @override
+  String get addCardButton => 'Kart Ekle';
+
+  @override
+  String get defaultUserName => 'Kullanıcı';
+
+  @override
+  String get studyCompletedTitle => 'Tebrikler!';
+
+  @override
+  String get studyCompletedDesc =>
+      'Bugünlük bu destedeki tüm kartları çalıştın.';
+
+  @override
+  String get returnToCards => 'Kartlara Dön';
+
+  @override
+  String get studyDontKnow => 'Bilmiyorum';
+
+  @override
+  String get studyHard => 'Zor';
+
+  @override
+  String get studyGood => 'İyi';
+
+  @override
+  String get studyEasy => 'Kolay';
+
+  @override
+  String get studyExample => 'Örnek';
 }

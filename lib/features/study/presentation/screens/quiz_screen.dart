@@ -1,15 +1,19 @@
+import 'dart:math';
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:mem_lingua/core/constants/app_colors.dart';
+import 'package:mem_lingua/features/decks/data/deck_providers.dart';
+import 'package:mem_lingua/features/decks/domain/flashcard_model.dart';
 import 'package:mem_lingua/l10n/app_localizations.dart';
 
 /// ===========================================================================
-/// QUIZ SORU MODELİ (QUIZ QUESTION MODEL)
+/// QUIZ SORU MODELİ
 /// ===========================================================================
 class QuizQuestion {
-  final String questionText; // Sorulan kelime veya cümle (Örn: "Apple")
-  final List<String> options; // 4 şıklı cevap seçenekleri
-  final int
-  correctOptionIndex; // Doğru cevabın listedeki index numarası (0-3 arası)
+  final String questionText;
+  final List<String> options;
+  final int correctOptionIndex;
 
   QuizQuestion({
     required this.questionText,
@@ -19,51 +23,137 @@ class QuizQuestion {
 }
 
 /// ===========================================================================
-/// İNTERAKTİF QUIZ EKRANI (INTERACTIVE QUIZ SCREEN)
+/// İNTERAKTİF QUIZ EKRANI
 /// ===========================================================================
-class QuizScreen extends StatefulWidget {
+class QuizScreen extends ConsumerStatefulWidget {
   const QuizScreen({super.key});
 
   @override
-  State<QuizScreen> createState() => _QuizScreenState();
+  ConsumerState<QuizScreen> createState() => _QuizScreenState();
 }
 
-class _QuizScreenState extends State<QuizScreen> {
-  int _currentQuestionIndex = 0; // O anki soru indexi
-  int _score = 0; // Toplam doğru sayısı
-  int? _selectedOptionIndex; // Kullanıcının tıkladığı şık
-  bool _isAnswered = false; // Soru cevaplandı mı kontrolü
+class _QuizScreenState extends ConsumerState<QuizScreen>
+    with SingleTickerProviderStateMixin {
+  int _currentQuestionIndex = 0;
+  int _score = 0;
+  int? _selectedOptionIndex;
+  bool _isAnswered = false;
+  bool _isLoading = true;
+  List<QuizQuestion> _questions = [];
+  late AnimationController _animationController;
+  late Animation<double> _scaleAnimation;
 
-  // Örnek Quiz Soru Havuzu (Daha sonra veritabanından dinamik çekilebilir)
-  final List<QuizQuestion> _questions = [
-    QuizQuestion(
-      questionText: 'Apple',
-      options: ['Elma', 'Armut', 'Kitap', 'Masa'],
-      correctOptionIndex: 0,
-    ),
-    QuizQuestion(
-      questionText: 'Book',
-      options: ['Kalem', 'Defter', 'Kitap', 'Bilgisayar'],
-      correctOptionIndex: 2,
-    ),
-  ];
+  @override
+  void initState() {
+    super.initState();
+    _animationController = AnimationController(
+      duration: const Duration(milliseconds: 300),
+      vsync: this,
+    );
+    _scaleAnimation = Tween<double>(begin: 1.0, end: 0.95).animate(
+      CurvedAnimation(parent: _animationController, curve: Curves.easeInOut),
+    );
+    _loadQuestions();
+  }
 
-  /// Şık seçildiğinde çalışacak kontrol mekanizması
+  @override
+  void dispose() {
+    _animationController.dispose();
+    super.dispose();
+  }
+
+  Future<void> _loadQuestions() async {
+    final repo = ref.read(deckRepositoryProvider);
+    final allCards = await repo.getAllDueCards();
+
+    // Yeterli kart yoksa tüm kartları al
+    List<Flashcard> cards = allCards;
+    if (cards.length < 4) {
+      // Tüm destelerden tüm kartları al
+      final decks = await repo.getAllDecks();
+      final allFlashcards = <Flashcard>[];
+      for (final deck in decks) {
+        if (deck.id != null) {
+          final deckCards = await repo.getCardsByDeckId(deck.id!);
+          allFlashcards.addAll(deckCards);
+        }
+      }
+      cards = allFlashcards;
+    }
+
+    if (cards.length < 4) {
+      // Hâlâ yeterli kart yok
+      if (mounted) {
+        setState(() {
+          _isLoading = false;
+          _questions = [];
+        });
+      }
+      return;
+    }
+
+    // Kartlardan quiz soruları oluştur
+    final random = Random();
+    cards.shuffle(random);
+    final questionCards = cards.take(min(10, cards.length)).toList();
+
+    final questions = <QuizQuestion>[];
+    for (final card in questionCards) {
+      // 4 şıklı seçenek oluştur
+      final wrongOptions = cards
+          .where((c) => c.id != card.id)
+          .map((c) => c.backText)
+          .toList()
+        ..shuffle(random);
+
+      final options = <String>[card.backText];
+      for (final wrong in wrongOptions.take(3)) {
+        if (!options.contains(wrong)) {
+          options.add(wrong);
+        }
+      }
+
+      // 4'ten az şık varsa tamamla
+      while (options.length < 4) {
+        options.add('—');
+      }
+
+      options.shuffle(random);
+      final correctIndex = options.indexOf(card.backText);
+
+      questions.add(QuizQuestion(
+        questionText: card.frontText,
+        options: options.take(4).toList(),
+        correctOptionIndex: correctIndex,
+      ));
+    }
+
+    if (mounted) {
+      setState(() {
+        _questions = questions;
+        _isLoading = false;
+      });
+    }
+  }
+
   void _answerQuestion(int selectedIndex) {
-    if (_isAnswered) return; // Zaten cevaplandıysa tekrar tıklanamaz
+    if (_isAnswered) return;
 
     setState(() {
       _selectedOptionIndex = selectedIndex;
       _isAnswered = true;
 
-      if (selectedIndex ==
-          _questions[_currentQuestionIndex].correctOptionIndex) {
-        _score++; // Doğru bilindiyse puanı artır
+      if (selectedIndex == _questions[_currentQuestionIndex].correctOptionIndex) {
+        _score++;
       }
+    });
+
+    // Kısa animasyon
+    _animationController.forward().then((_) {
+      _animationController.reverse();
     });
   }
 
-  /// Sonraki soruya geçiş veya testi tamamlama
   void _nextQuestion() {
     setState(() {
       _isAnswered = false;
@@ -72,49 +162,202 @@ class _QuizScreenState extends State<QuizScreen> {
       if (_currentQuestionIndex < _questions.length - 1) {
         _currentQuestionIndex++;
       } else {
-        _showResultDialog(); // Test bitti, sonuç ekranını göster
+        _showResultScreen();
       }
     });
   }
 
-  /// Test bittiğinde gösterilecek sonuç popup'ı
-  void _showResultDialog() {
+  void _showResultScreen() {
+    final l10n = AppLocalizations.of(context)!;
+    // Quiz istatistiklerini kaydet
+    ref
+        .read(userStatsProvider.notifier)
+        .recordQuizResult(_score, _questions.length);
+
+    final percentage = (_score / _questions.length * 100).round();
+
     showDialog(
       context: context,
       barrierDismissible: false,
-      builder: (context) => AlertDialog(
-        title: Text(
-          'Tebrikler! 🎉',
-          style: GoogleFonts.poppins(fontWeight: FontWeight.bold),
-        ),
-        content: Text(
-          'Testi başarıyla tamamladın.\nToplam Puanın: $_score / ${_questions.length}',
-          style: GoogleFonts.poppins(),
-        ),
-        actions: [
-          TextButton(
-            onPressed: () {
-              Navigator.pop(context); // Dialogu kapat
-              Navigator.pop(context); // Quiz ekranından ana sayfaya dön
-            },
-            child: Text(
-              'Ana Sayfaya Dön',
-              style: TextStyle(color: Color(0xFF6C5CE7)),
-            ),
+      builder: (context) => Dialog(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+        child: Padding(
+          padding: const EdgeInsets.all(32),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Container(
+                padding: const EdgeInsets.all(20),
+                decoration: BoxDecoration(
+                  color: percentage >= 70
+                      ? AppColors.success.withValues(alpha: 0.1)
+                      : AppColors.warning.withValues(alpha: 0.1),
+                  shape: BoxShape.circle,
+                ),
+                child: Text(
+                  percentage >= 70 ? '🎉' : '💪',
+                  style: const TextStyle(fontSize: 48),
+                ),
+              ),
+              const SizedBox(height: 20),
+              Text(
+                percentage >= 70 ? l10n.quizResultGreat : l10n.quizResultGoodTry,
+                style: GoogleFonts.poppins(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: AppColors.textPrimary,
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                l10n.quizResultScore(_score, _questions.length, percentage),
+                style: GoogleFonts.poppins(
+                  fontSize: 16,
+                  color: AppColors.textSecondary,
+                ),
+              ),
+              const SizedBox(height: 24),
+              // İlerleme göstergesi
+              SizedBox(
+                width: 120,
+                height: 120,
+                child: Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    CircularProgressIndicator(
+                      value: _score / _questions.length,
+                      backgroundColor: Colors.grey.shade200,
+                      valueColor: AlwaysStoppedAnimation<Color>(
+                        percentage >= 70
+                            ? AppColors.success
+                            : AppColors.warning,
+                      ),
+                      strokeWidth: 8,
+                    ),
+                    Center(
+                      child: Text(
+                        '%$percentage',
+                        style: GoogleFonts.poppins(
+                          fontSize: 28,
+                          fontWeight: FontWeight.bold,
+                          color: AppColors.textPrimary,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 32),
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () {
+                    Navigator.pop(context); // Dialog kapat
+                    Navigator.pop(context); // Quiz ekranından çık
+                  },
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: AppColors.primary,
+                    padding: const EdgeInsets.symmetric(vertical: 14),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(14),
+                    ),
+                    elevation: 0,
+                  ),
+                  child: Text(
+                    l10n.returnToHome,
+                    style: GoogleFonts.poppins(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w600,
+                      color: Colors.white,
+                    ),
+                  ),
+                ),
+              ),
+            ],
           ),
-        ],
+        ),
       ),
     );
   }
 
   @override
   Widget build(BuildContext context) {
-    final primaryColor = const Color(0xFF6C5CE7);
     final l10n = AppLocalizations.of(context)!;
+
+    if (_isLoading) {
+      return Scaffold(
+        backgroundColor: AppColors.surfaceVariant,
+        appBar: AppBar(
+          backgroundColor: Colors.white,
+          title: Text(l10n.quizTitle,
+              style: GoogleFonts.poppins(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w600,
+                  color: AppColors.textPrimary)),
+        ),
+        body: const Center(child: CircularProgressIndicator()),
+      );
+    }
+
+    if (_questions.isEmpty) {
+      return Scaffold(
+        backgroundColor: AppColors.surfaceVariant,
+        appBar: AppBar(
+          backgroundColor: Colors.white,
+          title: Text(l10n.quizTitle,
+              style: GoogleFonts.poppins(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w600,
+                  color: AppColors.textPrimary)),
+        ),
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(40),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Container(
+                  padding: const EdgeInsets.all(24),
+                  decoration: BoxDecoration(
+                    color: AppColors.primary.withValues(alpha: 0.08),
+                    shape: BoxShape.circle,
+                  ),
+                  child: Icon(
+                    Icons.quiz_outlined,
+                    size: 48,
+                    color: AppColors.primary.withValues(alpha: 0.5),
+                  ),
+                ),
+                const SizedBox(height: 24),
+                Text(
+                  l10n.quizNotEnoughCards,
+                  textAlign: TextAlign.center,
+                  style: GoogleFonts.poppins(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w600,
+                    color: AppColors.textPrimary,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  l10n.quizNotEnoughCardsDesc,
+                  textAlign: TextAlign.center,
+                  style: GoogleFonts.poppins(
+                    fontSize: 13,
+                    color: AppColors.textSecondary,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+    }
+
     final currentQ = _questions[_currentQuestionIndex];
 
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F9FA),
+      backgroundColor: AppColors.surfaceVariant,
       appBar: AppBar(
         backgroundColor: Colors.white,
         elevation: 0,
@@ -124,13 +367,13 @@ class _QuizScreenState extends State<QuizScreen> {
           style: GoogleFonts.poppins(
             fontSize: 16,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         iconTheme: const IconThemeData(color: Colors.black87),
       ),
       body: Padding(
-        padding: const EdgeInsets.all(24.0),
+        padding: const EdgeInsets.all(20.0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -140,11 +383,30 @@ class _QuizScreenState extends State<QuizScreen> {
               child: LinearProgressIndicator(
                 value: (_currentQuestionIndex + 1) / _questions.length,
                 backgroundColor: Colors.grey.shade200,
-                valueColor: AlwaysStoppedAnimation<Color>(primaryColor),
-                minHeight: 8,
+                valueColor:
+                    const AlwaysStoppedAnimation<Color>(AppColors.primary),
+                minHeight: 6,
               ),
             ),
-            const SizedBox(height: 40),
+            const SizedBox(height: 8),
+            // Skor göstergesi
+            Row(
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                Icon(Icons.check_circle_rounded,
+                    size: 16, color: AppColors.success),
+                const SizedBox(width: 4),
+                Text(
+                  '$_score',
+                  style: GoogleFonts.poppins(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                    color: AppColors.success,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 20),
 
             // Soru Kartı
             Container(
@@ -152,10 +414,10 @@ class _QuizScreenState extends State<QuizScreen> {
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(24),
-                border: Border.all(color: Colors.grey.shade200),
+                border: Border.all(color: AppColors.cardBorder),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.02),
+                    color: AppColors.cardShadow,
                     blurRadius: 15,
                     offset: const Offset(0, 5),
                   ),
@@ -164,96 +426,123 @@ class _QuizScreenState extends State<QuizScreen> {
               child: Column(
                 children: [
                   Text(
-                    'Bu kelimenin anlamı nedir?',
+                    l10n.quizMeaningQuestion,
                     style: GoogleFonts.poppins(
-                      fontSize: 13,
-                      color: Colors.grey[500],
+                      fontSize: 12,
+                      color: AppColors.textHint,
                       fontWeight: FontWeight.w500,
                     ),
                   ),
                   const SizedBox(height: 12),
                   Text(
                     currentQ.questionText,
+                    textAlign: TextAlign.center,
                     style: GoogleFonts.poppins(
                       fontSize: 32,
                       fontWeight: FontWeight.bold,
-                      color: Colors.black87,
+                      color: AppColors.textPrimary,
                     ),
                   ),
                 ],
               ),
             ),
-            const SizedBox(height: 30),
+            const SizedBox(height: 24),
 
-            // Şıklar Listesi
+            // Şıklar
             Expanded(
               child: ListView.builder(
                 itemCount: currentQ.options.length,
                 itemBuilder: (context, index) {
                   final optionText = currentQ.options[index];
 
-                  // Renk Durum Mantığı (Doğru: Yeşil, Yanlış: Kırmızı, Normal: Beyaz)
-                  Color borderColor = Colors.grey.shade200;
+                  Color borderColor = AppColors.cardBorder;
                   Color bgColor = Colors.white;
-                  TextStyle textStyle = GoogleFonts.poppins(
-                    fontSize: 15,
-                    color: Colors.black87,
-                    fontWeight: FontWeight.w500,
-                  );
+                  Color textColor = AppColors.textPrimary;
+                  IconData? trailingIcon;
+                  Color? iconColor;
 
                   if (_isAnswered) {
                     if (index == currentQ.correctOptionIndex) {
-                      bgColor = Colors.green.shade50;
-                      borderColor = Colors.green;
-                      textStyle = GoogleFonts.poppins(
-                        fontSize: 15,
-                        color: Colors.green.shade700,
-                        fontWeight: FontWeight.bold,
-                      );
+                      bgColor = AppColors.correctBg;
+                      borderColor = AppColors.correct;
+                      textColor = AppColors.correct;
+                      trailingIcon = Icons.check_circle_rounded;
+                      iconColor = AppColors.correct;
                     } else if (index == _selectedOptionIndex) {
-                      bgColor = Colors.red.shade50;
-                      borderColor = Colors.red;
-                      textStyle = GoogleFonts.poppins(
-                        fontSize: 15,
-                        color: Colors.red.shade700,
-                        fontWeight: FontWeight.bold,
-                      );
+                      bgColor = AppColors.incorrectBg;
+                      borderColor = AppColors.incorrect;
+                      textColor = AppColors.incorrect;
+                      trailingIcon = Icons.cancel_rounded;
+                      iconColor = AppColors.incorrect;
                     }
                   }
 
                   return Padding(
-                    padding: const EdgeInsets.only(bottom: 12),
-                    child: InkWell(
-                      onTap: () => _answerQuestion(index),
-                      borderRadius: BorderRadius.circular(16),
-                      child: Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 20,
-                          vertical: 16,
-                        ),
-                        decoration: BoxDecoration(
-                          color: bgColor,
-                          borderRadius: BorderRadius.circular(16),
-                          border: Border.all(color: borderColor, width: 1.5),
-                        ),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                          children: [
-                            Text(optionText, style: textStyle),
-                            if (_isAnswered &&
-                                index == currentQ.correctOptionIndex)
-                              const Icon(
-                                Icons.check_circle_rounded,
-                                color: Colors.green,
-                              )
-                            else if (_isAnswered &&
-                                index == _selectedOptionIndex &&
-                                index != currentQ.correctOptionIndex)
-                              const Icon(
-                                Icons.cancel_rounded,
-                                color: Colors.red,
+                    padding: const EdgeInsets.only(bottom: 10),
+                    child: ScaleTransition(
+                      scale: _isAnswered &&
+                              (index == _selectedOptionIndex ||
+                                  index == currentQ.correctOptionIndex)
+                          ? _scaleAnimation
+                          : const AlwaysStoppedAnimation(1.0),
+                      child: InkWell(
+                        onTap: () => _answerQuestion(index),
+                        borderRadius: BorderRadius.circular(16),
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 20,
+                            vertical: 16,
+                          ),
+                          decoration: BoxDecoration(
+                            color: bgColor,
+                            borderRadius: BorderRadius.circular(16),
+                            border: Border.all(color: borderColor, width: 1.5),
+                          ),
+                          child: Row(
+                            children: [
+                              // Şık harfi (A, B, C, D)
+                              Container(
+                                width: 32,
+                                height: 32,
+                                decoration: BoxDecoration(
+                                  color: _isAnswered &&
+                                          index == currentQ.correctOptionIndex
+                                      ? AppColors.correct.withValues(alpha: 0.15)
+                                      : AppColors.primary.withValues(alpha: 0.06),
+                                  shape: BoxShape.circle,
+                                ),
+                                child: Center(
+                                  child: Text(
+                                    String.fromCharCode(65 + index),
+                                    style: GoogleFonts.poppins(
+                                      fontSize: 14,
+                                      fontWeight: FontWeight.w600,
+                                      color: textColor,
+                                    ),
+                                  ),
+                                ),
                               ),
-                          ],
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: Text(
+                                  optionText,
+                                  style: GoogleFonts.poppins(
+                                    fontSize: 15,
+                                    color: textColor,
+                                    fontWeight: _isAnswered &&
+                                            (index ==
+                                                    currentQ
+                                                        .correctOptionIndex ||
+                                                index == _selectedOptionIndex)
+                                        ? FontWeight.bold
+                                        : FontWeight.w500,
+                                  ),
+                                ),
+                              ),
+                              if (trailingIcon != null)
+                                Icon(trailingIcon, color: iconColor, size: 22),
+                            ],
+                          ),
                         ),
                       ),
                     ),
@@ -262,12 +551,12 @@ class _QuizScreenState extends State<QuizScreen> {
               ),
             ),
 
-            // Sonraki Soru Butonu (Sadece cevap verildikten sonra aktifleşir/görünür)
-            if (_isAnswered) ...[
+            // Sonraki Soru Butonu
+            if (_isAnswered)
               ElevatedButton(
                 onPressed: _nextQuestion,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: primaryColor,
+                  backgroundColor: AppColors.primary,
                   padding: const EdgeInsets.symmetric(vertical: 16),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(16),
@@ -276,8 +565,8 @@ class _QuizScreenState extends State<QuizScreen> {
                 ),
                 child: Text(
                   _currentQuestionIndex < _questions.length - 1
-                      ? 'Sonraki Soru'
-                      : 'Testi Tamamla',
+                      ? l10n.quizNextQuestion
+                      : l10n.quizComplete,
                   style: GoogleFonts.poppins(
                     fontSize: 16,
                     fontWeight: FontWeight.w600,
@@ -285,8 +574,7 @@ class _QuizScreenState extends State<QuizScreen> {
                   ),
                 ),
               ),
-              const SizedBox(height: 10),
-            ],
+            const SizedBox(height: 8),
           ],
         ),
       ),

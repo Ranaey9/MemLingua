@@ -116,497 +116,659 @@ abstract class AppLocalizations {
     Locale('zh'),
   ];
 
-  /// Subtitle on the login screen
+  /// No description provided for @l10nSmartestWayToLearn.
   ///
-  /// In en, this message translates to:
-  /// **'The smartest way to learn words'**
+  /// In tr, this message translates to:
+  /// **'Kelime öğrenmenin en akıllı yolu'**
   String get l10nSmartestWayToLearn;
 
   /// No description provided for @l10nEmail.
   ///
-  /// In en, this message translates to:
-  /// **'Email'**
+  /// In tr, this message translates to:
+  /// **'E-posta'**
   String get l10nEmail;
 
   /// No description provided for @l10nEmailRequired.
   ///
-  /// In en, this message translates to:
-  /// **'Email is required'**
+  /// In tr, this message translates to:
+  /// **'E-posta gerekli'**
   String get l10nEmailRequired;
 
   /// No description provided for @l10nEnterValidEmail.
   ///
-  /// In en, this message translates to:
-  /// **'Please enter a valid email'**
+  /// In tr, this message translates to:
+  /// **'Lütfen geçerli bir e-posta girin'**
   String get l10nEnterValidEmail;
 
   /// No description provided for @l10nPassword.
   ///
-  /// In en, this message translates to:
-  /// **'Password'**
+  /// In tr, this message translates to:
+  /// **'Şifre'**
   String get l10nPassword;
 
   /// No description provided for @l10nPasswordRequired.
   ///
-  /// In en, this message translates to:
-  /// **'Password is required'**
+  /// In tr, this message translates to:
+  /// **'Şifre gerekli'**
   String get l10nPasswordRequired;
 
   /// No description provided for @l10nPasswordMinLength.
   ///
-  /// In en, this message translates to:
-  /// **'Password must be at least 6 characters'**
+  /// In tr, this message translates to:
+  /// **'Şifre en az 6 karakter olmalıdır'**
   String get l10nPasswordMinLength;
 
   /// No description provided for @l10nLogin.
   ///
-  /// In en, this message translates to:
-  /// **'Login'**
+  /// In tr, this message translates to:
+  /// **'Giriş Yap'**
   String get l10nLogin;
 
   /// No description provided for @l10nOr.
   ///
-  /// In en, this message translates to:
-  /// **'or'**
+  /// In tr, this message translates to:
+  /// **'veya'**
   String get l10nOr;
 
   /// No description provided for @l10nDontHaveAccount.
   ///
-  /// In en, this message translates to:
-  /// **'Don\'t have an account? '**
+  /// In tr, this message translates to:
+  /// **'Hesabınız yok mu? '**
   String get l10nDontHaveAccount;
 
   /// No description provided for @l10nSignUp.
   ///
-  /// In en, this message translates to:
-  /// **'Sign Up'**
+  /// In tr, this message translates to:
+  /// **'Kayıt Ol'**
   String get l10nSignUp;
 
   /// No description provided for @l10nCreateAccount.
   ///
-  /// In en, this message translates to:
-  /// **'Create Account'**
+  /// In tr, this message translates to:
+  /// **'Hesap Oluştur'**
   String get l10nCreateAccount;
 
   /// No description provided for @l10nSignUpToStartLearning.
   ///
-  /// In en, this message translates to:
-  /// **'Sign up to start learning'**
+  /// In tr, this message translates to:
+  /// **'Öğrenmeye başlamak için kaydolun'**
   String get l10nSignUpToStartLearning;
 
   /// No description provided for @l10nFullName.
   ///
-  /// In en, this message translates to:
-  /// **'Full Name'**
+  /// In tr, this message translates to:
+  /// **'Ad Soyad'**
   String get l10nFullName;
 
   /// No description provided for @l10nNameRequired.
   ///
-  /// In en, this message translates to:
-  /// **'Name is required'**
+  /// In tr, this message translates to:
+  /// **'Ad gereklidir'**
   String get l10nNameRequired;
 
   /// No description provided for @l10nConfirmPassword.
   ///
-  /// In en, this message translates to:
-  /// **'Confirm Password'**
+  /// In tr, this message translates to:
+  /// **'Şifreyi Onayla'**
   String get l10nConfirmPassword;
 
   /// No description provided for @l10nConfirmPasswordRequired.
   ///
-  /// In en, this message translates to:
-  /// **'Confirm password is required'**
+  /// In tr, this message translates to:
+  /// **'Şifre onayı gereklidir'**
   String get l10nConfirmPasswordRequired;
 
   /// No description provided for @l10nPasswordsDoNotMatch.
   ///
-  /// In en, this message translates to:
-  /// **'Passwords do not match'**
+  /// In tr, this message translates to:
+  /// **'Şifreler eşleşmiyor'**
   String get l10nPasswordsDoNotMatch;
 
   /// No description provided for @l10nAlreadyHaveAccount.
   ///
-  /// In en, this message translates to:
-  /// **'Already have an account? '**
+  /// In tr, this message translates to:
+  /// **'Zaten hesabınız var mı? '**
   String get l10nAlreadyHaveAccount;
 
   /// No description provided for @l10nContinueWithGoogle.
   ///
-  /// In en, this message translates to:
-  /// **'Continue with Google'**
+  /// In tr, this message translates to:
+  /// **'Google ile Devam Et'**
   String get l10nContinueWithGoogle;
 
   /// No description provided for @l10nSelectLanguage.
   ///
-  /// In en, this message translates to:
-  /// **'Select Language'**
+  /// In tr, this message translates to:
+  /// **'Dil Seçin'**
   String get l10nSelectLanguage;
 
   /// No description provided for @l10nNext.
   ///
-  /// In en, this message translates to:
-  /// **'Next'**
+  /// In tr, this message translates to:
+  /// **'İleri'**
   String get l10nNext;
 
   /// No description provided for @l10nContinueWithApple.
   ///
-  /// In en, this message translates to:
-  /// **'Continue with Apple'**
+  /// In tr, this message translates to:
+  /// **'Apple ile Devam Et'**
   String get l10nContinueWithApple;
 
   /// No description provided for @l10nLoginFailed.
   ///
-  /// In en, this message translates to:
-  /// **'Login failed'**
+  /// In tr, this message translates to:
+  /// **'Giriş başarısız'**
   String get l10nLoginFailed;
 
   /// No description provided for @l10nSignUpFailed.
   ///
-  /// In en, this message translates to:
-  /// **'Sign up failed'**
+  /// In tr, this message translates to:
+  /// **'Kayıt olma başarısız'**
   String get l10nSignUpFailed;
 
   /// No description provided for @l10nError.
   ///
-  /// In en, this message translates to:
-  /// **'Error'**
+  /// In tr, this message translates to:
+  /// **'Hata'**
   String get l10nError;
 
   /// No description provided for @appName.
   ///
-  /// In en, this message translates to:
+  /// In tr, this message translates to:
   /// **'MemLingua'**
   String get appName;
 
   /// No description provided for @selectLanguageHint.
   ///
-  /// In en, this message translates to:
-  /// **'Select'**
+  /// In tr, this message translates to:
+  /// **'Seç'**
   String get selectLanguageHint;
 
   /// No description provided for @skipButton.
   ///
-  /// In en, this message translates to:
-  /// **'Skip'**
+  /// In tr, this message translates to:
+  /// **'Atla'**
   String get skipButton;
 
   /// No description provided for @myDeckListTitle.
   ///
-  /// In en, this message translates to:
-  /// **'My Word Decks'**
+  /// In tr, this message translates to:
+  /// **'Kelime Destelerim'**
   String get myDeckListTitle;
 
   /// No description provided for @addDeckTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Add New Folder'**
+  /// In tr, this message translates to:
+  /// **'Yeni Klasör Ekle'**
   String get addDeckTitle;
 
   /// No description provided for @folderNameHint.
   ///
-  /// In en, this message translates to:
-  /// **'Folder name (e.g., IELTS)'**
+  /// In tr, this message translates to:
+  /// **'Klasör adı (örn. IELTS)'**
   String get folderNameHint;
 
   /// No description provided for @cancel.
   ///
-  /// In en, this message translates to:
-  /// **'Cancel'**
+  /// In tr, this message translates to:
+  /// **'İptal'**
   String get cancel;
 
   /// No description provided for @create.
   ///
-  /// In en, this message translates to:
-  /// **'Create'**
+  /// In tr, this message translates to:
+  /// **'Oluştur'**
   String get create;
 
   /// No description provided for @emptyDecks.
   ///
-  /// In en, this message translates to:
-  /// **'No folders added yet. Click the + button.'**
+  /// In tr, this message translates to:
+  /// **'Henüz klasör eklenmedi. + butonuna tıklayın.'**
   String get emptyDecks;
 
   /// No description provided for @noWordsInDeck.
   ///
-  /// In en, this message translates to:
-  /// **'No words in this deck yet.\nYou can add them using the button below.'**
+  /// In tr, this message translates to:
+  /// **'Bu destede henüz kelime yok.\nAşağıdaki butonu kullanarak ekleyebilirsiniz.'**
   String get noWordsInDeck;
 
   /// No description provided for @addCard.
   ///
-  /// In en, this message translates to:
-  /// **'Add Card'**
+  /// In tr, this message translates to:
+  /// **'Kart Ekle'**
   String get addCard;
 
   /// No description provided for @englishWord.
   ///
-  /// In en, this message translates to:
-  /// **'English Word'**
+  /// In tr, this message translates to:
+  /// **'İngilizce Kelime'**
   String get englishWord;
 
   /// No description provided for @turkishMeaning.
   ///
-  /// In en, this message translates to:
-  /// **'Turkish Meaning'**
+  /// In tr, this message translates to:
+  /// **'Türkçe Anlamı'**
   String get turkishMeaning;
 
   /// No description provided for @add.
   ///
-  /// In en, this message translates to:
-  /// **'Add'**
+  /// In tr, this message translates to:
+  /// **'Ekle'**
   String get add;
 
   /// No description provided for @newCardTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Add New Word Card'**
+  /// In tr, this message translates to:
+  /// **'Yeni Kelime Kartı Ekle'**
   String get newCardTitle;
 
   /// No description provided for @englishWordHint.
   ///
-  /// In en, this message translates to:
-  /// **'e.g., Apple'**
+  /// In tr, this message translates to:
+  /// **'örn: Apple'**
   String get englishWordHint;
 
   /// No description provided for @turkishMeaningHint.
   ///
-  /// In en, this message translates to:
-  /// **'e.g., Elma'**
+  /// In tr, this message translates to:
+  /// **'örn: Elma'**
   String get turkishMeaningHint;
 
   /// No description provided for @homeMenu.
   ///
-  /// In en, this message translates to:
-  /// **'Home'**
+  /// In tr, this message translates to:
+  /// **'Ana Sayfa'**
   String get homeMenu;
 
   /// No description provided for @decksMenu.
   ///
-  /// In en, this message translates to:
-  /// **'Decks'**
+  /// In tr, this message translates to:
+  /// **'Desteler'**
   String get decksMenu;
 
   /// No description provided for @settingsMenu.
   ///
-  /// In en, this message translates to:
-  /// **'Settings'**
+  /// In tr, this message translates to:
+  /// **'Ayarlar'**
   String get settingsMenu;
 
   /// No description provided for @streakTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Streak'**
+  /// In tr, this message translates to:
+  /// **'Devam Serisi'**
   String get streakTitle;
 
   /// No description provided for @learnedWordsTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Learned'**
+  /// In tr, this message translates to:
+  /// **'Öğrenilen'**
   String get learnedWordsTitle;
 
   /// No description provided for @dailyGoalTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Daily Goal'**
+  /// In tr, this message translates to:
+  /// **'Günlük Hedef'**
   String get dailyGoalTitle;
 
   /// No description provided for @workspaceTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Workspace'**
+  /// In tr, this message translates to:
+  /// **'Çalışma Alanı'**
   String get workspaceTitle;
 
   /// No description provided for @myDeckSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Folders and cards you created'**
+  /// In tr, this message translates to:
+  /// **'Oluşturduğun klasörler ve kartlar'**
   String get myDeckSubtitle;
 
   /// No description provided for @solveQuizTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Take a Quiz'**
+  /// In tr, this message translates to:
+  /// **'Test Çöz'**
   String get solveQuizTitle;
 
   /// No description provided for @solveQuizSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Test what you have learned'**
+  /// In tr, this message translates to:
+  /// **'Öğrendiklerini test et'**
   String get solveQuizSubtitle;
 
   /// No description provided for @comingSoon.
   ///
-  /// In en, this message translates to:
-  /// **'This feature is coming soon'**
+  /// In tr, this message translates to:
+  /// **'Bu özellik yakında eklenecek'**
   String get comingSoon;
 
   /// No description provided for @streakDayLabel.
   ///
-  /// In en, this message translates to:
-  /// **'day Streak'**
+  /// In tr, this message translates to:
+  /// **'Gün Seri'**
   String get streakDayLabel;
 
   /// No description provided for @streakMotivation.
   ///
-  /// In en, this message translates to:
-  /// **'Consistent study boosts language skills 5x faster!'**
+  /// In tr, this message translates to:
+  /// **'Düzenli çalışma dil becerilerini 5 kat daha hızlı geliştirir!'**
   String get streakMotivation;
 
   /// No description provided for @quizTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Take a Quiz'**
+  /// In tr, this message translates to:
+  /// **'Test Çöz'**
   String get quizTitle;
 
   /// No description provided for @quizSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Quiz Module is Getting Ready...'**
+  /// In tr, this message translates to:
+  /// **'Quiz Modülü Hazırlanıyor...'**
   String get quizSubtitle;
 
   /// No description provided for @quizComingSoon.
   ///
-  /// In en, this message translates to:
-  /// **'Soon you will be able to test\nthe words you\'ve learned here!'**
+  /// In tr, this message translates to:
+  /// **'Çok yakında burada öğrendiğin\nkelimeleri test edebileceksin!'**
   String get quizComingSoon;
 
   /// No description provided for @myDecksTitle.
   ///
-  /// In en, this message translates to:
-  /// **'My Word Decks'**
+  /// In tr, this message translates to:
+  /// **'Kelime Destelerim'**
   String get myDecksTitle;
 
   /// No description provided for @createNewDeckTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Create New Deck'**
+  /// In tr, this message translates to:
+  /// **'Yeni Deste Oluştur'**
   String get createNewDeckTitle;
 
   /// No description provided for @deckNameLabel.
   ///
-  /// In en, this message translates to:
-  /// **'Deck Name'**
+  /// In tr, this message translates to:
+  /// **'Deste Adı'**
   String get deckNameLabel;
 
   /// No description provided for @deckNameHint.
   ///
-  /// In en, this message translates to:
-  /// **'e.g., Travel Words'**
+  /// In tr, this message translates to:
+  /// **'Örn: Seyahat Kelimeleri'**
   String get deckNameHint;
 
   /// No description provided for @deckDescriptionLabel.
   ///
-  /// In en, this message translates to:
-  /// **'Description'**
+  /// In tr, this message translates to:
+  /// **'Açıklama'**
   String get deckDescriptionLabel;
 
   /// No description provided for @deckDescriptionHint.
   ///
-  /// In en, this message translates to:
-  /// **'What kind of words are in this deck?'**
+  /// In tr, this message translates to:
+  /// **'Bu destede ne tür kelimeler var?'**
   String get deckDescriptionHint;
 
   /// No description provided for @defaultDeckDescription.
   ///
-  /// In en, this message translates to:
-  /// **'Custom created word deck.'**
+  /// In tr, this message translates to:
+  /// **'Özel oluşturulmuş kelime destesi.'**
   String get defaultDeckDescription;
 
   /// No description provided for @saveDeckButton.
   ///
-  /// In en, this message translates to:
-  /// **'Save Deck'**
+  /// In tr, this message translates to:
+  /// **'Desteyi Kaydet'**
   String get saveDeckButton;
 
   /// No description provided for @newDeckButton.
   ///
-  /// In en, this message translates to:
-  /// **'New Deck'**
+  /// In tr, this message translates to:
+  /// **'Yeni Deste'**
   String get newDeckButton;
 
   /// No description provided for @wordCountLabel.
   ///
-  /// In en, this message translates to:
-  /// **'{count} Words'**
+  /// In tr, this message translates to:
+  /// **'{count} Kelime'**
   String wordCountLabel(int count);
 
   /// No description provided for @profileTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Profile & Statistics'**
+  /// In tr, this message translates to:
+  /// **'Profil ve İstatistikler'**
   String get profileTitle;
 
   /// No description provided for @streakStatsTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Daily Streak'**
+  /// In tr, this message translates to:
+  /// **'Günlük Seri'**
   String get streakStatsTitle;
 
   /// No description provided for @learnedWordsStatsTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Learned Words'**
+  /// In tr, this message translates to:
+  /// **'Öğrenilen Kelime'**
   String get learnedWordsStatsTitle;
 
   /// No description provided for @quizzesTakenStatsTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Quizzes Taken'**
+  /// In tr, this message translates to:
+  /// **'Çözülen Test'**
   String get quizzesTakenStatsTitle;
 
   /// No description provided for @accuracyStatsTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Accuracy Rate'**
+  /// In tr, this message translates to:
+  /// **'Doğruluk Oranı'**
   String get accuracyStatsTitle;
 
   /// No description provided for @settingsTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Settings'**
+  /// In tr, this message translates to:
+  /// **'Ayarlar'**
   String get settingsTitle;
 
   /// No description provided for @preferencesSectionTitle.
   ///
-  /// In en, this message translates to:
-  /// **'PREFERENCES'**
+  /// In tr, this message translates to:
+  /// **'TERCİHLER'**
   String get preferencesSectionTitle;
 
   /// No description provided for @generalSectionTitle.
   ///
-  /// In en, this message translates to:
-  /// **'GENERAL'**
+  /// In tr, this message translates to:
+  /// **'GENEL'**
   String get generalSectionTitle;
 
   /// No description provided for @notificationsSettingTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Daily Reminders'**
+  /// In tr, this message translates to:
+  /// **'Günlük Hatırlatıcılar'**
   String get notificationsSettingTitle;
 
   /// No description provided for @notificationsSettingSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Get notified to keep your streak'**
+  /// In tr, this message translates to:
+  /// **'Serini kaybetmemen için bildirim al'**
   String get notificationsSettingSubtitle;
 
   /// No description provided for @darkModeSettingTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Dark Mode'**
+  /// In tr, this message translates to:
+  /// **'Koyu Tema'**
   String get darkModeSettingTitle;
 
   /// No description provided for @darkModeSettingSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Enable dark appearance'**
+  /// In tr, this message translates to:
+  /// **'Koyu arayüz görünümünü aktifleştir'**
   String get darkModeSettingSubtitle;
 
   /// No description provided for @languageSettingTitle.
   ///
-  /// In en, this message translates to:
-  /// **'App Language'**
+  /// In tr, this message translates to:
+  /// **'Uygulama Dili'**
   String get languageSettingTitle;
+
+  /// No description provided for @quizResultGreat.
+  ///
+  /// In tr, this message translates to:
+  /// **'Harika!'**
+  String get quizResultGreat;
+
+  /// No description provided for @quizResultGoodTry.
+  ///
+  /// In tr, this message translates to:
+  /// **'İyi Deneme!'**
+  String get quizResultGoodTry;
+
+  /// No description provided for @quizResultScore.
+  ///
+  /// In tr, this message translates to:
+  /// **'{score} / {total} doğru (%{percentage})'**
+  String quizResultScore(int score, int total, int percentage);
+
+  /// No description provided for @returnToHome.
+  ///
+  /// In tr, this message translates to:
+  /// **'Ana Sayfaya Dön'**
+  String get returnToHome;
+
+  /// No description provided for @quizNotEnoughCards.
+  ///
+  /// In tr, this message translates to:
+  /// **'Quiz için en az 4 kart gerekli'**
+  String get quizNotEnoughCards;
+
+  /// No description provided for @quizNotEnoughCardsDesc.
+  ///
+  /// In tr, this message translates to:
+  /// **'Destelerine kart ekleyerek quiz çözmeye başlayabilirsin.'**
+  String get quizNotEnoughCardsDesc;
+
+  /// No description provided for @quizMeaningQuestion.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bu kelimenin anlamı nedir?'**
+  String get quizMeaningQuestion;
+
+  /// No description provided for @quizNextQuestion.
+  ///
+  /// In tr, this message translates to:
+  /// **'Sonraki Soru'**
+  String get quizNextQuestion;
+
+  /// No description provided for @quizComplete.
+  ///
+  /// In tr, this message translates to:
+  /// **'Testi Tamamla'**
+  String get quizComplete;
+
+  /// No description provided for @deckDeleted.
+  ///
+  /// In tr, this message translates to:
+  /// **'Deste başarıyla silindi'**
+  String get deckDeleted;
+
+  /// No description provided for @noCardsYet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Henüz kart yok'**
+  String get noCardsYet;
+
+  /// No description provided for @noCardsYetDesc.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bu desteye henüz kart eklemedin. Alt kısımdaki bölümden yeni kartlar ekleyebilirsin.'**
+  String get noCardsYetDesc;
+
+  /// No description provided for @frontSideLabel.
+  ///
+  /// In tr, this message translates to:
+  /// **'Ön Yüz (İngilizce)'**
+  String get frontSideLabel;
+
+  /// No description provided for @frontSideHint.
+  ///
+  /// In tr, this message translates to:
+  /// **'Örn: Apple'**
+  String get frontSideHint;
+
+  /// No description provided for @backSideLabel.
+  ///
+  /// In tr, this message translates to:
+  /// **'Arka Yüz (Türkçe)'**
+  String get backSideLabel;
+
+  /// No description provided for @backSideHint.
+  ///
+  /// In tr, this message translates to:
+  /// **'Örn: Elma'**
+  String get backSideHint;
+
+  /// No description provided for @exampleSentenceLabel.
+  ///
+  /// In tr, this message translates to:
+  /// **'Örnek Cümle (İsteğe bağlı)'**
+  String get exampleSentenceLabel;
+
+  /// No description provided for @addCardButton.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kart Ekle'**
+  String get addCardButton;
+
+  /// No description provided for @defaultUserName.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kullanıcı'**
+  String get defaultUserName;
+
+  /// No description provided for @studyCompletedTitle.
+  ///
+  /// In tr, this message translates to:
+  /// **'Tebrikler!'**
+  String get studyCompletedTitle;
+
+  /// No description provided for @studyCompletedDesc.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bugünlük bu destedeki tüm kartları çalıştın.'**
+  String get studyCompletedDesc;
+
+  /// No description provided for @returnToCards.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kartlara Dön'**
+  String get returnToCards;
+
+  /// No description provided for @studyDontKnow.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bilmiyorum'**
+  String get studyDontKnow;
+
+  /// No description provided for @studyHard.
+  ///
+  /// In tr, this message translates to:
+  /// **'Zor'**
+  String get studyHard;
+
+  /// No description provided for @studyGood.
+  ///
+  /// In tr, this message translates to:
+  /// **'İyi'**
+  String get studyGood;
+
+  /// No description provided for @studyEasy.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kolay'**
+  String get studyEasy;
+
+  /// No description provided for @studyExample.
+  ///
+  /// In tr, this message translates to:
+  /// **'Örnek'**
+  String get studyExample;
 }
 
 class _AppLocalizationsDelegate

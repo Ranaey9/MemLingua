@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:mem_lingua/core/constants/app_colors.dart';
 import 'package:mem_lingua/l10n/app_localizations.dart';
 import 'package:mem_lingua/main.dart';
 
@@ -42,12 +43,23 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            Center(
+              child: Container(
+                width: 40,
+                height: 4,
+                decoration: BoxDecoration(
+                  color: Colors.grey.shade300,
+                  borderRadius: BorderRadius.circular(2),
+                ),
+              ),
+            ),
+            const SizedBox(height: 16),
             Text(
               l10n.languageSettingTitle,
               style: GoogleFonts.poppins(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 16),
@@ -57,13 +69,25 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 children: _supportedLanguages.entries.map((entry) {
                   final isSelected = currentLocale.languageCode == entry.key;
                   return ListTile(
-                    title: Text(entry.value, style: GoogleFonts.poppins()),
+                    title: Text(
+                      entry.value,
+                      style: GoogleFonts.poppins(
+                        fontWeight:
+                            isSelected ? FontWeight.w600 : FontWeight.normal,
+                        color: isSelected
+                            ? AppColors.primary
+                            : AppColors.textPrimary,
+                      ),
+                    ),
                     trailing: isSelected
                         ? const Icon(
                             Icons.check_rounded,
-                            color: Color(0xFF6C5CE7),
+                            color: AppColors.primary,
                           )
                         : null,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
                     onTap: () {
                       ref.read(localeProvider.notifier).changeLocale(entry.key);
                       Navigator.pop(context);
@@ -80,14 +104,13 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final primaryColor = const Color(0xFF6C5CE7);
     final l10n = AppLocalizations.of(context)!;
     final currentLocale = ref.watch(localeProvider);
     final currentLangName =
         _supportedLanguages[currentLocale.languageCode] ?? 'English';
 
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F9FA),
+      backgroundColor: AppColors.surfaceVariant,
       appBar: AppBar(
         backgroundColor: Colors.white,
         elevation: 0,
@@ -97,13 +120,13 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           style: GoogleFonts.poppins(
             fontSize: 16,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         iconTheme: const IconThemeData(color: Colors.black87),
       ),
       body: ListView(
-        padding: const EdgeInsets.all(24.0),
+        padding: const EdgeInsets.all(20.0),
         children: [
           _buildSectionHeader(l10n.preferencesSectionTitle),
           const SizedBox(height: 12),
@@ -111,7 +134,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             decoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: Colors.grey.shade200),
+              border: Border.all(color: AppColors.cardBorder),
             ),
             child: Column(
               children: [
@@ -127,11 +150,11 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     l10n.notificationsSettingSubtitle,
                     style: GoogleFonts.poppins(
                       fontSize: 12,
-                      color: Colors.grey,
+                      color: AppColors.textSecondary,
                     ),
                   ),
                   value: _notificationsEnabled,
-                  activeColor: primaryColor,
+                  activeThumbColor: AppColors.primary,
                   onChanged: (val) =>
                       setState(() => _notificationsEnabled = val),
                 ),
@@ -148,11 +171,11 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     l10n.darkModeSettingSubtitle,
                     style: GoogleFonts.poppins(
                       fontSize: 12,
-                      color: Colors.grey,
+                      color: AppColors.textSecondary,
                     ),
                   ),
                   value: _darkModeEnabled,
-                  activeColor: primaryColor,
+                  activeThumbColor: AppColors.primary,
                   onChanged: (val) => setState(() => _darkModeEnabled = val),
                 ),
               ],
@@ -165,12 +188,23 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             decoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: Colors.grey.shade200),
+              border: Border.all(color: AppColors.cardBorder),
             ),
             child: Column(
               children: [
                 ListTile(
-                  leading: Icon(Icons.language_rounded, color: primaryColor),
+                  leading: Container(
+                    padding: const EdgeInsets.all(8),
+                    decoration: BoxDecoration(
+                      color: AppColors.primary.withValues(alpha: 0.08),
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    child: const Icon(
+                      Icons.language_rounded,
+                      color: AppColors.primary,
+                      size: 20,
+                    ),
+                  ),
                   title: Text(
                     l10n.languageSettingTitle,
                     style: GoogleFonts.poppins(
@@ -185,7 +219,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                         currentLangName,
                         style: GoogleFonts.poppins(
                           fontSize: 12,
-                          color: Colors.grey,
+                          color: AppColors.textSecondary,
                         ),
                       ),
                       const SizedBox(width: 4),
@@ -201,6 +235,17 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
               ],
             ),
           ),
+          const SizedBox(height: 32),
+          // Versiyon bilgisi
+          Center(
+            child: Text(
+              'MemLingua v0.1.0',
+              style: GoogleFonts.poppins(
+                fontSize: 12,
+                color: AppColors.textHint,
+              ),
+            ),
+          ),
         ],
       ),
     );
@@ -210,9 +255,10 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     return Text(
       title,
       style: GoogleFonts.poppins(
-        fontSize: 13,
+        fontSize: 12,
         fontWeight: FontWeight.w600,
-        color: Colors.grey[600],
+        color: AppColors.textSecondary,
+        letterSpacing: 0.5,
       ),
     );
   }
